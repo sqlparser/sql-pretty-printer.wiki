@@ -1,4 +1,4 @@
-### all items in a single line if possible
+#### all items in a single line if possible
 
 ```sql
 SELECT Name, ProductNumber, ListPrice AS Price
