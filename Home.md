@@ -1,1 +1,1 @@
-## Welcome to the sql-pretty-printer wiki!
+Welcome to the sql-pretty-printer wiki!
