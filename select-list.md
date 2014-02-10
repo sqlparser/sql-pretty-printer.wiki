@@ -1,6 +1,6 @@
 #### all items in a single line if possible
 
-```sql
+```SQL
 SELECT Name, ProductNumber, ListPrice AS Price
 FROM Production.Product 
 ORDER BY Name ASC;
