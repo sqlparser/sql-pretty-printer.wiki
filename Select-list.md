@@ -16,7 +16,7 @@ ORDER BY Name ASC;
 
 #### Stacked select list
 * select list in the same line as SELECT keyword
- - comma after list item
+ ** comma after list item
 ```SQL
 SELECT Name, 
        ProductNumber, 
@@ -24,7 +24,7 @@ SELECT Name,
 FROM Production.Product 
 ORDER BY Name ASC;
 ```
- - comma before list item, first item align with comma
+ ** comma before list item, first item align with comma
 ```SQL
 SELECT Name
        ,ProductNumber
