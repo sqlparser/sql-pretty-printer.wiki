@@ -15,7 +15,7 @@ ORDER BY Name ASC;
 ```
 
 #### Stacked select list
-* select list in the same line as SELECT keyword
+* First select list item in the same line as SELECT keyword
  * comma after list item
 
     ```SQL
@@ -53,7 +53,7 @@ ORDER BY Name ASC;
     FROM Production.Product 
     ORDER BY Name ASC;
     ```
-* select list in new line
+* First select list item in new line
  * comma after list item
 
     ```SQL
