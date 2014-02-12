@@ -25,7 +25,7 @@ ORDER BY Name ASC;
     FROM Production.Product 
     ORDER BY Name ASC;
     ```
- ** comma before list item, first item align with comma
+ * comma before list item, first item align with comma
 ```SQL
 SELECT Name
        ,ProductNumber
