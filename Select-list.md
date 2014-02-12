@@ -32,7 +32,7 @@ SELECT Name
 FROM Production.Product 
 ORDER BY Name ASC;
 ```
- - comma before list item, first item align with following item, space between comma and list item is 0
+  - comma before list item, first item align with following item, space between comma and list item is 0
 ```SQL
 SELECT Name
       ,ProductNumber
