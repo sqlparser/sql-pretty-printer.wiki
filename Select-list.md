@@ -26,6 +26,7 @@ ORDER BY Name ASC;
     ORDER BY Name ASC;
     ```
  * comma before list item, first item align with comma
+
     ```SQL
     SELECT Name
            ,ProductNumber
@@ -35,6 +36,7 @@ ORDER BY Name ASC;
     ```
 
   * comma before list item, first item align with following item, space between comma and list item is 0
+
     ```SQL
     SELECT Name
           ,ProductNumber
@@ -43,6 +45,7 @@ ORDER BY Name ASC;
     ORDER BY Name ASC;
     ```
   * comma before list item, first item align with following item, space between comma and list item is 1
+
     ```SQL
     SELECT Name
          , ProductNumber
