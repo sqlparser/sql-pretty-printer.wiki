@@ -16,14 +16,15 @@ ORDER BY Name ASC;
 
 #### Stacked select list
 * select list in the same line as SELECT keyword
- ** comma after list item
-```SQL
-SELECT Name, 
-       ProductNumber, 
-       ListPrice AS Price
-FROM Production.Product 
-ORDER BY Name ASC;
-```
+ * comma after list item
+
+    ```SQL
+    SELECT Name, 
+           ProductNumber, 
+           ListPrice AS Price
+    FROM Production.Product 
+    ORDER BY Name ASC;
+    ```
  ** comma before list item, first item align with comma
 ```SQL
 SELECT Name
