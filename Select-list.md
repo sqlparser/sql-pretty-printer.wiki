@@ -44,7 +44,7 @@ ORDER BY Name ASC;
     FROM Production.Product 
     ORDER BY Name ASC;
     ```
-  * comma before list item, first item align with following item, space between comma and list item is 1
+  * comma before list item, first item align with following item, space between comma and list item is 1 or n
 
     ```SQL
     SELECT Name
@@ -84,7 +84,7 @@ ORDER BY Name ASC;
     FROM Production.Product 
     ORDER BY Name ASC;
     ```
- * comma before list item, first item align with following items, space between comma and list item is 1
+ * comma before list item, first item align with following items, space between comma and list item is 1 or n
 
     ```SQL
     SELECT 
