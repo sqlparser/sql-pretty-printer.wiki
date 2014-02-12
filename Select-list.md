@@ -17,7 +17,6 @@ ORDER BY Name ASC;
 #### Stacked select list
 * select list in the same line as SELECT keyword
  * comma after list item
-
     ```SQL
     SELECT Name, 
            ProductNumber, 
@@ -26,31 +25,30 @@ ORDER BY Name ASC;
     ORDER BY Name ASC;
     ```
  * comma before list item, first item align with comma
-```SQL
-SELECT Name
-       ,ProductNumber
-       ,ListPrice AS Price
-FROM Production.Product 
-ORDER BY Name ASC;
-```
-  - comma before list item, first item align with following item, space between comma and list item is 0
-```SQL
-SELECT Name
-      ,ProductNumber
-      ,ListPrice AS Price
-FROM Production.Product 
-ORDER BY Name ASC;
-```
+    ```SQL
+    SELECT Name
+           ,ProductNumber
+           ,ListPrice AS Price
+    FROM Production.Product 
+    ORDER BY Name ASC;
+    ```
 
- - comma before list item, first item align with following item, space between comma and list item is 1
-```SQL
-SELECT Name
-     , ProductNumber
-     , ListPrice AS Price
-FROM Production.Product 
-ORDER BY Name ASC;
-```
-
+  * comma before list item, first item align with following item, space between comma and list item is 0
+    ```SQL
+    SELECT Name
+          ,ProductNumber
+          ,ListPrice AS Price
+    FROM Production.Product 
+    ORDER BY Name ASC;
+    ```
+  * comma before list item, first item align with following item, space between comma and list item is 1
+    ```SQL
+    SELECT Name
+         , ProductNumber
+         , ListPrice AS Price
+    FROM Production.Product 
+    ORDER BY Name ASC;
+    ```
 * select list in new line
 ```SQL
 SELECT 
