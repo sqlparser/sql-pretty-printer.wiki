@@ -72,8 +72,8 @@
            e.last_name,
            e.department_id
     FROM
-      employees e
-     ,departments d
+       employees e
+      ,departments d
     WHERE  e.department_id = d.department_id 
     ```
  * comma before item, first item align following items, space between comma and item is 1 or n.
