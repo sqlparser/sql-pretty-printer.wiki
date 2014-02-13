@@ -19,5 +19,11 @@
       ```
 
  * Join keyword align with first table source
+      ```SQL
+      SELECT p.Name, sod.SalesOrderID
+      FROM Production.Product AS p
+           LEFT OUTER JOIN Sales.SalesOrderDetail AS sod
+           ON p.ProductID = sod.ProductID
+      ```
 
 * First table source in a new line
