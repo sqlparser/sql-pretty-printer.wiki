@@ -1,6 +1,6 @@
 * First table source in the same line as FROM keyword
  * Join keyword align with FROM keyword
-   * Do not Align first table source with following table source
+    * Do not Align first table source with following table source
 
       ```SQL
       SELECT p.Name, sod.SalesOrderID
@@ -9,7 +9,7 @@
       ON p.ProductID = sod.ProductID
       ```
 
-   * Align first table source with following table source
+    * Align first table source with following table source
 
       ```SQL
       SELECT p.Name, sod.SalesOrderID
