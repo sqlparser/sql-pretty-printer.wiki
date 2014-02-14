@@ -2,4 +2,4 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
 
 #### Common SQL
 #### SQL Server
- * Go
+ * [SQL Server Go Statement](SQL-Server-Go-Statement)
