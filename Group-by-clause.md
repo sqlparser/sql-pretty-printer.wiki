@@ -74,7 +74,7 @@
     FROM [Subject_Selection]
     GROUP BY 
       Subject
-     ,Semester
+      ,Semester
     ```
 
  - Stacked items with comma at the begin of line, first item align with following items, space between comma and items is 1 to n
@@ -84,5 +84,5 @@
     FROM [Subject_Selection]
     GROUP BY 
        Subject
-     , Semester
+      , Semester
     ```
