@@ -73,7 +73,7 @@
     SELECT Subject, Semester, Count(*)
     FROM [Subject_Selection]
     GROUP BY 
-      Subject
+       Subject
       ,Semester
     ```
 
@@ -83,6 +83,6 @@
     SELECT Subject, Semester, Count(*)
     FROM [Subject_Selection]
     GROUP BY 
-       Subject
+        Subject
       , Semester
     ```
