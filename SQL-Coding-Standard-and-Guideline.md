@@ -8,3 +8,10 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
 
 #### SQL Server
  * [Go Statement](SQL-Server-Go-Statement)
+
+
+#### Links
+ * [Free online SQL formatter](http://www.dpriver.com/pp/sqlformat.htm)
+ * [SQL formatter desktop version](http://www.dpriver.com/products/sqlpp/desktop_index.php)
+ * [SQL formatter for SQL Server Management Studio](http://www.dpriver.com/products/sqlpp/ssms_index.php)
+ * [SQL formatter for Visual Studio](http://www.dpriver.com/products/sqlpp/vs_index.php)
