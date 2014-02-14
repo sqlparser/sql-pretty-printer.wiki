@@ -4,6 +4,7 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
  * Select
    - [Select List](Select-list)
    - [From clause](From-clause)
+   - [From clause(join)](From-clause-(join))
 
 #### SQL Server
- * [SQL Server Go Statement](SQL-Server-Go-Statement)
+ * [Go Statement](SQL-Server-Go-Statement)
