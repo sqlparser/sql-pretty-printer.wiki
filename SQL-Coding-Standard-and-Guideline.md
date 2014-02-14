@@ -3,6 +3,7 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
 #### Common SQL
  * Select
    - [Select List](Select-list)
+   - [Into clause](Select-into-clause)
    - [From clause](From-clause)
    - [From clause(join)](From-clause-(join))
    - [Where clause](Where-clause)
