@@ -1,0 +1,12 @@
+* Fit into one line if possible
+
+    ```SQL
+    INSERT INTO dbo.Points (PointValue) VALUES (CONVERT(Point, '3,4'));
+    ```
+
+* Column list/value list fit into one line if possible
+
+    ```SQL
+    INSERT INTO MyLinkServer.AdventureWorks2008R2.HumanResources.Department (Name, GroupName)
+    VALUES (N'Public Relations', N'Executive General and Administration');
+    ```
