@@ -16,7 +16,7 @@
 
 * Stacked order by items
  - First item in the same line as ORDER BY keyword
-   + Comma at the end of line
+    + Comma at the end of line
 
         ```SQL
         SELECT * FROM Customers
@@ -24,7 +24,7 @@
                  CustomerName;
         ```
 
-   + Comma at the begin of line
+    + Comma at the begin of line
 
         ```SQL
         SELECT * FROM Customers
