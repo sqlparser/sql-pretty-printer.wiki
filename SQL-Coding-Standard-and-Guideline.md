@@ -10,6 +10,7 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
    - [Group by clause](Group-by-clause)
    - [Having clause](Having-clause)
    - [Order by clause](Order-by-clause)
+  * [Insert](Insert-statement)
 
 #### SQL Server
  * [Go Statement](SQL-Server-Go-Statement)
