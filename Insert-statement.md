@@ -52,7 +52,7 @@
      SELECT * FROM Sales.SalesOrderDetail;
     ```
 
-  * Comma at the begin of line, align columns, space between comma and column is 1 or  n
+  * Comma at the begin of line, align columns, space between comma and column is 1 or n
 
     ```SQL
      INSERT INTO Sales.SalesHistory WITH (TABLOCK)
@@ -72,4 +72,34 @@
       (N'Final Inventory', 
        15.00, 
        80.00);
+    ```
+
+  * Comma at the begin of line
+
+    ```SQL
+    INSERT INTO Production.Location WITH (XLOCK)(Name, CostRate, Availability)
+    VALUES 
+      (N'Final Inventory' 
+       ,15.00, 
+       ,80.00);
+    ```
+
+  * Comma at the begin of line, align columns
+
+    ```SQL
+    INSERT INTO Production.Location WITH (XLOCK)(Name, CostRate, Availability)
+    VALUES 
+      ( N'Final Inventory' 
+       ,15.00, 
+       ,80.00);
+    ```
+
+  * Comma at the begin of line, align columns, space between comma and column is 1 or n
+    
+    ```SQL
+    INSERT INTO Production.Location WITH (XLOCK)(Name, CostRate, Availability)
+    VALUES 
+      (  N'Final Inventory' 
+       , 15.00, 
+       , 80.00);
     ```
