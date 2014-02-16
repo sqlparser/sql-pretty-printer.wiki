@@ -18,19 +18,19 @@
  - First item in the same line as ORDER BY keyword
    + Comma at the end of line
 
-    ```SQL
-    SELECT * FROM Customers
-    ORDER BY Country,
-             CustomerName;
-    ```
+        ```SQL
+        SELECT * FROM Customers
+        ORDER BY Country,
+                 CustomerName;
+        ```
 
    + Comma at the begin of line
 
-    ```SQL
-    SELECT * FROM Customers
-    ORDER BY Country
-             ,CustomerName;
-    ```
+        ```SQL
+        SELECT * FROM Customers
+        ORDER BY Country
+                 ,CustomerName;
+        ```
 
  - First item in new line, indented from 1 to n
     
