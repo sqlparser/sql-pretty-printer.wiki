@@ -14,6 +14,8 @@ FROM Production.Product
 ORDER BY Name ASC;
 ```
 
+
+
 #### Stacked select list
 * First select list item in the same line as SELECT keyword
  * comma after list item
