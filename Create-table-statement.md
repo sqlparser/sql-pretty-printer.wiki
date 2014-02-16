@@ -82,10 +82,13 @@
          , myavg AS (low + high)/2 ) ;       
         ```
 
-  * Left parentheses in new line
+  * Left/right parentheses in new line
+    
     ```SQL
-        CREATE TABLE dbo.mytable ( 
-          low  int,
-          high int, 
-          myavg AS (low + high)/2 ) ;       
+    CREATE TABLE dbo.mytable 
+      ( 
+        low  int,
+        high int, 
+        myavg AS (low + high)/2 
+       ) ;       
     ```
