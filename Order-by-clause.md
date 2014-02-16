@@ -49,19 +49,38 @@
         ```
 
  - First item in new line, indented from 1 to n
-    
-    ```SQL
-    SELECT * FROM Customers
-    ORDER BY 
-      Country,
-      CustomerName;
-    ```
+    + Comma at the end of line
 
- - First item in new line, indented from 1 to n, comma in the begin of line
-    
-    ```SQL
-    SELECT * FROM Customers
-    ORDER BY 
-      Country
-      ,CustomerName;
-    ```
+        ```SQL
+        SELECT * FROM Customers
+        ORDER BY 
+           Country,
+           CustomerName;
+        ```
+
+    + Comma at the begin of line, comma align with first item.
+
+        ```SQL
+        SELECT * FROM Customers
+        ORDER BY 
+            Country
+            ,CustomerName;
+        ```
+
+    + Comma at the begin of line, align items.
+
+        ```SQL
+        SELECT * FROM Customers
+        ORDER BY 
+            Country
+           ,CustomerName;
+        ```
+
+    + Comma at the begin of line, align items, space between comma and item from 1 to n.
+
+        ```SQL
+        SELECT * FROM Customers
+        ORDER BY 
+           Country
+         , CustomerName;
+        ```
