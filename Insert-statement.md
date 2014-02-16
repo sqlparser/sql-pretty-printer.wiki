@@ -62,3 +62,14 @@
           , ModifiedDate)                   
      SELECT * FROM Sales.SalesOrderDetail;
     ```
+
+* Stacked value list
+  * Comma at the end of line
+    ```SQL
+    INSERT INTO Production.Location WITH (XLOCK)
+    (Name, CostRate, Availability)
+    VALUES 
+      (N'Final Inventory', 
+       15.00, 
+       80.00);
+    ```
