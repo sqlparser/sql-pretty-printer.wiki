@@ -44,3 +44,40 @@
                                   , high int 
                                   , myavg AS (low + high)/2 ) ;       
         ```
+
+  * Fields in new line, indented by 0 or n.
+    * Comma in the end of line
+      
+        ```SQL
+        CREATE TABLE dbo.mytable ( 
+          low  int,
+          high int, 
+          myavg AS (low + high)/2 ) ;       
+        ```
+
+    * Comma in the begin of line
+      
+        ```SQL
+        CREATE TABLE dbo.mytable ( 
+          low   int
+          ,high int 
+          ,myavg AS (low + high)/2 ) ;       
+        ```
+
+    * Comma in the begin of line, align with fields
+      
+        ```SQL
+        CREATE TABLE dbo.mytable ( 
+           low  int
+          ,high int 
+          ,myavg AS (low + high)/2 ) ;       
+        ```
+
+    * Comma in the begin of line, align with fields, space between comma and field in 1 or n
+      
+        ```SQL
+        CREATE TABLE dbo.mytable (  
+           low  int
+         , high int 
+         , myavg AS (low + high)/2 ) ;       
+        ```
