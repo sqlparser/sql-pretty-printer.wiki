@@ -12,3 +12,11 @@
     ```
 
 * Stacked fields
+  * Fields in the same line as CREATE TABLE keyword
+    *Comma in the end of line
+
+        ```SQL
+        CREATE TABLE dbo.mytable ( low int, 
+                                   high int, 
+                                   myavg AS (low + high)/2 ) ;
+        ```
