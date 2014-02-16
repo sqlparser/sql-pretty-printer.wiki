@@ -103,3 +103,23 @@
        , 15.00, 
        , 80.00);
     ```
+
+* Insert ... select, select statement indent from 0 to n
+    ```SQL
+    INSERT TOP (10) INTO HumanResources.NewEmployee 
+        SELECT
+           e.BusinessEntityID, c.LastName, c.FirstName, pp.PhoneNumber,
+           a.AddressLine1, a.City, sp.StateProvinceCode, 
+           a.PostalCode, e.CurrentFlag
+        FROM HumanResources.Employee e
+            INNER JOIN Person.BusinessEntityAddress AS bea
+            ON e.BusinessEntityID = bea.BusinessEntityID
+            INNER JOIN Person.Address AS a
+            ON bea.AddressID = a.AddressID
+            INNER JOIN Person.PersonPhone AS pp
+            ON e.BusinessEntityID = pp.BusinessEntityID
+            INNER JOIN Person.StateProvince AS sp
+            ON a.StateProvinceID = sp.StateProvinceID
+            INNER JOIN Person.Person as c
+            ON e.BusinessEntityID = c.BusinessEntityID;    
+    ```
