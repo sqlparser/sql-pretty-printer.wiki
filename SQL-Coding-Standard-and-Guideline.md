@@ -13,6 +13,7 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
  * [Insert statement](Insert-statement)
  * [Update statement](Update-statement)
  * [Create table statement](Create-table-statement)
+ * [Case expression](Case-expression)
 
 #### SQL Server
  * [Go Statement](SQL-Server-Go-Statement)
