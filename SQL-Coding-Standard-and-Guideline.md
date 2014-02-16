@@ -11,6 +11,7 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
    - [Having clause](Having-clause)
    - [Order by clause](Order-by-clause)
  * [Insert statement](Insert-statement)
+ * [Update statement](Update-statement)
 
 #### SQL Server
  * [Go Statement](SQL-Server-Go-Statement)
