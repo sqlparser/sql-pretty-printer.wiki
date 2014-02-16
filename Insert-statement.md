@@ -20,6 +20,7 @@
 
 * Stacked column list
   * Comma at the end of line
+
     ```SQL
      INSERT INTO Sales.SalesHistory WITH (TABLOCK)
          (SalesOrderID,                   
