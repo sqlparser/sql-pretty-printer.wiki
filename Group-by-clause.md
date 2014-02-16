@@ -1,47 +1,13 @@
-* First item in the same line with GROUP BY keyword
- - All items in the same line
+* All items in the same line
+  * First item in the same line with GROUP BY keyword
 
     ```SQL
     SELECT Subject, Semester, Count(*)
     FROM [Subject_Selection]
     GROUP BY Subject,Semester
     ```
- - Stacked items with comma at the end of line
 
-    ```SQL
-    SELECT Subject, Semester, Count(*)
-    FROM [Subject_Selection]
-    GROUP BY Subject,
-             Semester
-    ```
- - Stacked items with comma at the begin of line, first item align with comma
-
-    ```SQL
-    SELECT Subject, Semester, Count(*)
-    FROM [Subject_Selection]
-    GROUP BY Subject
-             ,Semester
-    ```
- - Stacked items with comma at the begin of line, first item align with following items
-
-    ```SQL
-    SELECT Subject, Semester, Count(*)
-    FROM [Subject_Selection]
-    GROUP BY Subject
-            ,Semester
-    ```
-
- - Stacked items with comma at the begin of line, first item align with following items, space between comma and items is 1 to n
-
-    ```SQL
-    SELECT Subject, Semester, Count(*)
-    FROM [Subject_Selection]
-    GROUP BY Subject
-           , Semester
-    ```
-
-* First item in new line, indented by 1 or n
- - All items in the same line
+  * First item in new line, indented by 1 or n
 
     ```SQL
     SELECT Subject, Semester, Count(*)
@@ -49,40 +15,83 @@
     GROUP BY 
       Subject,Semester
     ```
- - Stacked items with comma at the end of line
 
-    ```SQL
-    SELECT Subject, Semester, Count(*)
-    FROM [Subject_Selection]
-    GROUP BY 
-      Subject,
-      Semester
-    ```
- - Stacked items with comma at the begin of line, first item align with comma
+* Stacked items
+  * First item in the same line with GROUP BY keyword
+    * Comma at the end of line
+    
+        ```SQL
+        SELECT Subject, Semester, Count(*)
+        FROM [Subject_Selection]
+        GROUP BY Subject,
+                 Semester
+        ```
 
-    ```SQL
-    SELECT Subject, Semester, Count(*)
-    FROM [Subject_Selection]
-    GROUP BY 
-      Subject
-      ,Semester
-    ```
- - Stacked items with comma at the begin of line, first item align with following items
+    * Comma at the begin of line
+    
+        ```SQL
+        SELECT Subject, Semester, Count(*)
+        FROM [Subject_Selection]
+        GROUP BY Subject
+                 ,Semester
+        ```
+        
+    * Comma at the begin of line, align items
+    
+        ```SQL
+        SELECT Subject, Semester, Count(*)
+        FROM [Subject_Selection]
+        GROUP BY Subject
+                ,Semester
+        ```
 
-    ```SQL
-    SELECT Subject, Semester, Count(*)
-    FROM [Subject_Selection]
-    GROUP BY 
-       Subject
-      ,Semester
-    ```
+    * Comma at the begin of line, align items, space between comma and item is 1 or n
+    
+        ```SQL
+        SELECT Subject, Semester, Count(*)
+        FROM [Subject_Selection]
+        GROUP BY Subject
+               , Semester
+        ```
 
- - Stacked items with comma at the begin of line, first item align with following items, space between comma and items is 1 to n
 
-    ```SQL
-    SELECT Subject, Semester, Count(*)
-    FROM [Subject_Selection]
-    GROUP BY 
-        Subject
-      , Semester
-    ```
+  * First item in new line, indented by 1 or n
+    * Comma at the end of line
+    
+        ```SQL
+        SELECT Subject, Semester, Count(*)
+        FROM [Subject_Selection]
+        GROUP BY 
+          Subject,
+          Semester
+        ```
+
+    * Comma at the begin of line
+    
+        ```SQL
+        SELECT Subject, Semester, Count(*)
+        FROM [Subject_Selection]
+        GROUP BY 
+           Subject
+          ,Semester
+        ```
+        
+    * Comma at the begin of line, align items
+    
+        ```SQL
+        SELECT Subject, Semester, Count(*)
+        FROM [Subject_Selection]
+        GROUP BY 
+           Subject
+          ,Semester
+        ```
+
+    * Comma at the begin of line, align items, space between comma and item is 1 or n
+    
+        ```SQL
+        SELECT Subject, Semester, Count(*)
+        FROM [Subject_Selection]
+        GROUP BY 
+            Subject
+          , Semester
+        ```
