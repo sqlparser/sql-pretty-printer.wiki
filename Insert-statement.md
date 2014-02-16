@@ -17,3 +17,14 @@
         INSERT INTO MyLinkServer.AdventureWorks2008R2.HumanResources.Department (Name, GroupName)
              VALUES (N'Public Relations', N'Executive General and Administration');
         ```
+
+* Stacked column list
+  * Comma at the end of line
+    ```SQL
+     INSERT INTO Sales.SalesHistory WITH (TABLOCK)
+         (SalesOrderID,                   
+          SalesOrderDetailID,             
+          CarrierTrackingNumber,                                
+          ModifiedDate)                   
+     SELECT * FROM Sales.SalesOrderDetail;
+    ```
