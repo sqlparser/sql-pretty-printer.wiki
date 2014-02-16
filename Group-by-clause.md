@@ -73,7 +73,7 @@
         FROM [Subject_Selection]
         GROUP BY 
            Subject
-          ,Semester
+           ,Semester
         ```
         
     * Comma at the begin of line, align items
