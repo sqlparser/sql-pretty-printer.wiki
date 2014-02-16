@@ -1,7 +1,7 @@
 Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL coding style list, so you can choose favorite style set for you or your organization.
 
 #### Common SQL
- * Select
+ * Select statement
    - [Select List](Select-list)
    - [Into clause](Select-into-clause)
    - [From clause](From-clause)
@@ -10,7 +10,7 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
    - [Group by clause](Group-by-clause)
    - [Having clause](Having-clause)
    - [Order by clause](Order-by-clause)
-  * [Insert](Insert-statement)
+ * [Insert statement](Insert-statement)
 
 #### SQL Server
  * [Go Statement](SQL-Server-Go-Statement)
