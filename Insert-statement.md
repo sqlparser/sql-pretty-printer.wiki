@@ -5,8 +5,15 @@
     ```
 
 * Column list/value list fit into one line if possible
-
-    ```SQL
-    INSERT INTO MyLinkServer.AdventureWorks2008R2.HumanResources.Department (Name, GroupName)
-    VALUES (N'Public Relations', N'Executive General and Administration');
-    ```
+    * VALUES keyword left align with INSERT keyword
+ 
+        ```SQL
+        INSERT INTO MyLinkServer.AdventureWorks2008R2.HumanResources.Department (Name, GroupName)
+        VALUES (N'Public Relations', N'Executive General and Administration');
+        ```
+    * VALUES keyword right align with INTO keyword
+ 
+        ```SQL
+        INSERT INTO MyLinkServer.AdventureWorks2008R2.HumanResources.Department (Name, GroupName)
+             VALUES (N'Public Relations', N'Executive General and Administration');
+        ```
