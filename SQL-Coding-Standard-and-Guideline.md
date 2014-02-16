@@ -9,6 +9,7 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
    - [Where clause](Where-clause)
    - [Group by clause](Group-by-clause)
    - [Having clause](Having-clause)
+   - [Order by clause](Order-by-clause)
 
 #### SQL Server
  * [Go Statement](SQL-Server-Go-Statement)
