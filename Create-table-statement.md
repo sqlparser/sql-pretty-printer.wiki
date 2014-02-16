@@ -124,3 +124,12 @@
              , myavg AS (low + high)/2 
           ) ;       
         ```
+
+* Create table as select, indent AS keyword from 0 to n
+    
+    ```SQL
+    CREATE TABLE suppliers
+      AS (SELECT *
+          FROM companies
+          WHERE id > 1000);
+    ```
