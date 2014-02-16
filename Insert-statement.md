@@ -29,3 +29,36 @@
           ModifiedDate)                   
      SELECT * FROM Sales.SalesOrderDetail;
     ```
+
+  * Comma at the begin of line
+
+    ```SQL
+     INSERT INTO Sales.SalesHistory WITH (TABLOCK)
+         (SalesOrderID                   
+          ,SalesOrderDetailID             
+          ,CarrierTrackingNumber                               
+          ,ModifiedDate)                   
+     SELECT * FROM Sales.SalesOrderDetail;
+    ```
+
+  * Comma at the begin of line, align columns
+
+    ```SQL
+     INSERT INTO Sales.SalesHistory WITH (TABLOCK)
+         ( SalesOrderID                   
+          ,SalesOrderDetailID             
+          ,CarrierTrackingNumber                               
+          ,ModifiedDate)                   
+     SELECT * FROM Sales.SalesOrderDetail;
+    ```
+
+  * Comma at the begin of line, align columns, space between comma and column is 1 or  n
+
+    ```SQL
+     INSERT INTO Sales.SalesHistory WITH (TABLOCK)
+         (  SalesOrderID                   
+          , SalesOrderDetailID             
+          , CarrierTrackingNumber                               
+          , ModifiedDate)                   
+     SELECT * FROM Sales.SalesOrderDetail;
+    ```
