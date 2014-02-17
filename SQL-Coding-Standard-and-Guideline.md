@@ -22,6 +22,8 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
  * [Declare statement](SQL-Server-declare-statement)
  * [Execute statement](SQL-Server-execute-statement)
 
+#### [SQL-refactor](SQL-refactor)
+
 #### Links
  * [Free online SQL formatter](http://www.dpriver.com/pp/sqlformat.htm)
  * [SQL formatter desktop version](http://www.dpriver.com/products/sqlpp/desktop_index.php)
