@@ -1,3 +1,3 @@
-Refactor SQL means we not only change the layout of origin SQL code but also change the content.
+Refactor SQL means we not only change the layout of origin SQL code but also the content.
 
 * Remove redundant brackets in condition
