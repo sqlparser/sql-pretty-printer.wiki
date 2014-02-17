@@ -36,3 +36,20 @@
       , '2.2'
       , @p_weeknum 
   ```
+
+* Format SQL inside string literal
+  
+  Turn this SQL:
+
+  ```SQL
+  EXECUTE ( 'CREATE TABLE AdventureWorks.dbo.SalesTbl  
+  (SalesID int, SalesName varchar(10)) ; ' ) AT seattlesales; 
+  ```
+
+  into
+
+  ```SQL
+  EXECUTE ( 'CREATE TABLE adventureworks.dbo.salestbl  
+               (salesid   INT, 
+                salesname VARCHAR(10));' ) AT seattlesales;
+  ```
