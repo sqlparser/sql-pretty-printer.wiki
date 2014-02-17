@@ -16,6 +16,7 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
  * [Create table statement](Create-table-statement)
  * [Case expression](Case-expression)
  * [Common table expression](Common-table-expression)
+ * [SQL expression/condition](SQL-expression)
 
 #### SQL Server
  * [Go Statement](SQL-Server-Go-Statement)
