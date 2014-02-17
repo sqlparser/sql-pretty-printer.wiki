@@ -14,6 +14,7 @@
          (SELECT Store_Name FROM Geography
           WHERE Region_Name = 'West');
   ```
+
 * Subquery in the same line with EXISTS keyword
 
   ```SQL
@@ -30,3 +31,21 @@
         (SELECT * FROM Geography
          WHERE Region_Name = 'West');
   ```
+
+* Subquery in the same line with comparison operator
+
+  ```SQL
+  SELECT SUM (Sales) FROM Store_Information
+  WHERE Store_Name = (SELECT Store_Name FROM Geography
+                       WHERE Region_Name = 'West');
+  ```
+
+* Subquery in new line after comparison operator
+
+  ```SQL
+  SELECT SUM (Sales) FROM Store_Information
+  WHERE Store_Name =
+         (SELECT Store_Name FROM Geography
+          WHERE Region_Name = 'West');
+  ```
+ 
