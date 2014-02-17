@@ -1,4 +1,4 @@
-Enable max length of each line for a string concatenate expression.
+Enable max length of each line for a string concatenate expression. Here is a sample each of concatenate expression set to 40 characters.
 
   ```SQL
   SELECT 'This' + ' is a sample' 
