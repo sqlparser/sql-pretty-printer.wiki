@@ -1,0 +1,38 @@
+* Parameters fit into one line
+
+  ```SQL
+  EXEC Sptrackmember @p_member_id,'2.2',@p_weeknum 
+  ```
+
+* Stacked parameter
+  * Comma at the end of line
+
+  ```SQL
+  EXEC Sptrackmember @p_member_id,
+       '2.2',
+       @p_weeknum 
+  ```
+
+  * Comma at the begin of line
+
+  ```SQL
+  EXEC Sptrackmember @p_member_id
+       ,'2.2'
+       ,@p_weeknum 
+  ```
+
+  * Comma at the begin of line, align parameters.
+
+  ```SQL
+  EXEC Sptrackmember @p_member_id
+      ,'2.2'
+      ,@p_weeknum 
+  ```
+
+  * Comma at the begin of line, align parameters, space between comma and variable from 1 to n
+
+  ```SQL
+  EXEC  Sptrackmember @p_member_id
+      , '2.2'
+      , @p_weeknum 
+  ```
