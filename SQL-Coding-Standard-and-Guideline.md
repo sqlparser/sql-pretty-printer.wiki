@@ -11,7 +11,6 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
    - [Having clause](Having-clause)
    - [Order by clause](Order-by-clause)
    - [Select as subquery](Select-as-subquery)
-
  * [Insert statement](Insert-statement)
  * [Update statement](Update-statement)
  * [Create table statement](Create-table-statement)
