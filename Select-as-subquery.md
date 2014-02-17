@@ -48,4 +48,15 @@
          (SELECT Store_Name FROM Geography
           WHERE Region_Name = 'West');
   ```
- 
+
+* Put comparison operator after subquery into new line
+  ```SQL
+  SELECT [CategoryID] AS [CategoryId], 
+  FROM   [dbo].[Categories] 
+  WHERE  (SELECT Sum([LPA_L1].[UnitsInStock]) AS [LPAV_] 
+               FROM   (SELECT [CategoryID] AS [CategoryId], 
+                       FROM   [dbo].[Products] 
+                       WHERE  [Products].[CategoryID] 
+                            = [Categories].[CategoryID] ) [LPA_L1])
+         > @p2 
+  ``` 
