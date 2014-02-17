@@ -71,6 +71,6 @@
 
       ```SQL
       DECLARE 
-         @s VARCHAR(1000)
-       , @s2 VARCHAR(10)  
+          @s VARCHAR(1000)
+        , @s2 VARCHAR(10)  
       ```
