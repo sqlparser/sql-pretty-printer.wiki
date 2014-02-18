@@ -32,3 +32,73 @@
       ```
 
   * Stacked parameters
+    * First parameter at the same line as left paranthesis
+      * Comma at the end of line
+
+      ```SQL
+      CREATE FUNCTION dbo.Fn_gettoporders(@custid AS INT,
+                                          @n AS INT, 
+                                          @test AS CHAR)  
+      RETURNS TABLE  
+      AS  
+        RETURN  
+          SELECT TOP(@n) *  
+          FROM   sales.salesorderheader  
+          WHERE  customerid = @custid  
+          ORDER  BY totaldue DESC  
+      
+      GO        
+      ```
+
+      * Comma at the begin of line
+
+      ```SQL
+      CREATE FUNCTION dbo.Fn_gettoporders(@custid AS INT
+                                          ,@n AS INT 
+                                          ,@test AS CHAR)  
+      RETURNS TABLE  
+      AS  
+        RETURN  
+          SELECT TOP(@n) *  
+          FROM   sales.salesorderheader  
+          WHERE  customerid = @custid  
+          ORDER  BY totaldue DESC  
+      
+      GO        
+      ```
+
+      * Comma at the begin of line, align parameters.
+
+      ```SQL
+      CREATE FUNCTION dbo.Fn_gettoporders(@custid AS INT
+                                         ,@n AS INT 
+                                         ,@test AS CHAR)  
+      RETURNS TABLE  
+      AS  
+        RETURN  
+          SELECT TOP(@n) *  
+          FROM   sales.salesorderheader  
+          WHERE  customerid = @custid  
+          ORDER  BY totaldue DESC  
+      
+      GO        
+      ```
+
+      * Comma at the begin of line, align parameters, space between comma and space is 1 or n
+
+      ```SQL
+      CREATE FUNCTION dbo.Fn_gettoporders( @custid AS INT
+                                         , @n AS INT 
+                                         , @test AS CHAR)  
+      RETURNS TABLE  
+      AS  
+        RETURN  
+          SELECT TOP(@n) *  
+          FROM   sales.salesorderheader  
+          WHERE  customerid = @custid  
+          ORDER  BY totaldue DESC  
+      
+      GO        
+      ```
+
+    * First parameter at new line
