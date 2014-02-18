@@ -41,3 +41,14 @@
                         , @param3 + 1
                         , @param4) 
       ```
+
+* Decode function
+
+  ```SQL
+  SELECT last_name, 
+         DECODE(job_id, 'It_prog', 1.10 * salary, 
+                        'st_clerk', 1.15 * salary, 
+                        'sa_rep', 1.20 * salary, 
+                        salary) revised_salary 
+  FROM   employees;
+  ```
