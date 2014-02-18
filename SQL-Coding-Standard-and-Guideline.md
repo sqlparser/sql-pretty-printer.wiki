@@ -22,6 +22,7 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
  * [Go Statement](SQL-Server-Go-Statement)
  * [Declare statement](SQL-Server-declare-statement)
  * [Execute statement](SQL-Server-execute-statement)
+ * [Create function/procedure](SQL-Server-create-function-procedure)
 
 #### [SQL refactor](SQL-refactor)
 
