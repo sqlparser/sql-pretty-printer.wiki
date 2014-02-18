@@ -19,6 +19,8 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
  * [SQL expression/condition](SQL-expression)
  * [SQL function](SQL-function)
 
+#### [Alignments](Alignments)
+
 #### SQL Server
  * [Go Statement](SQL-Server-Go-Statement)
  * [Declare statement](SQL-Server-declare-statement)
