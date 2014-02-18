@@ -1,6 +1,6 @@
 * Main keywords in select/insert/delete/update statement
  
-  Left align:  
+  * Left align:  
 
   ```SQL
   DELETE FROM job_history jh  
@@ -34,7 +34,7 @@
   WHERE  employee_id = 113;  
   ```
 
-  Right align:
+  * Right align:
   
   ```SQL
   DELETE FROM job_history jh  
@@ -80,7 +80,7 @@
     ```
 
 * Join clause: ON keyword
-  * Left align
+  * Left align with JOIN keyword
     
     ```SQL
     SELECT DISTINCT 
@@ -93,7 +93,7 @@
     AND    p.id = s.id 
     ```
 
-  * Right align
+  * Right align with JOIN keyword
 
     ```SQL
     SELECT DISTINCT 
@@ -107,7 +107,7 @@
     ```
 
 * Logical condition operator: AND, OR, NOT
-  * Left align
+  * Left align with WHERE keyword
     
     ```SQL
     SELECT DISTINCT 
@@ -128,7 +128,7 @@
     OR     p.price     = 100; 
     ```
 
-  * Right align
+  * Right align with WHERE keyword
     
     ```SQL
     SELECT DISTINCT 
