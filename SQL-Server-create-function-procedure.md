@@ -30,9 +30,45 @@
       
       GO        
       ```
+    
+    * Left parenthesis in new line
+
+      ```SQL
+      CREATE FUNCTION dbo.Fn_gettoporders
+        (@custid AS INT,@n AS INT, @test AS CHAR)  
+      RETURNS TABLE  
+      AS  
+        RETURN  
+          SELECT TOP(@n) *  
+          FROM   sales.salesorderheader  
+          WHERE  customerid = @custid  
+          ORDER  BY totaldue DESC  
+      
+      GO        
+      ```
 
   * Stacked parameters
-    * First parameter at the same line as left paranthesis
+    * Left/Right parenthesis in new line
+
+      ```SQL
+      CREATE FUNCTION dbo.Fn_gettoporders
+        (
+           @custid AS INT,
+           @n AS INT, 
+           @test AS CHAR
+        )  
+      RETURNS TABLE  
+      AS  
+        RETURN  
+          SELECT TOP(@n) *  
+          FROM   sales.salesorderheader  
+          WHERE  customerid = @custid  
+          ORDER  BY totaldue DESC  
+      
+      GO        
+      ```
+  
+    * First parameter at the same line as left parenthesis
       * Comma at the end of line
 
       ```SQL
