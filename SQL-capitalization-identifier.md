@@ -8,6 +8,14 @@ Set identifier to preferred [case option](SQL-capitalization-options).
     ```
 
    * Quoted identifier
+
+      ```SQL
+      SELECT [department_id], 
+             Min( [salary] )  
+      FROM   [employees]  
+      GROUP  BY [department_id]  
+      ```
+
    * Prefixed identifier
    * Table name
    * Column name
