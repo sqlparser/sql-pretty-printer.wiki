@@ -24,7 +24,7 @@
   END  
   ```
   
-  * Specify indentation size of BEGIN/END keyword
+  * Specify indentation size of BEGIN/END keyword, indentation size of SQLs inside block related to BEGIN/END keyword.
 
     ```SQL
     CREATE PROCEDURE humanresources.Uspgetallemployees  
