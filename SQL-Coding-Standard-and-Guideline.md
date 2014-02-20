@@ -25,6 +25,15 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
  * [Join clause ON keyword](Alignments-join-clause-ON-keyword)
  * [Logical condition operator AND OR NOT](Alignments-logical-condition-operator-AND-OR-NOT)
 
+#### Whitespace
+ * Padding
+   * Space around operator of arithmetic expression
+   * Space inside parenthesis of parameter definition of create function/procedure
+   * Space inside parenthesis of expression
+   * Space inside parenthesis of subquery
+   * Space inside parenthesis of function call
+   * Space inside parenthesis of type name specification of create table statement
+
 #### [Blank lines](Blank-lines-in-multiple-SQLs)
 
 #### SQL Server
