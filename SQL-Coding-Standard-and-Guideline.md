@@ -44,16 +44,16 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
  * [Keywords](SQL-capitalization-keywords)
  * [Identifier](SQL-capitalization-identifier) 
 
+#### [Layout reservation](SQL-layout-reservation)
+
+#### [SQL refactor](SQL-refactor)
+
 #### SQL Server
  * [Go statement](SQL-Server-Go-Statement)
  * [Set statement](SQL-Server-set-statement)
  * [Declare statement](SQL-Server-declare-statement)
  * [Execute statement](SQL-Server-execute-statement)
  * [Create function/procedure](SQL-Server-create-function-procedure)
-
-#### [Layout reservation](SQL-layout-reservation)
-
-#### [SQL refactor](SQL-refactor)
 
 #### References of format options
  * [Capitalization options](SQL-capitalization-options)
