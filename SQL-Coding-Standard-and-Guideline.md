@@ -41,6 +41,20 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
  * [SQL block with or without BEGIN/END keyword](SQL-block-indentation)
 
 #### Capitalisation
+ * Keywords
+   * Customized keywords
+ * Identifier
+   * Quoted identifier
+   * Prefixed identifier
+   * Table name
+   * Column name
+   * Function name
+     * Builtin function name
+   * Alias
+     * Column alias
+   * Datatype
+   * Variable
+   
 
 #### SQL Server
  * [Go statement](SQL-Server-Go-Statement)
