@@ -41,8 +41,7 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
  * [SQL block with or without BEGIN/END keyword](SQL-block-indentation)
 
 #### Capitalization
- * Keywords
-   * Customized keywords
+ * [Keywords](SQL-capitalization-keywords)
  * Identifier
    * Quoted identifier
    * Prefixed identifier
