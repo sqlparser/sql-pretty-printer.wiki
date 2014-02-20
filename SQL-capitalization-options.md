@@ -1,5 +1,5 @@
-* Uppercase
-* Lowercase
+* Upper case
+* Lower case
 * Init cap
   
   A word with its first letter as a capital letter (upper-case letter) and the remaining letters in lower case
