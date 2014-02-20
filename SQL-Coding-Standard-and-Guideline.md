@@ -66,7 +66,7 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
 #### [SQL refactor](SQL-refactor)
 
 #### References of format options
- * Capitalization options
+ * [Capitalization options](SQL-capitalization-options)
 
 #### Links
  * [Free online SQL formatter](http://www.dpriver.com/pp/sqlformat.htm)
