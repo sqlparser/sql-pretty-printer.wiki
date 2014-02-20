@@ -20,10 +20,10 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
  * [SQL function](SQL-function)
 
 #### Alignments
- * [Alignments main keywords](Alignments-main-keywords)
- * [Alignments select list column alias](Alignments-select-list-column-alias)
- * [Alignments join clause ON keyword](Alignments-join-clause-ON-keyword)
- * [Alignments logical condition operator AND OR NOT](Alignments-logical-condition-operator-AND-OR-NOT)
+ * [Main keywords](Alignments-main-keywords)
+ * [Select list column alias](Alignments-select-list-column-alias)
+ * [Join clause ON keyword](Alignments-join-clause-ON-keyword)
+ * [Logical condition operator AND OR NOT](Alignments-logical-condition-operator-AND-OR-NOT)
 
 #### SQL Server
  * [Go Statement](SQL-Server-Go-Statement)
