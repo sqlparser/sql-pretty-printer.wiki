@@ -1,4 +1,4 @@
-Keep part of SQL code layout unchanged while formatting other query. Use --begin_no_format and --end_no_format to keep layout between these 2 tags.
+Keep part of SQL code layout unchanged while formatting other queries. Using **--begin_no_format** and **--end_no_format** to keep layout between these 2 tags.
 
 Original SQL:
 
