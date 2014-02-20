@@ -37,3 +37,13 @@
         FROM   humanresources.vemployeedepartment;  
       END  
     ```
+
+  * BEGIN keyword can be specified not on a new line
+
+    ```SQL
+    IF @cost <= @compareprice BEGIN  
+      PRINT 'These products can be purchased for less than '  
+      END  
+    ELSE  
+      PRINT 'The prices for all products in this category exceed '
+    ```
