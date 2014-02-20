@@ -24,7 +24,6 @@ Set identifier to preferred [case option](SQL-capitalization-options).
       SELECT *
       FROM fn_virtualfilestats(DB_ID(N'AdventureWorks2012'), 2);
       ```
-
    * [Table name](SQL-capitalization-table)
    * [Column name](SQL-capitalization-column)
    * Function name
