@@ -38,7 +38,7 @@
       END  
     ```
 
-  * BEGIN keyword can be specified not on a new line
+  * BEGIN keyword can be specified not on a new line (Apply to begin keyword in if/while/loop statement only )
 
     ```SQL
     IF @cost <= @compareprice BEGIN  
