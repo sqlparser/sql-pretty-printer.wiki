@@ -28,7 +28,8 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
 #### Blank lines
 
 #### SQL Server
- * [Go Statement](SQL-Server-Go-Statement)
+ * [Go statement](SQL-Server-Go-Statement)
+ * [Set statement](SQL-Server-set-statement)
  * [Declare statement](SQL-Server-declare-statement)
  * [Execute statement](SQL-Server-execute-statement)
  * [Create function/procedure](SQL-Server-create-function-procedure)
