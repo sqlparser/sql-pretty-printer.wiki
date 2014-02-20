@@ -29,4 +29,4 @@ Set identifier to preferred [case option](SQL-capitalization-options).
    * [Function name](SQL-capitalization-function)
    * [Alias](SQL-capitalization-alias)
    * [Datatype](SQL-capitalization-datatype)
-   * Variable
+   * [Variable](SQL-capitalization-variable)
