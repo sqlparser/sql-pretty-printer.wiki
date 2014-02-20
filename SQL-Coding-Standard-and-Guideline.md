@@ -38,7 +38,7 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
 
 #### Indentation
  * [General rules of indentation](SQL-indentation-general)
- * [SQL block with or without BEGIN/END keyword]()
+ * [SQL block with or without BEGIN/END keyword](SQL-block-indentation)
 
 #### SQL Server
  * [Go statement](SQL-Server-Go-Statement)
