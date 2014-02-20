@@ -51,9 +51,9 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
  * [Execute statement](SQL-Server-execute-statement)
  * [Create function/procedure](SQL-Server-create-function-procedure)
 
-#### [SQL refactor](SQL-refactor)
+#### [Layout reservation](SQL-layout-reservation)
 
-#### Layout reservation
+#### [SQL refactor](SQL-refactor)
 
 #### References of format options
  * [Capitalization options](SQL-capitalization-options)
