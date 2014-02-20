@@ -16,4 +16,4 @@
 
   Use tab character instead of space to indent SQL segment. Tab size means how many spaces of one tab.
 
-* (Indentation of SQL block](SQL-block-indentation)
+* [Indentation of SQL block](SQL-block-indentation)
