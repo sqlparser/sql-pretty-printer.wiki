@@ -27,7 +27,7 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
 
 #### Whitespace
  * Padding
-   * Space around operator of arithmetic expression
+   * [Space around operator of arithmetic expression](Space-around-operator-of-arithmetic-expression)
    * Space inside parenthesis of parameter definition of create function/procedure
    * Space inside parenthesis of expression
    * Space inside parenthesis of subquery
