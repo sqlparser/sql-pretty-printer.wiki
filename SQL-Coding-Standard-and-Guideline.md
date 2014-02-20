@@ -40,6 +40,8 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
  * [General rules of indentation](SQL-indentation-general)
  * [SQL block with or without BEGIN/END keyword](SQL-block-indentation)
 
+#### Capitalisation
+
 #### SQL Server
  * [Go statement](SQL-Server-Go-Statement)
  * [Set statement](SQL-Server-set-statement)
