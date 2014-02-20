@@ -107,3 +107,6 @@ GO
   ;  
   GO 
   ```
+
+* No blank lines between continuously SQL Server set statement
+* Add a blank line after SQL Server GO statement
