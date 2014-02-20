@@ -18,7 +18,7 @@ Set identifier to preferred [case option](SQL-capitalization-options).
 
    * Prefixed identifier
 
-     Prefixed identifier is a user defined identifier, such as you can define identifier start with fn_ as SQL Server system function. All those identifiers obeys case option defined here.
+     Prefixed identifier is user defined identifier. Such as you can define identifier start with fn_ as SQL Server system function. This format option apply to all prefixed identifiers.
 
       ```SQL
       SELECT *
