@@ -3,6 +3,8 @@ Table name has a dedicated case option.
   ```SQL
   SELECT department_id, 
          Min( salary )  
-  FROM   employees  
+  FROM   EMPLOYEES 
   GROUP  BY department_id  
   ```
+
+User can also specify a table mapping file that all tables should capitalize exactly the same as the one in this file.
