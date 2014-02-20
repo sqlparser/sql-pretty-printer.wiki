@@ -7,4 +7,4 @@ Table name has a dedicated case option.
   GROUP  BY department_id  
   ```
 
-User can also specify a table mapping file that all tables should capitalize exactly the same as the one in this file.
+User can also specify a table mapping file that all tables should capitalized exactly the same as the one in this file. Table name in this mapping file should be one table per line with desired case.
