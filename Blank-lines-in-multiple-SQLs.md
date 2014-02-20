@@ -56,7 +56,7 @@ GO
   GO 
   ```
 
-* Merge blank lines into one blank line, insert a blank line when necessary.
+* Merge blank lines into one blank line, insert a blank line after each statement if not exists.
 
   ```SQL
   CREATE FUNCTION dbo.Isoweek 
