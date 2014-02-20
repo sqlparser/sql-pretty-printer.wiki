@@ -53,6 +53,8 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
 
 #### [SQL refactor](SQL-refactor)
 
+#### Layout reservation
+
 #### References of format options
  * [Capitalization options](SQL-capitalization-options)
 
