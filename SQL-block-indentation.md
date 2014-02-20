@@ -23,3 +23,17 @@
     FROM   humanresources.vemployeedepartment;  
   END  
   ```
+  
+  * Specify indentation size of BEGIN/END keyword
+
+    ```SQL
+    CREATE PROCEDURE humanresources.Uspgetallemployees  
+    AS  
+      BEGIN  
+        SELECT lastname, 
+               firstname, 
+               jobtitle, 
+               department  
+        FROM   humanresources.vemployeedepartment;  
+      END  
+    ```
