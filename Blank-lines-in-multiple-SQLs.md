@@ -15,7 +15,7 @@ BEGIN
 --Special cases: Jan 1-3 may belong to the previous year 
      IF (@ISOweek=0) 
           SET @ISOweek=dbo.isoweek(CAST(datepart(yy,@DATE)-1 
-               AS CHAR(4))+'12'+ CAST(24+datepart(DAY,@DATE) AS CHAR(2)))+1 
+               AS CHAR(4))+ CAST(24+datepart(DAY,@DATE) AS CHAR(2)))+1 
 --Special case: Dec 29-31 may belong to the next year 
      IF ((datepart(mm,@DATE)=12) AND 
           ((datepart(dd,@DATE)-datepart(dw,@DATE))>= 28)) 
@@ -44,7 +44,7 @@ GO
   
       --Special cases: Jan 1-3 may belong to the previous year 
       IF(@ISOweek = 0)  
-        SET @ISOweek = dbo.Isoweek(Cast(Datepart(yy, @DATE) - 1 AS CHAR(4)) + '12' + Cast(24 + Datepart(DAY, @DATE) AS CHAR(2))) + 1 
+        SET @ISOweek = dbo.Isoweek(Cast(Datepart(yy, @DATE) - 1 AS CHAR(4)) + Cast(24 + Datepart(DAY, @DATE) AS CHAR(2))) + 1 
       --Special case: Dec 29-31 may belong to the next year 
       IF((Datepart(mm, @DATE) = 12)  
          AND((Datepart(dd, @DATE) - Datepart(dw, @DATE)) >= 28))  
@@ -71,7 +71,7 @@ GO
   
       --Special cases: Jan 1-3 may belong to the previous year 
       IF(@ISOweek = 0)  
-        SET @ISOweek = dbo.Isoweek(Cast(Datepart(yy, @DATE) - 1 AS CHAR(4)) + '12' + Cast(24 + Datepart(DAY, @DATE) AS CHAR(2))) + 1 
+        SET @ISOweek = dbo.Isoweek(Cast(Datepart(yy, @DATE) - 1 AS CHAR(4)) + Cast(24 + Datepart(DAY, @DATE) AS CHAR(2))) + 1 
 
       --Special case: Dec 29-31 may belong to the next year 
       IF((Datepart(mm, @DATE) = 12)  
@@ -97,7 +97,7 @@ GO
       SET @ISOweek = Datepart(wk, @DATE) + 1 - Datepart(wk, Cast(Datepart(yy, @DATE) AS CHAR(4)) + '0104') 
       --Special cases: Jan 1-3 may belong to the previous year 
       IF(@ISOweek = 0)  
-        SET @ISOweek = dbo.Isoweek(Cast(Datepart(yy, @DATE) - 1 AS CHAR(4)) + '12' + Cast(24 + Datepart(DAY, @DATE) AS CHAR(2))) + 1 
+        SET @ISOweek = dbo.Isoweek(Cast(Datepart(yy, @DATE) - 1 AS CHAR(4)) + Cast(24 + Datepart(DAY, @DATE) AS CHAR(2))) + 1 
       --Special case: Dec 29-31 may belong to the next year 
       IF((Datepart(mm, @DATE) = 12)  
          AND((Datepart(dd, @DATE) - Datepart(dw, @DATE)) >= 28))  
