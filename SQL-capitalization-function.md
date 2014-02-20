@@ -9,4 +9,4 @@ Function name has a dedicated case option.
 
 ##### Builtin function name
 
-User can set dedicated case option for databases related builtin function, this make builtin function differ from user defined function.
+User can set dedicated case option for databases related builtin function, this make builtin function differs from user defined function.
