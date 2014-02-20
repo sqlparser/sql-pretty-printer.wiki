@@ -25,6 +25,8 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
  * [Join clause ON keyword](Alignments-join-clause-ON-keyword)
  * [Logical condition operator AND OR NOT](Alignments-logical-condition-operator-AND-OR-NOT)
 
+#### Blank lines
+
 #### SQL Server
  * [Go Statement](SQL-Server-Go-Statement)
  * [Declare statement](SQL-Server-declare-statement)
