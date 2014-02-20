@@ -42,18 +42,7 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
 
 #### Capitalization
  * [Keywords](SQL-capitalization-keywords)
- * Identifier
-   * Quoted identifier
-   * Prefixed identifier
-   * Table name
-   * Column name
-   * Function name
-     * Builtin function name
-   * Alias
-     * Column alias
-   * Datatype
-   * Variable
-   
+ * [Identifier](SQL-capitalization-identifier) 
 
 #### SQL Server
  * [Go statement](SQL-Server-Go-Statement)
