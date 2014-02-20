@@ -40,7 +40,7 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
  * [General rules of indentation](SQL-indentation-general)
  * [SQL block with or without BEGIN/END keyword](SQL-block-indentation)
 
-#### Capitalisation
+#### Capitalization
  * Keywords
    * Customized keywords
  * Identifier
@@ -64,6 +64,9 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
  * [Create function/procedure](SQL-Server-create-function-procedure)
 
 #### [SQL refactor](SQL-refactor)
+
+#### References of format options
+ * Capitalization options
 
 #### Links
  * [Free online SQL formatter](http://www.dpriver.com/pp/sqlformat.htm)
