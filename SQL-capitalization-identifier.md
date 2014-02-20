@@ -28,5 +28,5 @@ Set identifier to preferred [case option](SQL-capitalization-options).
    * [Column name](SQL-capitalization-column)
    * [Function name](SQL-capitalization-function)
    * [Alias](SQL-capitalization-alias)
-   * Datatype
+   * [Datatype](SQL-capitalization-datatype)
    * Variable
