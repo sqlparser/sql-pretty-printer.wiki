@@ -15,3 +15,6 @@
   vLastName  := 'Smith';
   vSSN       := 999999999;
   ```
+
+Reference:
+http://www.dba-oracle.com/t_plsql_code_alignment_standards.htm
