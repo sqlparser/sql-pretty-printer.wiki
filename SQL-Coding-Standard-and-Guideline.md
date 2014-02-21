@@ -74,6 +74,9 @@ In the real-world, organizations adopting a standard for formatting **increase p
 
 #### Types of format option
  * [Capitalization options](SQL-capitalization-options)
+ * List style
+   * Comma option
+ * Align option
 
 #### Links
  * [Free online SQL formatter](http://www.dpriver.com/pp/sqlformat.htm)
