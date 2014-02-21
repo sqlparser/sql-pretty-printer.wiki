@@ -15,3 +15,7 @@ Always use parentheses in expressions containing more than one identifier or lit
       <statements>
   END IF;
   ```
+
+Links:
+
+http://www.dba-oracle.com/t_plsql_code_alignment_standards.htm
