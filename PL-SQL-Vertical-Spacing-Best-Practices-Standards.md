@@ -3,6 +3,7 @@ Vertical spacing helps distance elements in the code from one another, reducing 
 * Before lines containing the keywords IF, ELSE, ELSIF, and EXCEPTION. If the line is preceded by a comment, place the blank line before the comment instead of before the line of text.
 
   ```SQL
+
   --
   -- If the student's grade point average meets the criteria for
   -- mandatory academic counseling, add the student's name and social
