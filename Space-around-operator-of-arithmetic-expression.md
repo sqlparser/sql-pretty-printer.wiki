@@ -22,3 +22,10 @@
          AND 4 > 5; 
   ```
 
+* Do not leave any blank spaces preceding or following the ** operator.
+
+  ```SQL
+  nRaisedNum := nNum**nPower;
+  ```
+
+  Reference: http://www.dba-oracle.com/t_plsql_coding_spacing_standards.htm
