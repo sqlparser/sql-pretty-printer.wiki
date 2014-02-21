@@ -36,3 +36,17 @@ Vertical spacing helps distance elements in the code from one another, reducing 
      <statements>
   END LOOP;
   ```
+
+* Before each exception after the first declared within the EXCEPTION section of a PL/SQL block.
+
+  ```SQL
+  EXCEPTION
+    WHEN NO_DATA_FOUND THEN
+         <statements>
+ 
+    WHEN TOO_MANY_ROWS THEN
+         <statements>
+ 
+    WHEN OTHERS THEN
+         <statements>
+  ```
