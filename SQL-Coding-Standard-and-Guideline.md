@@ -47,6 +47,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
  * [General rules of indentation](SQL-indentation-general)
  * [SQL block with or without BEGIN/END keyword](SQL-block-indentation)
  * [If statement](Indentation-if-statement)
+ * [PL/SQL exception](Indentation-PLSQL-exception)
 
 #### Capitalization
  * [Keywords](SQL-capitalization-keywords)
