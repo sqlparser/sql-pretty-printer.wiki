@@ -23,3 +23,16 @@ Vertical spacing helps distance elements in the code from one another, reducing 
      <statements>
   END IF;
   ```
+
+* Before any line containing the LOOP keyword. Do not place a blank line before source code containing the END LOOP keyword. (As with lines of code containing the IF keyword, keep the comments for a line of code with the comment by placing a blank line before the comment.)
+
+  ```SQL
+  
+  --
+  -- For each student returned by the query, add the student's social
+  -- security number to the PL/SQL table.
+  --
+  FOR Students_rec IN Students_cur LOOP
+     <statements>
+  END LOOP;
+  ```
