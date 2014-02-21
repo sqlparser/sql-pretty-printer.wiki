@@ -10,7 +10,7 @@ Option used to align main keywords or list items.
   WHERE  e.department_id = d.department_id  
   ```
 
-  * Align list items: typename
+  * Align list items: field name
 
   ```SQL
   CREATE TABLE dbo.mytable ( low  int,
@@ -28,7 +28,7 @@ Option used to align main keywords or list items.
    WHERE e.department_id = d.department_id  
   ```
 
-  * Align list items: typename
+  * Align list items: field name
 
   ```SQL
   CREATE TABLE dbo.mytable (   low int,
