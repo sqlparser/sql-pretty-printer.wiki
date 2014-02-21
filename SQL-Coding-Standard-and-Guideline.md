@@ -46,6 +46,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
 #### Indentation
  * [General rules of indentation](SQL-indentation-general)
  * [SQL block with or without BEGIN/END keyword](SQL-block-indentation)
+ * [If statement](Indentation-if-statement)
 
 #### Capitalization
  * [Keywords](SQL-capitalization-keywords)
