@@ -1,4 +1,15 @@
 Option used to align main keywords or list items.
 
 * Align left
+  * Align main keywords
+  
+  ```SQL
+  SELECT e.employee_id, 
+         d.location_id  
+  FROM   employees e,departments d  
+  WHERE  e.department_id = d.department_id  
+  ```
+
+  * Align list items
+
 * Align Right
