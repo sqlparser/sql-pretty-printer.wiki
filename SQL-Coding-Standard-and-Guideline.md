@@ -34,6 +34,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
 
 #### Whitespace
  * Padding
+   * [PL/SQL operators and keywords](Padding-PLSQL-operators-and-keywords)
    * [Space around operator of arithmetic expression](Space-around-operator-of-arithmetic-expression)
    * [Space inside parenthesis of parameter definition of create function/procedure](Space-inside-parenthesis-of-parameter-definition-of-create-function-procedure)
    * [Space inside parenthesis of expression](Space-inside-parenthesis-of-expression)
