@@ -72,7 +72,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
  * [Execute statement](SQL-Server-execute-statement)
  * [Create function/procedure](SQL-Server-create-function-procedure)
 
-#### References of format options
+#### Types of format option
  * [Capitalization options](SQL-capitalization-options)
 
 #### Links
