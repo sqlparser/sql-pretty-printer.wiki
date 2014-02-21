@@ -19,7 +19,7 @@ Define the style that how to format a list of items such as select list, order b
   FROM Production.Product
   ```
 
-  When items were stacked and comma in list was put before items, then there are 2 options to align items.
+  When items were stacked and [comma in list](SQL-list-comma-option) was put before items, then there are 2 options to align items.
 
   * First item align with next items
 
