@@ -48,7 +48,7 @@ Welcome to the sql-pretty-printer wiki! Here we try to create a completed SQL co
 
 #### [SQL refactor](SQL-refactor)
 
-#### HTML and RTF output
+#### [HTML and RTF output](SQL-HTML-and-RTF-output)
 
 #### SQL Server
  * [Go statement](SQL-Server-Go-Statement)
