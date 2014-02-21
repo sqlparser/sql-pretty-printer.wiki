@@ -13,5 +13,5 @@
   ```SQL
   vFirstName := 'Roger';
   vLastName  := 'Smith';
-  vSSN       :=  999999999;
+  vSSN       := 999999999;
   ```
