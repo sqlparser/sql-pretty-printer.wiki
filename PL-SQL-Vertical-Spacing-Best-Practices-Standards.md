@@ -50,3 +50,42 @@ Vertical spacing helps distance elements in the code from one another, reducing 
     WHEN OTHERS THEN
          <statements>
   ```
+
+* Before and after the variable, constant, and type declarations for a PL/SQL block.
+
+  ```SQL
+  PROCEDURE Update_Student_GPA (nSSN IN     number)
+  IS
+ 
+    <declaration>
+    <declaration>
+ 
+  BEGIN
+    <statements>;
+  END Update_Student_GPA;
+  ```
+
+* Following the declaration of the procedure and its parameters
+
+  ```SQL
+  PROCEDURE Update_Student_GPA (nSSN IN     number)
+ 
+  IS
+  ```
+
+* Do not place an empty line before a line containing the END IF keyword. Do place blank lines after the last line of code containing the END IF keyword.
+
+  ```SQL
+  IF (some expression) THEN
+ 
+    IF (some expression) THEN
+ 
+      IF (some expression) THEN
+         <statements>
+      END IF;
+    END IF;
+  END IF;
+ 
+  <statements>
+  ```
+
