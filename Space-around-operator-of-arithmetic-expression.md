@@ -22,7 +22,7 @@
          AND 4 > 5; 
   ```
 
-* Do not leave any blank spaces preceding or following the ** operator.
+* Do not leave any blank spaces preceding or following the ** operator(PL/SQL).
 
   ```SQL
   nRaisedNum := nNum**nPower;
