@@ -76,7 +76,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
  * [Capitalization options](SQL-capitalization-options)
  * [List style](SQL-list-style)
    * [Comma option](SQL-list-comma-option)
- * Align option
+ * [Align option](SQL-align-option)
 
 #### Links
  * [Free online SQL formatter](http://www.dpriver.com/pp/sqlformat.htm)
