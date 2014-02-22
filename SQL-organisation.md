@@ -29,6 +29,12 @@ Before set coding style for SQL, it's helpful to have a high view of SQL.
     
     **WHERE** is main keyword, **salary > 1000** is argument.
 
+  But not all clauses including main keyword, column definition in create table statement is such an example. it defines like this.
+
+  ```SQL
+  columnName datatype
+  ```
+
 * SQL subquery
   Subquery is a special form of select statement can be occurs in different parts of a statement.   
 
