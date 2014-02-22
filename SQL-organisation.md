@@ -1,4 +1,4 @@
-Before set coding style for SQL, it's helpful to have a high view of SQL structure.
+Different parts of SQL defined here was aimed to help formatting SQL in a consistent style.
 
 * SQL script
   
