@@ -79,6 +79,8 @@ In the real-world, organizations adopting a standard for formatting **increase p
    * [Comma option](SQL-list-comma-option)
  * [Align option](SQL-align-option)
 
+#### [How SQL is organized](SQL-organisation)
+
 #### Links
  * [Free online SQL formatter](http://www.dpriver.com/pp/sqlformat.htm)
  * [SQL formatter desktop version](http://www.dpriver.com/products/sqlpp/desktop_index.php)
