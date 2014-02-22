@@ -2,7 +2,7 @@ Before set coding style for SQL, it's helpful to have a high view of SQL.
 
 * SQL script
   
-Consists of one of more SQL statement, Typically, it was saved in a file.
+  Consists of one of more SQL statement, Typically, it was saved in a file.
 
 * SQL statement
 * SQL block
