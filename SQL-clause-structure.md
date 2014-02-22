@@ -12,3 +12,8 @@ Take this select list for example:
 
 **SELECT** is main keyword, **top 10** is option, **name, department, location** is arguments.
 
+```SQL
+WHERE salary > 1000
+```
+
+**WHERE** is main keyword, **salary > 1000** is argument.
