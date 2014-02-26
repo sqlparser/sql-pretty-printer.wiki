@@ -10,7 +10,7 @@
     ```
 * into item in new line, indented by 1 to n
 
-  > *Option:*  **fmt005_select_into_clause_in_newline** = **false**, type: **TFmtBoolean**.
+  > *Option:*  **fmt005_select_into_clause_in_newline** = **true**, type: **TFmtBoolean**.
 
   > *Option:*  **fmt006_select_into_clause_indent** = **n**, type: **int**.
 
