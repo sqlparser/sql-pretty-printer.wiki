@@ -3,8 +3,8 @@ Define the style that how to format a list of items such as select list, order b
 ##### Type definition
  * Type name: TFmtListStyle
  * Available values:
-  * 0: fit_into_one_line
-  * 1: stacked 
+  * value: 0, text: fit_into_one_line
+  * value: 1, text: stacked 
 
 
 ##### Samples
