@@ -4,6 +4,8 @@
 
     * First table source item in the same line as FROM keyword
     
+        > *Option:*  **fmt009_select_table_in_newline** = **false**, type: **TFmtBoolean**.
+
         ```SQL
         SELECT e.employee_id,
                e.last_name,
@@ -13,6 +15,10 @@
         ```    
         
     * First table source in new line, indent by 1 or n
+
+        > *Option:*  **fmt009_select_table_in_newline** = **true**, type: **TFmtBoolean**.
+
+        > *Option:*  **fmt010_select_table_indent** = **n**, type: **int**.
 
         ```SQL
         SELECT e.employee_id,
