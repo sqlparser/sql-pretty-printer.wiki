@@ -1,4 +1,7 @@
 * Table sources in the same line
+
+  > *Option:*  **fmt007_select_table_list_style** = **fit_into_one_line**, type: **TFmtListStyle**.
+
     * First table source item in the same line as FROM keyword
     
         ```SQL
@@ -22,6 +25,9 @@
 
     
 * Stacked table source
+
+  > *Option:*  **fmt007_select_table_list_style** = **stacked**, type: **TFmtListStyle**.
+
     * First table source item in the same line as FROM keyword
      * comma after item
     
