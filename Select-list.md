@@ -5,6 +5,7 @@
 * select list in the same line as SELECT keyword
 
   > *Option:*  **fmt002_select_list_in_newline** = **false**, type: **TFmtBoolean**.
+
   > *Option:*  **fmt003_select_list_comma_option** = **after_item_with_1_space**, type: **TFmtCommaOption**.
 
   ```SQL
