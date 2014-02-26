@@ -25,6 +25,7 @@
 
 #### Stacked select list
 > *Option:*  **fmt001_select_list_style** = **stacked**, type: **TFmtListStyle**.
+
 * First select list item in the same line as SELECT keyword
  * comma after list item
 
