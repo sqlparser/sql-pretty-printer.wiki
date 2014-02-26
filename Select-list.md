@@ -42,6 +42,8 @@
     ```
  * comma before list item, first item align with comma
 
+    > *Option:*  **fmt003_select_list_comma_option** = **before_item_inside_list**, type: **TFmtCommaOption**.
+
     ```SQL
     SELECT Name
            ,ProductNumber
@@ -52,6 +54,8 @@
 
   * comma before list item, first item align with following items
 
+    > *Option:*  **fmt003_select_list_comma_option** = **before_item_outside_list**, type: **TFmtCommaOption**.
+
     ```SQL
     SELECT Name
           ,ProductNumber
@@ -60,6 +64,11 @@
     ORDER BY Name ASC;
     ```
   * comma before list item, first item align with following item, space between comma and list item is 1 or n
+
+    > *Option:*  **fmt003_select_list_comma_option** = **before_item_outside_list_with_n_space**, type: **TFmtCommaOption**.
+
+    > *Option:*  **fmt004_select_list_comma_space** = **n**, type: **int**.
+
 
     ```SQL
     SELECT Name
