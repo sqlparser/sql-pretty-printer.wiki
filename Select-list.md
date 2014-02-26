@@ -1,5 +1,7 @@
 #### All items in a single line if possible (**fmt0001_select_list_style = fit_into_one_line**)
 
+> **Tip:** Using **Google Drive**, you can create collaborative documents to work in real time with other users. Just check the box `Create a real time collaborative document` in the dialog options when exporting to Google Drive.
+
  ```
  format option: fmt0001_select_list_in_newline
  type: TFmtBoolean
