@@ -8,3 +8,5 @@
 * fmt008_select_list_indent 
 * fmt009_select_table_in_newline 
 * fmt010_select_table_indent 
+* fmt011_select_table_list_comma_option 
+* fmt012_select_table_list_comma_space 
