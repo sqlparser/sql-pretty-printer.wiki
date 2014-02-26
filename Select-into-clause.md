@@ -1,5 +1,7 @@
 * into item in the same line as INTO keyword
 
+  > *Option:*  **fmt005_select_into_clause_in_newline** = **false**, type: **TFmtBoolean**.
+
     ```SQL
     SELECT Lastname, 
            Firstname 
@@ -7,6 +9,10 @@
     FROM   Persons 
     ```
 * into item in new line, indented by 1 to n
+
+  > *Option:*  **fmt005_select_into_clause_in_newline** = **false**, type: **TFmtBoolean**.
+
+  > *Option:*  **fmt006_select_into_clause_indent** = **n**, type: **int**.
 
     ```SQL
     SELECT Lastname, 
