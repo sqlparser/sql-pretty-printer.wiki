@@ -78,6 +78,9 @@
     ORDER BY Name ASC;
     ```
 * First select list item in new line
+
+ > *Option:*  **fmt008_select_list_indent** = **n**, type: **int**.
+
  * comma after list item
 
     ```SQL
