@@ -1,5 +1,14 @@
 Comma option is used to set style of comma in list items, so it's valid only when used with [list option](SQL-list-style).
 
+##### Type definition
+* Type name: TFmtCommaOption
+* Available values:
+  * 0: after_item
+  * 1: after_item_with_space
+  * 2: before_item_inside_list
+  * 3: before_item_outside_list
+  * 4: before_item_outside_list_with_n_space
+
 * After item
 
   ```SQL
@@ -23,7 +32,16 @@ Comma option is used to set style of comma in list items, so it's valid only whe
   ORDER BY Name ASC;
   ```
 
-* Before item
+* Before item and inside list
+
+  ```SQL
+  SELECT Name
+         ,ProductNumber
+         ,ListPrice AS Price
+  FROM Production.Product
+  ```
+
+* Before item and outside list
 
   ```SQL
   SELECT Name
@@ -32,7 +50,7 @@ Comma option is used to set style of comma in list items, so it's valid only whe
   FROM Production.Product
   ```
 
-* Before item and preceded by 1 or n space(s) 
+* Before item and outside list and preceded by 1 or n space(s) 
 
   ```SQL
   SELECT Name
