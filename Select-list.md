@@ -1,10 +1,10 @@
 #### All items in a single line if possible 
 
-> *Option:*  **fmt0001_select_list_style** = **fit_into_one_line**, type: **TFmtListStyle**.
+> *Option:*  **fmt001_select_list_style** = **fit_into_one_line**, type: **TFmtListStyle**.
 
 * select list in the same line as SELECT keyword
 
-  > *Option:*  **fmt0002_select_list_in_newline** = **false**, type: **TFmtBoolean**.
+  > *Option:*  **fmt002_select_list_in_newline** = **false**, type: **TFmtBoolean**.
 
   ```SQL
   SELECT Name, ProductNumber, ListPrice AS Price
@@ -13,6 +13,8 @@
   ```
 
 * select list in a newline 
+
+  > *Option:*  **fmt002_select_list_in_newline** = **false**, type: **TFmtBoolean**.
 
   ```SQL
   SELECT 
