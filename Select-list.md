@@ -1,10 +1,10 @@
 #### All items in a single line if possible
 
-` format option: fmt0001_select_list_in_newline
+  format option: fmt0001_select_list_in_newline
  
-   type: TFmtBoolean
-
-   value: 0`
+  type: TFmtBoolean
+ 
+  value: 0`
 
 * select list in the same line as SELECT keyword
 
