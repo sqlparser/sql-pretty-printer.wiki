@@ -6,11 +6,13 @@
     
         > *Option:*  **fmt009_select_table_in_newline** = **false**, type: **TFmtBoolean**.
 
+        > *Option:*  **fmt011_select_table_list_comma_option** = **after_item_with_1_space**, type: **TFmtCommaOption**.
+
         ```SQL
         SELECT e.employee_id,
                e.last_name,
                e.department_id
-        FROM   employees e,departments d
+        FROM   employees e, departments d
         WHERE  e.department_id = d.department_id 
         ```    
         
