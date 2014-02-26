@@ -78,6 +78,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
  * [List style](SQL-list-style)
    * [Comma option](SQL-list-comma-option)
  * [Align option](SQL-align-option)
+ * [Boolean option](SQL-format-boolean-option)
 
 #### [How SQL is organized](SQL-organisation)
 
