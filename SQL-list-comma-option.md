@@ -4,7 +4,7 @@ Comma option is used to set style of comma in list items, so it's valid only whe
 * Type name: TFmtCommaOption
 * Available values:
   * 0: after_item
-  * 1: after_item_with_space
+  * 1: after_item_with_1_space
   * 2: before_item_inside_list
   * 3: before_item_outside_list
   * 4: before_item_outside_list_with_n_space
