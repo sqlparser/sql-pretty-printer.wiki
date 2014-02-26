@@ -1,6 +1,11 @@
 Define the style that how to format a list of items such as select list, order by list, parameters and etc.
 
 ##### Type definition
+ * Type name: TFmtListStyle
+ * Available values:
+  * 0: fit_into_one_line
+  * 1: stacked 
+
 
 * Fit into one line 
 
