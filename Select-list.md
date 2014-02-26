@@ -2,13 +2,9 @@
 
 > *Option:*  **fmt0001_select_list_style** = **fit_into_one_line**, type: **TFmtListStyle**.
 
- ```
- format option: fmt0001_select_list_in_newline
- type: TFmtBoolean
- value: 0
- ``` 
-
 * select list in the same line as SELECT keyword
+
+  > *Option:*  **fmt0002_select_list_in_newline** = **false**, type: **TFmtBoolean**.
 
   ```SQL
   SELECT Name, ProductNumber, ListPrice AS Price
