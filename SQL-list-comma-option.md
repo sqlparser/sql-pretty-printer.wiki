@@ -9,6 +9,7 @@ Comma option is used to set style of comma in list items, so it's valid only whe
   * 3: before_item_outside_list
   * 4: before_item_outside_list_with_n_space
 
+##### Sampels
 * After item
 
   ```SQL
