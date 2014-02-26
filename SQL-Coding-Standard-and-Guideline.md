@@ -80,6 +80,8 @@ In the real-world, organizations adopting a standard for formatting **increase p
  * [Align option](SQL-align-option)
  * [Boolean option](SQL-format-boolean-option)
 
+#### [List of format options](List-of-format-options)
+
 #### [How SQL is organized](SQL-organisation)
 
 #### Links
