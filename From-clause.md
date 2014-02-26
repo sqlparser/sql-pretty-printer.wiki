@@ -37,6 +37,8 @@
     * First table source item in the same line as FROM keyword
      * comma after item
     
+        > *Option:*  **fmt011_select_table_list_comma_option** = **after_item**, type: **TFmtCommaOption**.
+
         ```SQL
         SELECT e.employee_id,
                e.last_name,
@@ -48,6 +50,8 @@
         
      * comma before item, first item align with comma
     
+        > *Option:*  **fmt011_select_table_list_comma_option** = **before_item_inside_list**, type: **TFmtCommaOption**.
+
         ```SQL
         SELECT e.employee_id,
                e.last_name,
@@ -59,6 +63,8 @@
     
      * comma before item, first item align following items.
     
+        > *Option:*  **fmt011_select_table_list_comma_option** = **before_item_outside_list**, type: **TFmtCommaOption**.
+
         ```SQL
         SELECT e.employee_id,
                e.last_name,
@@ -69,6 +75,11 @@
         ```
      * comma before item, first item align following items, space between comma and item is 1 or n.
     
+        > *Option:*  **fmt011_select_table_list_comma_option** = **before_item_outside_list_with_n_space**, type: **TFmtCommaOption**.
+
+        > *Option:*  **fmt012_select_table_list_comma_space** = **n**, type: **int**.
+
+
         ```SQL
         SELECT e.employee_id,
                e.last_name,
