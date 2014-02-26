@@ -6,3 +6,5 @@
 * fmt006_select_into_clause_indent
 * fmt007_select_table_list_style 
 * fmt008_select_list_indent 
+* fmt009_select_table_in_newline 
+* fmt010_select_table_indent 
