@@ -1,4 +1,4 @@
-#### All items in a single line if possible
+#### All items in a single line if possible (**fmt0001_select_list_style = fit_into_one_line**)
 
  ```
  format option: fmt0001_select_list_in_newline
