@@ -1,6 +1,6 @@
 #### All items in a single line if possible 
 
-> **Option:** name: **fmt0001_select_list_style**, type: TFmtListStyle, value:  fit_into_one_line
+> **Option:** name: *fmt0001_select_list_style*, type: *TFmtListStyle*, value:  *fit_into_one_line*
 
  ```
  format option: fmt0001_select_list_in_newline
