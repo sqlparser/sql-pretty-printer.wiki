@@ -14,7 +14,7 @@
 
 * select list in a newline 
 
-  > *Option:*  **fmt002_select_list_in_newline** = **false**, type: **TFmtBoolean**.
+  > *Option:*  **fmt002_select_list_in_newline** = **true**, type: **TFmtBoolean**.
 
   ```SQL
   SELECT 
@@ -24,6 +24,7 @@
   ```
 
 #### Stacked select list
+> *Option:*  **fmt001_select_list_style** = **stacked**, type: **TFmtListStyle**.
 * First select list item in the same line as SELECT keyword
  * comma after list item
 
