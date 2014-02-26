@@ -28,6 +28,8 @@
 
 * First select list item in the same line as SELECT keyword
  * comma after list item
+ 
+    > *Option:*  **fmt003_select_list_comma_option** = **after_item**, type: **TFmtCommaOption**.
 
     ```SQL
     SELECT Name, 
