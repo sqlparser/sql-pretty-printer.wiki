@@ -16,7 +16,8 @@
     * Table in join clause at new line
 
       > *Option:*  **fmt014_join_table_in_newline** = **true**, type: **TFmtBoolean**.
-      > *Option:*  **fmt015_join_table_indent** = **n**, type: **int**.
+
+      > *Option:*  **fmt015_join_table_indent** = **4**, type: **int**.
 
       ```SQL
       SELECT p.Name, sod.SalesOrderID
@@ -41,6 +42,8 @@
       ```
 
     * Join table in new line
+
+      > *Option:*  **fmt015_join_table_indent** = **2**, type: **int**.
 
       ```SQL
       SELECT p.Name, sod.SalesOrderID
