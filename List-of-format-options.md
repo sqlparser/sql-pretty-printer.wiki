@@ -13,3 +13,4 @@
 * fmt013_join_indent
 * fmt014_join_table_in_newline
 * fmt015_join_table_indent
+* fmt016_join_on_in_newline
