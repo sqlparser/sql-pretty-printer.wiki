@@ -17,6 +17,17 @@
       ON p.ProductID = sod.ProductID
       ```
 
+    * Table in join clause at new line
+
+      ```SQL
+      SELECT p.Name, sod.SalesOrderID
+      FROM            
+          Production.Product AS p
+      LEFT OUTER JOIN 
+          Sales.SalesOrderDetail AS sod
+      ON p.ProductID = sod.ProductID
+      ```
+
 * Join clause at the sub level with from clause
 
 * First table source in the same line as FROM keyword
