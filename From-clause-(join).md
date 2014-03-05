@@ -70,9 +70,10 @@
       ```
 
  * On a new line 
-   * Align with table source
 
-      > *Option:*  **fmt015_join_on_in_newline** = **true**, type: **TFmtBoolean**.
+   > *Option:*  **fmt015_join_on_in_newline** = **true**, type: **TFmtBoolean**.
+
+   * Align with table source
 
       ```SQL
       SELECT p.Name, sod.SalesOrderID
