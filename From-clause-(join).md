@@ -34,6 +34,8 @@
 
     * Join table not in new line
 
+      > *Option:*  **fmt014_join_table_in_newline** = **false**, type: **TFmtBoolean**.
+
       ```SQL
       SELECT p.Name, sod.SalesOrderID
       FROM Production.Product AS p
@@ -42,6 +44,8 @@
       ```
 
     * Join table in new line
+
+      > *Option:*  **fmt014_join_table_in_newline** = **false**, type: **TFmtBoolean**.
 
       > *Option:*  **fmt015_join_table_indent** = **2**, type: **int**.
 
