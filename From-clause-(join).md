@@ -1,5 +1,4 @@
-* First table source in the same line as FROM keyword
- * Join keyword align with FROM keyword
+* Join clause at the same level with from clause
     * Do not Align first table source with following table source
 
       ```SQL
@@ -17,6 +16,11 @@
       LEFT OUTER JOIN Sales.SalesOrderDetail AS sod
       ON p.ProductID = sod.ProductID
       ```
+
+* Join clause at the sub level with from clause
+
+* First table source in the same line as FROM keyword
+ * Join keyword align with FROM keyword
 
  * Join keyword align with first table source
       ```SQL
