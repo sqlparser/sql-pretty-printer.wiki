@@ -2,7 +2,9 @@
 
   > *Option:*  **fmt013_join_indent** = **0**, type: **int**.
 
-    * Do not Align first table source with following table source
+    * Table in join clause not at new line
+
+      > *Option:*  **fmt014_join_table_in_newline** = **false**, type: **TFmtBoolean**.
 
       ```SQL
       SELECT p.Name, sod.SalesOrderID
@@ -11,16 +13,10 @@
       ON p.ProductID = sod.ProductID
       ```
 
-    * Align first table source with following table source
-
-      ```SQL
-      SELECT p.Name, sod.SalesOrderID
-      FROM            Production.Product AS p
-      LEFT OUTER JOIN Sales.SalesOrderDetail AS sod
-      ON p.ProductID = sod.ProductID
-      ```
-
     * Table in join clause at new line
+
+      > *Option:*  **fmt014_join_table_in_newline** = **true**, type: **TFmtBoolean**.
+      > *Option:*  **fmt015_join_table_indent** = **n**, type: **int**.
 
       ```SQL
       SELECT p.Name, sod.SalesOrderID
@@ -32,6 +28,9 @@
       ```
 
 * Join clause at the sub level with from clause
+  
+  > *Option:*  **fmt013_join_indent** = **5**, type: **int**.
+
     * Join table not in new line
 
       ```SQL
