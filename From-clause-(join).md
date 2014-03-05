@@ -1,4 +1,7 @@
 * Join clause at the same level with from clause
+
+  > *Option:*  **fmt013_join_indent** = **0**, type: **int**.
+
     * Do not Align first table source with following table source
 
       ```SQL
