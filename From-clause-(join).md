@@ -45,7 +45,7 @@
 
     * Join table in new line
 
-      > *Option:*  **fmt014_join_table_in_newline** = **false**, type: **TFmtBoolean**.
+      > *Option:*  **fmt014_join_table_in_newline** = **true**, type: **TFmtBoolean**.
 
       > *Option:*  **fmt015_join_table_indent** = **2**, type: **int**.
 
@@ -60,6 +60,8 @@
 * ON condition
  * On the same line with table source
 
+      > *Option:*  **fmt015_join_on_in_newline** = **false**, type: **TFmtBoolean**.
+
       ```SQL
       SELECT p.Name, sod.SalesOrderID
       FROM 
@@ -69,6 +71,8 @@
 
  * On a new line 
    * Align with table source
+
+      > *Option:*  **fmt015_join_on_in_newline** = **true**, type: **TFmtBoolean**.
 
       ```SQL
       SELECT p.Name, sod.SalesOrderID
