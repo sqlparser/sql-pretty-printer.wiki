@@ -60,7 +60,7 @@
 * ON condition
  * On the same line with table source
 
-      > *Option:*  **fmt015_join_on_in_newline** = **false**, type: **TFmtBoolean**.
+      > *Option:*  **fmt016_join_on_in_newline** = **false**, type: **TFmtBoolean**.
 
       ```SQL
       SELECT p.Name, sod.SalesOrderID
@@ -71,7 +71,7 @@
 
  * On a new line 
 
-   > *Option:*  **fmt015_join_on_in_newline** = **true**, type: **TFmtBoolean**.
+   > *Option:*  **fmt016_join_on_in_newline** = **true**, type: **TFmtBoolean**.
 
    * Align with table source
 
