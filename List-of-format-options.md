@@ -10,3 +10,6 @@
 * fmt010_select_table_indent 
 * fmt011_select_table_list_comma_option 
 * fmt012_select_table_list_comma_space 
+* fmt013_join_indent
+* fmt014_join_table_in_newline
+* fmt015_join_table_indent
