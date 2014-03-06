@@ -29,3 +29,10 @@
 * fmt029_orderby_list_indent
 * fmt030_orderby_list_comma_option
 * fmt031_orderby_list_comma_space
+* fmt032_subquery_in_newline
+* fmt033_subquery_start_parenthesis_in_newline
+* fmt034_subquery_start_parenthesis_indent
+* fmt035_subquery_end_parenthesis_in_newline
+* fmt036_subquery_end_parenthesis_indent
+* fmt037_subquery_select_keyword_in_newline
+* fmt038_subquery_select_keyword_indent
