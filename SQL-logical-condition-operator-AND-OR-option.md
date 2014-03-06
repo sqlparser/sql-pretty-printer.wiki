@@ -29,3 +29,33 @@ AND/OR option is used to set format option of AND/OR operator in condition.
   WHERE  e.department_id = d.department_id
          AND e.last_name = 'Matos';  
   ```
+
+* AND/OR at the begin of line, outside expression.
+
+  ```SQL
+  SELECT e.employee_id, 
+         d.location_id  
+  FROM   employees e,departments d  
+  WHERE  e.department_id = d.department_id
+     AND e.last_name = 'Matos';  
+  ```
+
+* AND/OR at the begin of line, left align with main keyword WHERE.
+
+  ```SQL
+  SELECT e.employee_id, 
+         d.location_id  
+  FROM   employees e,departments d  
+  WHERE  e.department_id = d.department_id
+  AND    e.last_name = 'Matos';  
+  ```
+
+* AND/OR at the begin of line, right align with main keyword WHERE.
+
+  ```SQL
+  SELECT e.employee_id, 
+         d.location_id  
+  FROM   employees e,departments d  
+  WHERE  e.department_id = d.department_id
+    AND  e.last_name = 'Matos';  
+  ```
