@@ -63,6 +63,10 @@
         
     
   * First item in new line, indent by 1 or n
+    > *Option:*  **fmt028_orderby_list_in_newline** = **true**, type: **TFmtBoolean**.
+
+    > *Option:*  **fmt029_orderby_list_indent** = **n**, type: **int**.
+
     * Comma at the end of line 
         
         ```SQL
