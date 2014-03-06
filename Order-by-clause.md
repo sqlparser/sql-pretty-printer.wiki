@@ -1,4 +1,6 @@
 * Order items fit in the same line
+  > *Option:*  **fmt027_orderby_list_style** = **fit_into_one_line**, type: **TFmtListStyle**.
+
   * First item in the same line as ORDER BY keyword
 
      ```SQL
