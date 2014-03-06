@@ -11,7 +11,7 @@
 
     - AND/OR keyword at the end of line
 
-    > *Option:*  **fmt019_where_condition_andor** = **at_the_end_of_line**, type: **TFmtANDOR**.
+     > *Option:*  **fmt019_where_condition_andor** = **at_the_end_of_line**, type: **TFmtANDOR**.
 
     ```SQL
     SELECT e.employee_id, 
