@@ -79,6 +79,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
    * [Comma option](SQL-list-comma-option)
  * [Align option](SQL-align-option)
  * [Boolean option](SQL-format-boolean-option)
+ * [Logical condition operator AND OR option]()
 
 #### [List of format options](List-of-format-options)
 
