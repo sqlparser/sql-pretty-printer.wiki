@@ -54,7 +54,7 @@
         
     * Comma at the begin of line, align items
     
-        > *Option:*  **fmt023_groupby_list_comma_option** = **before_item_inside_list**, type: **TFmtCommaOption**.
+        > *Option:*  **fmt023_groupby_list_comma_option** = **before_item_outside_list**, type: **TFmtCommaOption**.
 
         ```SQL
         SELECT Subject, Semester, Count(*)
@@ -64,7 +64,11 @@
         ```
 
     * Comma at the begin of line, align items, space between comma and item is 1 or n
+
+        > *Option:*  **fmt023_groupby_list_comma_option** = **before_item_outside_list_with_n_space**, type: **TFmtCommaOption**.
     
+        > *Option:*  **fmt024_groupby_list_comma_space** = **n**, type: **int**.
+
         ```SQL
         SELECT Subject, Semester, Count(*)
         FROM [Subject_Selection]
