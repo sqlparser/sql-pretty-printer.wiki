@@ -2,7 +2,6 @@ AND/OR option is used to set format option of AND/OR operator in condition.
 
 ##### Type definition
 * Type name: TFmtANDOR
-
 * Available values:
   * value: 0, text: at_the_end_of_line
   * value: 1, text: at_the_begin_of_line
