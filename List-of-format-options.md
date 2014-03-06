@@ -18,3 +18,7 @@
 * fmt018_where_condition_indent
 * fmt019_where_condition_andor
 * fmt020_groupby_list_style 
+* fmt021_groupby_list_in_newline
+* fmt022_groupby_list_indent
+* fmt023_groupby_list_comma_option
+* fmt024_groupby_list_comma_space
