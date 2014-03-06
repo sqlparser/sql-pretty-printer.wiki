@@ -1,4 +1,7 @@
 * All items in the same line
+
+  > *Option:*  **fmt020_groupby_list_style** = **fit_into_one_line**, type: **TFmtListStyle**.
+
   * First item in the same line with GROUP BY keyword
 
     ```SQL
