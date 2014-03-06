@@ -41,7 +41,7 @@
 
 * Condition in new line, indented from 1 to n
 
-    > *Option:*  **fmt017_where_condition_in_newline** = **false**, type: **TFmtBoolean**.
+    > *Option:*  **fmt017_where_condition_in_newline** = **true**, type: **TFmtBoolean**.
 
     > *Option:*  **fmt018_where_condition_indent** = **n**, type: **int**.
 
