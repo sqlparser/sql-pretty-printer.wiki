@@ -24,3 +24,8 @@
 * fmt024_groupby_list_comma_space
 * fmt025_having_condition_in_newline
 * fmt026_having_condition_indent 
+* fmt027_orderby_list_style 
+* fmt028_orderby_list_in_newline
+* fmt029_orderby_list_indent
+* fmt030_orderby_list_comma_option
+* fmt031_orderby_list_comma_space
