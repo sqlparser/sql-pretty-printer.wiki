@@ -22,3 +22,5 @@
 * fmt022_groupby_list_indent
 * fmt023_groupby_list_comma_option
 * fmt024_groupby_list_comma_space
+* fmt025_having_condition_in_newline
+* fmt026_having_condition_indent 
