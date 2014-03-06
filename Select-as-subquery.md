@@ -17,7 +17,6 @@
 
     > *Option:*  **fmt038_subquery_select_keyword_indent** = **n**, type: **TFmtBoolean**.
 
-
     ```SQL
     SELECT SUM (Sales) FROM Store_Information
     WHERE Store_Name IN (
@@ -32,8 +31,6 @@
 
     > *Option:*  **fmt037_subquery_select_keyword_in_newline** = **false**, type: **TFmtBoolean**.
 
-
-
     ```SQL
     SELECT SUM (Sales) FROM Store_Information
     WHERE Store_Name IN 
@@ -41,39 +38,25 @@
             WHERE Region_Name = 'West');
     ```
 
-* Subquery in the same line with EXISTS keyword
+  * Start parenthesis in in newline
+    > *Option:*  **fmt033_subquery_start_parenthesis_in_newline** = **false**, type: **TFmtBoolean**.
 
-  ```SQL
-  SELECT SUM(Sales) FROM Store_Information
-  WHERE EXISTS (SELECT * FROM Geography
-                WHERE Region_Name = 'West');
-  ```
+    > *Option:*  **fmt034_subquery_start_parenthesis_indent** = **n**, type: **TFmtBoolean**.
 
-* Subquery in new line after EXISTS keyword
+    > *Option:*  **fmt037_subquery_select_keyword_in_newline** = **true**, type: **TFmtBoolean**.
 
-  ```SQL
-  SELECT SUM(Sales) FROM Store_Information
-  WHERE EXISTS 
-        (SELECT * FROM Geography
-         WHERE Region_Name = 'West');
-  ```
+    > *Option:*  **fmt038_subquery_select_keyword_indent** = **n**, type: **TFmtBoolean**.
 
-* Subquery in the same line with comparison operator
+    ```SQL
+    SELECT SUM (Sales) FROM Store_Information
+    WHERE Store_Name IN 
+           (
+             SELECT Store_Name FROM Geography
+             WHERE Region_Name = 'West');
+    ```
 
-  ```SQL
-  SELECT SUM (Sales) FROM Store_Information
-  WHERE Store_Name = (SELECT Store_Name FROM Geography
-                       WHERE Region_Name = 'West');
-  ```
 
-* Subquery in new line after comparison operator
 
-  ```SQL
-  SELECT SUM (Sales) FROM Store_Information
-  WHERE Store_Name =
-         (SELECT Store_Name FROM Geography
-          WHERE Region_Name = 'West');
-  ```
 
 * Put comparison operator after subquery into new line
   ```SQL
