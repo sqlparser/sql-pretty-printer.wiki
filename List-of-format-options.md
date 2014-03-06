@@ -17,3 +17,4 @@
 * fmt017_where_condition_in_newline
 * fmt018_where_condition_indent
 * fmt019_where_condition_andor
+* fmt020_groupby_list_style 
