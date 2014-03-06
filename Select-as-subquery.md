@@ -1,4 +1,5 @@
 * Subquery at the same line with IN keyword
+  > *Option:*  **fmt032_subquery_in_newline** = **false**, type: **TFmtBoolean**.
 
   ```SQL
   SELECT SUM (Sales) FROM Store_Information
@@ -7,13 +8,22 @@
   ```
 
 * Subquery in new line after IN keyword
+  > *Option:*  **fmt032_subquery_in_newline** = **true**, type: **TFmtBoolean**.
 
-  ```SQL
-  SELECT SUM (Sales) FROM Store_Information
-  WHERE Store_Name IN 
-         (SELECT Store_Name FROM Geography
-          WHERE Region_Name = 'West');
-  ```
+  * Start parenthesis in not in newline
+    > *Option:*  **fmt033_subquery_start_parenthesis_in_newline** = **false**, type: **TFmtBoolean**.
+
+    > *Option:*  **fmt037_subquery_select_keyword_in_newline** = **true**, type: **TFmtBoolean**.
+
+    > *Option:*  **fmt038_subquery_select_keyword_indent** = **n**, type: **TFmtBoolean**.
+
+
+    ```SQL
+    SELECT SUM (Sales) FROM Store_Information
+    WHERE Store_Name IN (
+            SELECT Store_Name FROM Geography
+            WHERE Region_Name = 'West');
+    ```
 
 * Subquery in the same line with EXISTS keyword
 
