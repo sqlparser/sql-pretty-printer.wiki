@@ -23,6 +23,8 @@
 
     - AND/OR keyword at the begin of line, align with condition
 
+    > *Option:*  **fmt019_where_condition_andor** = **at_the_begin_of_line**, type: **TFmtANDOR**.
+
     ```SQL
     SELECT e.employee_id, 
            d.location_id  
@@ -32,6 +34,8 @@
     ```
 
     - AND/OR keyword at the begin of line, align with WHERE keyword
+
+    > *Option:*  **fmt019_where_condition_andor** = **at_the_begin_of_line_right_align_with_main_keyword**, type: **TFmtANDOR**.
 
     ```SQL
     SELECT e.employee_id, 
@@ -78,6 +82,8 @@
     ```
 
     - AND/OR keyword at the begin of line, align with WHERE keyword
+
+    > *Option:*  **fmt019_where_condition_andor** = **at_the_begin_of_line_outside**, type: **TFmtANDOR**.
 
     ```SQL
     SELECT e.employee_id, 
