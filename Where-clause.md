@@ -11,7 +11,7 @@
 
     - AND/OR keyword at the end of line
 
-     > *Option:*  **fmt019_where_condition_andor** = **at_the_end_of_line**, type: **TFmtANDOR**.
+      > *Option:*  **fmt019_where_condition_andor** = **at_the_end_of_line**, type: **TFmtANDOR**.
 
     ```SQL
     SELECT e.employee_id, 
@@ -23,7 +23,7 @@
 
     - AND/OR keyword at the begin of line, align with condition
 
-    > *Option:*  **fmt019_where_condition_andor** = **at_the_begin_of_line**, type: **TFmtANDOR**.
+      > *Option:*  **fmt019_where_condition_andor** = **at_the_begin_of_line**, type: **TFmtANDOR**.
 
     ```SQL
     SELECT e.employee_id, 
@@ -35,7 +35,7 @@
 
     - AND/OR keyword at the begin of line, align with WHERE keyword
 
-    > *Option:*  **fmt019_where_condition_andor** = **at_the_begin_of_line_right_align_with_main_keyword**, type: **TFmtANDOR**.
+      > *Option:*  **fmt019_where_condition_andor** = **at_the_begin_of_line_right_align_with_main_keyword**, type: **TFmtANDOR**.
 
     ```SQL
     SELECT e.employee_id, 
@@ -83,7 +83,7 @@
 
     - AND/OR keyword at the begin of line, align with WHERE keyword
 
-    > *Option:*  **fmt019_where_condition_andor** = **at_the_begin_of_line_outside**, type: **TFmtANDOR**.
+      > *Option:*  **fmt019_where_condition_andor** = **at_the_begin_of_line_outside**, type: **TFmtANDOR**.
 
     ```SQL
     SELECT e.employee_id, 
