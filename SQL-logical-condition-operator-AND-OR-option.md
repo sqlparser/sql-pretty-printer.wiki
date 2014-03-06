@@ -10,3 +10,12 @@ AND/OR option is used to set format option of AND/OR operator in condition.
   * value: 4, text: at_the_begin_of_line_right_align_with_main_keyword
 
 ##### Samples
+* At the end of line
+
+  ```SQL
+  SELECT e.employee_id, 
+         d.location_id  
+  FROM   employees e,departments d  
+  WHERE  e.department_id = d.department_id
+         AND e.last_name = 'Matos';  
+  ```
