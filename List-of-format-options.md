@@ -14,3 +14,5 @@
 * fmt014_join_table_in_newline
 * fmt015_join_table_indent
 * fmt016_join_on_in_newline
+* fmt017_where_condition_in_newline
+* fmt018_where_condition_indent
