@@ -1,14 +1,10 @@
 * Fields fit into one line
-  * Fields in the same line as CREATE TABLE keyword
+  > *Option:*  **fmt068_createtable_fit_into_one_line** = **true**, type: **TFmtBoolean**.
+
+  Try to fit statement into one line when length less than line width, it's this option is false, then won't try to do this.
 
     ```SQL
     CREATE TABLE dbo.mytable ( low int, high int, myavg AS (low + high)/2 ) ;
-    ```
-  * Fields in new line, indent by 1 or n
-
-    ```SQL
-    CREATE TABLE dbo.mytable 
-      ( low int, high int, myavg AS (low + high)/2 ) ;
     ```
 
 * Stacked fields
