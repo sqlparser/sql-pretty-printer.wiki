@@ -18,6 +18,10 @@
 
 
 * Column list/value list fit into one line if possible
+  > *Option:*  **fmt040_insert_column_list_style** = **fit_into_one_line**, type: **TFmtListStyle**.
+  
+  > *Option:*  **fmt041_insert_value_list_style** = **fit_into_one_line**, type: **TFmtListStyle**.
+
     * VALUES keyword left align with INSERT keyword
  
         ```SQL
