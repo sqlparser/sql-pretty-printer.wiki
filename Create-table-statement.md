@@ -1,4 +1,4 @@
-* Fields fit into one line
+* create table fit into one line
   > *Option:*  **fmt068_createtable_fit_into_one_line** = **true**, type: **TFmtBoolean**.
 
   Try to fit statement into one line when length less than line width, it's this option is false, then won't try to do this.
@@ -6,6 +6,25 @@
     ```SQL
     CREATE TABLE dbo.mytable ( low int, high int, myavg AS (low + high)/2 ) ;
     ```
+
+* Field list style
+  * Fit into one line
+    > *Option:*  **fmt069_createtable_field_list_style** = **fit_into_one_line**, type: **TFmtListStyle**.
+
+    ```SQL
+    CREATE TABLE dbo.mytable 
+      ( low int, high int, myavg AS (low + high)/2 ) ;
+    ```
+
+
+  * Stacked
+    > *Option:*  **fmt069_createtable_field_list_style** = **stacked**, type: **TFmtListStyle**.
+
+        ```SQL
+        CREATE TABLE dbo.mytable ( low  int,
+                                   high int, 
+                                   myavg AS (low + high)/2 ) ;       
+        ```
 
 * Stacked fields
   * Fields in the same line as CREATE TABLE keyword
