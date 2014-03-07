@@ -1,6 +1,7 @@
 * Main keywords in select/insert/delete/update statement
  
   * Left align:  
+    > *Option:*  **fmt088_align_main_keyword** = **left**, type: **TFmtAlign**.
 
     ```SQL
     DELETE FROM job_history jh  
@@ -35,7 +36,8 @@
     ```
   
   * Right align:
-  
+    > *Option:*  **fmt088_align_main_keyword** = **right**, type: **TFmtAlign**.
+
     ```SQL
     DELETE FROM job_history jh  
      WHERE employee_id = (SELECT employee_id  
