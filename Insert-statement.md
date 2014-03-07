@@ -50,6 +50,27 @@
                                      ModifiedDate)                   
      SELECT * FROM Sales.SalesOrderDetail;
 
+    > *Option:*  **fmt044_insert_column_list_start_parenthesis_in_newline** = **true**, type: **TFmtBoolean**.
+
+    > *Option:*  **fmt045_insert_column_list_start_parenthesis_indent** = **n**, type: **int**.
+
+    > *Option:*  **fmt046_insert_column_list_end_parenthesis_in_newline** = **true**, type: **TFmtBoolean**.
+
+    > *Option:*  **fmt047_insert_column_list_end_parenthesis_indent** = **n**, type: **int**.
+ 
+    > *Option:*  **fmt048_insert_column_list_first_column_in_newline** = **true**, type: **TFmtBoolean**.
+
+    > *Option:*  **fmt049_insert_column_list_first_column_indent** = **n**, type: **int**.
+
+    ```SQL
+     INSERT INTO Sales.SalesHistory 
+       (
+         SalesOrderID,                   
+         SalesOrderDetailID,             
+         CarrierTrackingNumber,                                
+         ModifiedDate
+       )                   
+     SELECT * FROM Sales.SalesOrderDetail;
 
   * Comma at the end of line
     > *Option:*  **fmt042_insert_column_list_comma_option** = **after_item**, type: **TFmtCommaOption**.
