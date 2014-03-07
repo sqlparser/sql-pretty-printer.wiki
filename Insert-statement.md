@@ -125,6 +125,29 @@
 * Stacked value list
   > *Option:*  **fmt041_insert_value_list_style** = **stacked**, type: **TFmtListStyle**.
 
+  * Parenthesis and first value option
+    > *Option:*  **fmt050_insert_value_list_start_parenthesis_in_newline** = **true**, type: **TFmtBoolean**.
+
+    > *Option:*  **fmt051_insert_value_list_start_parenthesis_indent** = **n**, type: **int**.
+
+    > *Option:*  **fmt052_insert_value_list_end_parenthesis_in_newline** = **true**, type: **TFmtBoolean**.
+
+    > *Option:*  **fmt053_insert_value_list_end_parenthesis_indent** = **n**, type: **int**.
+ 
+    > *Option:*  **fmt054_insert_value_list_first_value_in_newline** = **true**, type: **TFmtBoolean**.
+
+    > *Option:*  **fmt055_insert_value_list_first_value_indent** = **n**, type: **int**.
+
+    ```SQL
+    INSERT INTO Production.Location WITH (XLOCK)(Name, CostRate, Availability)
+    VALUES 
+      (
+        N'Final Inventory', 
+        15.00, 
+        80.00
+      );
+    ```
+
   * Comma at the end of line
 
     ```SQL
