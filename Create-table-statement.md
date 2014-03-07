@@ -26,8 +26,6 @@
                                myavg AS (low + high)/2 ) ;       
     ```
 
-* Stacked fields
-  * Fields in the same line as CREATE TABLE keyword
     * Comma in the end of line
       
         ```SQL
