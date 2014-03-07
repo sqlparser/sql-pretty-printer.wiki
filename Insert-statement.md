@@ -109,7 +109,7 @@
     ```
 
   * Comma at the begin of line, align columns, space between comma and column is 1 or n
-    > *Option:*  **fmt042_insert_column_list_comma_option** = **after_item**, type: **TFmtCommaOption**.
+    > *Option:*  **fmt042_insert_column_list_comma_option** = **before_item_outside_list_with_n_space**, type: **TFmtCommaOption**.
 
     > *Option:*  **fmt043_insert_column_list_comma_space** = **n**, type: **int**.
 
