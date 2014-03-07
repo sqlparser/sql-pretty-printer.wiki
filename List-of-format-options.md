@@ -65,4 +65,19 @@
 * fmt065_update_set_clause_list_style
 * fmt066_update_set_clause_list_comma_option
 * fmt067_update_set_clause_list_comma_space
-
+* fmt068_createtable_fit_into_one_line
+* fmt069_createtable_field_list_style
+* fmt070_createtable_field_list_comma_option
+* fmt071_createtable_field_list_comma_space
+* fmt072_createtable_field_list_start_parenthesis_in_newline
+* fmt073_createtable_field_list_start_parenthesis_indent
+* fmt074_createtable_field_list_end_parenthesis_in_newline
+* fmt075_createtable_field_list_end_parenthesis_indent
+* fmt076_createtable_field_list_first_field_in_newline
+* fmt077_createtable_field_list_first_field_indent
+* fmt078_createtable_subquery_as_in_newline
+* fmt079_createtable_subquery_as_indent
+* fmt080_case_indent
+* fmt081_case_then_in_newline
+* fmt082_cte_as_in_newline
+* fmt083_cte_as_indent
