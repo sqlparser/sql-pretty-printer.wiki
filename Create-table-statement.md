@@ -28,6 +28,8 @@
 
     * Comma in the end of line
       
+        > *Option:*  **fmt070_createtable_field_list_comma_option** = **after_item**, type: **TFmtCommaOption**.
+
         ```SQL
         CREATE TABLE dbo.mytable ( low  int,
                                    high int, 
