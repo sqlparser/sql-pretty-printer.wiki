@@ -88,3 +88,6 @@
 * fmt088_align_main_keyword
 * fmt089_align_as_keyword_in_select_list
 * fmt090_join_on_indent
+* fmt091_align_similar_operators
+* fmt092_align_parameter_in_out
+* fmt093_align_plsql_function_call_parameter
