@@ -85,3 +85,6 @@
 * fmt085_function_call_parameter_list_style
 * fmt086_function_call_parameter_list_comma_option
 * fmt087_function_call_parameter_list_comma_space
+* fmt088_align_main_keyword
+* fmt089_align_as_keyword_in_select_list
+* fmt090_join_on_indent
