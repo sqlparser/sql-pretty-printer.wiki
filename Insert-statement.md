@@ -189,7 +189,7 @@
     ```
 
 * Insert ... select, select statement indent from 0 to n
-  > *Option:*  *** fmt056_insert_subquery_indent** = **n**, type: **int**.
+  > *Option:*  **fmt056_insert_subquery_indent** = **n**, type: **int**.
 
     ```SQL
     INSERT TOP (10) INTO HumanResources.NewEmployee 
