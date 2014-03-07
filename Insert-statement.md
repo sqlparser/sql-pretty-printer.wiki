@@ -49,6 +49,7 @@
                                      CarrierTrackingNumber,                                
                                      ModifiedDate)                   
      SELECT * FROM Sales.SalesOrderDetail;
+    ```    
 
     > *Option:*  **fmt044_insert_column_list_start_parenthesis_in_newline** = **true**, type: **TFmtBoolean**.
 
@@ -71,6 +72,7 @@
          ModifiedDate
        )                   
      SELECT * FROM Sales.SalesOrderDetail;
+    ```
 
   * Comma at the end of line
     > *Option:*  **fmt042_insert_column_list_comma_option** = **after_item**, type: **TFmtCommaOption**.
