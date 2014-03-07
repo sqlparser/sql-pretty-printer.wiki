@@ -36,7 +36,10 @@
         ```
 
 * Stacked column list
+  > *Option:*  **fmt040_insert_column_list_style** = **stacked**, type: **TFmtListStyle**.
+
   * Comma at the end of line
+    > *Option:*  **fmt042_insert_column_list_comma_option** = **after_item**, type: **TFmtCommaOption**.
 
     ```SQL
      INSERT INTO Sales.SalesHistory WITH (TABLOCK)
@@ -70,6 +73,9 @@
     ```
 
   * Comma at the begin of line, align columns, space between comma and column is 1 or n
+    > *Option:*  **fmt042_insert_column_list_comma_option** = **after_item**, type: **TFmtCommaOption**.
+
+    > *Option:*  **fmt043_insert_column_list_comma_space** = **n**, type: **int**.
 
     ```SQL
      INSERT INTO Sales.SalesHistory WITH (TABLOCK)
