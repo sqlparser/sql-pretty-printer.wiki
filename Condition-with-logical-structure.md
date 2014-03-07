@@ -1,4 +1,5 @@
 Switch parentheses, which structure interlaced logical expressions into a new line. Turn this SQL
+  > *Option:*  **fmt084_condition_with_logical_structure** = **false**, type: **TFmtBoolean**.
 
   ```SQL
   SELECT f 
@@ -15,6 +16,7 @@ Switch parentheses, which structure interlaced logical expressions into a new li
   ```
 
 into
+  > *Option:*  **fmt084_condition_with_logical_structure** = **true**, type: **TFmtBoolean**.
 
   ```SQL
   SELECT f 
