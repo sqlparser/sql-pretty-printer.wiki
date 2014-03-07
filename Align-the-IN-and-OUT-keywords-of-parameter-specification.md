@@ -1,6 +1,7 @@
 Align the IN and OUT keywords in columns when defining the interface for a procedure or function. 
 
   Original SQL:
+
     > *Option:*  **fmt092_align_parameter_in_out** = **false**, type: **TFmtBoolean**.
 
   ```SQL
@@ -13,6 +14,7 @@ Align the IN and OUT keywords in columns when defining the interface for a proce
   ```
 
   Formatted SQL:
+
     > *Option:*  **fmt092_align_parameter_in_out** = **true**, type: **TFmtBoolean**.
 
   ```SQL
