@@ -48,7 +48,8 @@
   > *Option:*  **fmt065_update_set_clause_list_style** = **fit_into_one_line**, type: **TFmtListStyle**.
 
     * Comma in the end of line
-        
+        > *Option:*  **fmt066_update_set_clause_list_comma_option** = **after_item**, type: **TFmtCommaOption**.
+
         ```SQL
         UPDATE employees 
         SET    department_id = 70,
@@ -78,6 +79,9 @@
         ```
 
     * Comma in the begin of line, align items. space between comma and item is 1 or n
+      > *Option:*  **fmt066_update_set_clause_list_comma_option** = **before_item_outside_list_with_n_space**, type: **TFmtCommaOption**.
+
+      > *Option:*  **fmt067_update_set_clause_list_comma_space** = **n**, type: **int**.
         
         ```SQL
         UPDATE employees 
