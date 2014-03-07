@@ -1,7 +1,7 @@
 * Arrange series of statements containing similar operators into columns whenever it will not cause excessive white space and you have sufficient room to do so.
 
   Original SQL
-    > *Option:*  **fmt090_align_similar_operators** = **false**, type: **TFmtBoolean**.
+    > *Option:*  **fmt091_align_similar_operators** = **false**, type: **TFmtBoolean**.
 
   ```SQL
   vFirstName := 'Roger';
@@ -10,7 +10,7 @@
   ```
 
   Formatted SQL:
-    > *Option:*  **fmt090_align_similar_operators** = **true**, type: **TFmtBoolean**.
+    > *Option:*  **fmt091_align_similar_operators** = **true**, type: **TFmtBoolean**.
 
   ```SQL
   vFirstName := 'Roger';
