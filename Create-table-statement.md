@@ -20,11 +20,11 @@
   * Stacked
     > *Option:*  **fmt069_createtable_field_list_style** = **stacked**, type: **TFmtListStyle**.
 
-        ```SQL
-        CREATE TABLE dbo.mytable ( low  int,
-                                   high int, 
-                                   myavg AS (low + high)/2 ) ;       
-        ```
+    ```SQL
+    CREATE TABLE dbo.mytable ( low  int,
+                               high int, 
+                               myavg AS (low + high)/2 ) ;       
+    ```
 
 * Stacked fields
   * Fields in the same line as CREATE TABLE keyword
