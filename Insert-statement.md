@@ -87,6 +87,8 @@
     ```
 
 * Stacked value list
+  > *Option:*  **fmt041_insert_value_list_style** = **stacked**, type: **TFmtListStyle**.
+
   * Comma at the end of line
 
     ```SQL
