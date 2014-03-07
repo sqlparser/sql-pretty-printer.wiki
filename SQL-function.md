@@ -1,11 +1,15 @@
 * Parameters
   * Fit into one line
+    > *Option:*  **fmt085_function_call_parameter_list_style** = **fit_into_one_line**, type: **TFmtListStyle**.
     
     ```SQL
     SET @a = dbo.Func1(@param1, @param2, @param3 + 1, @param4) 
     ```
 
   * Stacked parameters
+    > *Option:*  **fmt085_function_call_parameter_list_style** = **stacked**, type: **TFmtListStyle**.
+
+
     * Comma at the end of line
 
       ```SQL
