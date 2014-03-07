@@ -11,6 +11,7 @@
 
 
     * Comma at the end of line
+      > *Option:*  **fmt086_function_call_parameter_list_comma_option** = **after_item**, type: **TFmtCommaOption**.
 
       ```SQL
       SET @a = dbo.Func1(@param1, 
@@ -38,6 +39,9 @@
       ```
 
     * Comma at the begin of line, align parameters, space between comma and space is 1 or n
+      > *Option:*  **fmt086_function_call_parameter_list_comma_option** = **before_item_outside_list_with_n_space**, type: **TFmtCommaOption**.
+
+      > *Option:*  **fmt087_function_call_parameter_list_comma_space** = **n**, type: **int**.
 
       ```SQL
       SET @a = dbo.Func1( @param1
