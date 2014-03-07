@@ -38,6 +38,19 @@
 * Stacked column list
   > *Option:*  **fmt040_insert_column_list_style** = **stacked**, type: **TFmtListStyle**.
 
+  * Parenthesis and first column option
+    > *Option:*  **fmt044_insert_column_list_start_parenthesis_in_newline** = **false**, type: **TFmtBoolean**.
+    
+    > *Option:*  **fmt048_insert_column_list_first_column_in_newline** = **false**, type: **TFmtBoolean**.
+
+    ```SQL
+     INSERT INTO Sales.SalesHistory (SalesOrderID,                   
+                                     SalesOrderDetailID,             
+                                     CarrierTrackingNumber,                                
+                                     ModifiedDate)                   
+     SELECT * FROM Sales.SalesOrderDetail;
+
+
   * Comma at the end of line
     > *Option:*  **fmt042_insert_column_list_comma_option** = **after_item**, type: **TFmtCommaOption**.
 
