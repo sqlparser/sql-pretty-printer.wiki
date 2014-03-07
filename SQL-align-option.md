@@ -5,6 +5,7 @@ Option used to align main keywords or list items.
 * Available values:
   * value: 0, text: align_left
   * value: 1, text: align_right
+  * value: 2, text: align_none
 
 ##### Samples
 * Align left
