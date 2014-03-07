@@ -53,7 +53,7 @@
         ```
 
     * Comma in the begin of line, align with fields, space between comma and field in 1 or n
-        > *Option:*  **fmt070_createtable_field_list_comma_option** = **after_item**, type: **TFmtCommaOption**.
+        > *Option:*  **fmt070_createtable_field_list_comma_option** = **before_item_outside_list_with_n_space**, type: **TFmtCommaOption**.
 
         > *Option:*  **fmt071_createtable_field_list_comma_space** = **n**, type: **int**.
 
