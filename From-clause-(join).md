@@ -69,17 +69,4 @@
       LEFT OUTER JOIN Sales.SalesOrderDetail AS sod ON p.ProductID = sod.ProductID
       ```
 
- * On a new line
-   > *Option:*  **fmt016_join_on_in_newline** = **true**, type: **TFmtBoolean**.
-   
-   > *Option:*  **fmt090_join_on_indent** = **n**, type: **TFmtInt**.
 
-   * Align with table source
-
-      ```SQL
-      SELECT p.Name, sod.SalesOrderID
-      FROM 
-        Production.Product AS p
-      LEFT OUTER JOIN Sales.SalesOrderDetail AS sod
-        ON p.ProductID = sod.ProductID
-      ```
