@@ -7,6 +7,16 @@
     INSERT INTO dbo.Points (PointValue) VALUES (CONVERT(Point, '3,4'));
     ```
 
+  > *Option:*  **fmt039_insert_fit_into_one_line** = **false**, type: **TFmtBoolean**.
+
+  This option works even if the length of the whole statement less than max line width.
+
+    ```SQL
+    INSERT INTO dbo.Points (PointValue) 
+    VALUES (CONVERT(Point, '3,4'));
+    ```
+
+
 * Column list/value list fit into one line if possible
     * VALUES keyword left align with INSERT keyword
  
