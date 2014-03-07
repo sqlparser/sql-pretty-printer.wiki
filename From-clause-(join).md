@@ -71,9 +71,9 @@
 
  * On a new line 
    > *Option:*  **fmt016_join_on_in_newline** = **true**, type: **TFmtBoolean**.
-
+   
    > *Option:*  **fmt090_join_on_indent** = **n**, type: **TFmtInt**.
-
+   
    * Align with table source
 
       ```SQL
