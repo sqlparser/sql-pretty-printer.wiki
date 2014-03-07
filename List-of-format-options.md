@@ -81,3 +81,7 @@
 * fmt081_case_then_in_newline
 * fmt082_cte_as_in_newline
 * fmt083_cte_as_indent
+* fmt084_condition_with_logical_structure
+* fmt085_function_call_parameter_list_style
+* fmt086_function_call_parameter_list_comma_option
+* fmt087_function_call_parameter_list_comma_space
