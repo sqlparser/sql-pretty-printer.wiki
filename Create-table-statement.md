@@ -1,4 +1,4 @@
-* create table fit into one line
+* Create table fit into one line
   > *Option:*  **fmt068_createtable_fit_into_one_line** = **true**, type: **TFmtBoolean**.
 
   Try to fit statement into one line when length less than line width, it's this option is false, then won't try to do this.
@@ -62,6 +62,28 @@
                                   , high int 
                                   , myavg AS (low + high)/2 ) ;       
         ```
+
+* Style of field list block
+    > *Option:*  **fmt072_createtable_field_list_start_parenthesis_in_newline** = **true**, type: **TFmtBoolean**.
+
+    > *Option:*  **fmt073_createtable_field_list_start_parenthesis_indent** = **n**, type: **int**.
+
+    > *Option:*  **fmt074_createtable_field_list_end_parenthesis_in_newline** = **true**, type: **TFmtBoolean**.
+
+    > *Option:*  **fmt075_createtable_field_list_end_parenthesis_indent** = **n**, type: **int**.
+ 
+    > *Option:*  **fmt076_createtable_field_list_first_field_in_newline** = **true**, type: **TFmtBoolean**.
+
+    > *Option:*  **fmt077_createtable_field_list_first_field_indent** = **n**, type: **int**.
+
+    ```SQL
+    CREATE TABLE dbo.mytable 
+      ( 
+        low  int,
+        high int, 
+        myavg AS (low + high)/2 
+      ) ;       
+    ```
 
   * Fields in new line, indented by 0 or n.
     * Comma in the end of line
