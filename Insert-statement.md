@@ -1,4 +1,7 @@
 * Fit into one line if possible
+  > *Option:*  **fmt039_insert_fit_into_one_line** = **true**, type: **TFmtBoolean**.
+
+  This option works only length of the whole statement less than max line width.
 
     ```SQL
     INSERT INTO dbo.Points (PointValue) VALUES (CONVERT(Point, '3,4'));
