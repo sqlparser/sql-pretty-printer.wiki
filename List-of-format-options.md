@@ -54,4 +54,15 @@
 * fmt054_insert_value_list_first_value_in_newline
 * fmt055_insert_value_list_first_value_indent
 * fmt056_insert_subquery_indent
+* fmt057_update_table_in_new_line
+* fmt058_update_from_table_in_new_line
+* fmt059_update_set_clause_in_new_line
+* fmt060_update_where_condition_in_new_line
+* fmt061_update_table_indent
+* fmt062_update_from_table_indent
+* fmt063_update_set_clause_indent
+* fmt064_update_where_condition_indent
+* fmt065_update_set_clause_list_style
+* fmt066_update_set_clause_list_comma_option
+* fmt067_update_set_clause_list_comma_space
 
