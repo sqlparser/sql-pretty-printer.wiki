@@ -1,4 +1,7 @@
-* WHEN/THEN keyword in the same line, WHEN keyword indent from 0 to n
+* WHEN/THEN keyword in the same line, inner block indent from 0 to n
+    > *Option:*  **fmt080_case_indent** = **n**, type: **int**.
+
+    > *Option:*  **fmt081_case_then_in_newline** = **false**, type: **TFmtBoolean**.
 
     ```SQL
     SELECT productnumber, 
@@ -16,7 +19,10 @@
     ORDER  BY productnumber; 
     ```
 
-* THEN keyword in new line, WHEN keyword indent from 0 to n 
+* THEN keyword in new line, inner block indent from 0 to n 
+    > *Option:*  **fmt080_case_indent** = **n**, type: **int**.
+
+    > *Option:*  **fmt081_case_then_in_newline** = **true**, type: **TFmtBoolean**.
 
     ```SQL
     SELECT productnumber, 
