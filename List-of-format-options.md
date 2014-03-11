@@ -91,3 +91,22 @@
 * fmt091_align_similar_operators
 * fmt092_align_parameter_in_out
 * fmt093_align_plsql_function_call_parameter
+* fmt094_space_around_operator
+* fmt095_space_around_parameter_declaration
+* fmt096_space_padding_expression_parenthesis
+* fmt097_space_padding_subquery_parenthesis
+* fmt098_space_padding_function_call
+* fmt099_space_padding_datatype_parenthesis
+* fmt100_case_keyword
+* fmt101_case_datatype
+* fmt102_case_identifier
+* fmt103_case_quoted_identifier
+* fmt104_case_prefixed_identifier
+* fmt105_case_table_name
+* fmt106_case_column_name
+* fmt107_case_function_name
+* fmt108_case_alias_name
+* fmt109_case_table_alias_name
+* fmt110_case_column_alias_name
+* fmt111_case_variable
+
