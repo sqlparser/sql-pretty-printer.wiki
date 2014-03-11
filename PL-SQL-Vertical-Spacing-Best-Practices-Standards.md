@@ -2,6 +2,10 @@ Vertical spacing helps distance elements in the code from one another, reducing 
 
 * Before lines containing the keywords IF, ELSE, ELSIF, and EXCEPTION. If the line is preceded by a comment, place the blank line before the comment instead of before the line of text.
 
+  > *Option:*  **fmt112_vs_plsql_blank_line_before_if** = **true**, type: **TFmtBoolean**.
+  > *Option:*  **fmt113_vs_plsql_blank_line_before_else** = **true**, type: **TFmtBoolean**.
+  > *Option:*  **fmt114_vs_plsql_blank_line_before_elseif** = **true**, type: **TFmtBoolean**.
+
   ```SQL
 
   --
@@ -25,6 +29,8 @@ Vertical spacing helps distance elements in the code from one another, reducing 
   ```
 
 * Before any line containing the LOOP keyword. Do not place a blank line before source code containing the END LOOP keyword. (As with lines of code containing the IF keyword, keep the comments for a line of code with the comment by placing a blank line before the comment.)
+
+  > *Option:*  **fmt116_vs_plsql_blank_line_before_loop** = **true**, type: **TFmtBoolean**.
 
   ```SQL
   
