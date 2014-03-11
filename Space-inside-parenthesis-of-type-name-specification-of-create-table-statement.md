@@ -1,4 +1,5 @@
 * No space
+  > *Option:*  **fmt099_space_padding_datatype_parenthesis** = **false**, type: **TFmtBoolean**.
 
   ```SQL
   CREATE TABLE datatype  
@@ -8,6 +9,7 @@
   ```
 
 * One space
+  > *Option:*  **fmt099_space_padding_datatype_parenthesis** = **true**, type: **TFmtBoolean**.
 
   ```SQL
   CREATE TABLE datatype  
