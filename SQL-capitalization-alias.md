@@ -1,4 +1,5 @@
 Alias name has a dedicated case option.
+> *Option:*  **fmt108_case_alias_name** = **upper**, type: **TFmtCase**.
 
   ```SQL
   SELECT p.name      AS PRODUCT, 
@@ -11,5 +12,6 @@ Alias name has a dedicated case option.
 
 
 ##### Column alias name
+  > *Option:*  **fmt110_case_column_alias_name** = **upper**, type: **TFmtCase**.
 
 User can set dedicated case option for column alias name, this make column alias differs from other alias.
