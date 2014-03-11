@@ -118,6 +118,6 @@
 * fmt118_vs_plsql_blank_line_before_variable_declaration
 * fmt119_vs_plsql_blank_line_after_variable_declaration
 * fmt120_vs_plsql_blank_line_after_procedure_parameter_declaration
-
+* fmt121_vs_generic
 
 
