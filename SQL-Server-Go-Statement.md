@@ -1,4 +1,5 @@
 Add an empty line after GO statement
+> *Option:*  **fmt123_vs_mssql_blank_line_after_go** = **true**, type: **TFmtBoolean**.
 
 ```SQL
 SET ANSI_NULLS ON
