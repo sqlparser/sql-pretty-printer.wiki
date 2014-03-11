@@ -1,4 +1,5 @@
 Set identifier to preferred [case option](SQL-capitalization-options).
+
     > *Option:*  **fmt102_case_identifier** = **lower**, type: **TFmtCase**.
 
     ```SQL
