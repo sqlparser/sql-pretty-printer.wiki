@@ -1,7 +1,7 @@
 Vertical spacing helps distance elements in the code from one another, reducing the visual clutter above and below statements.
 
 ##### Type definition
-* Type name: TFmtVerticalSpcing
+* Type name: TFmtVerticalSpacing
 * Available values:
   * value: 0, text: keep_unchanged
   * value: 1, text: merge_into_one
