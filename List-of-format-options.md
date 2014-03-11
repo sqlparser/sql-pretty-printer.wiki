@@ -109,4 +109,15 @@
 * fmt109_case_table_alias_name
 * fmt110_case_column_alias_name
 * fmt111_case_variable
+* fmt112_vs_plsql_blank_line_before_if
+* fmt113_vs_plsql_blank_line_before_else
+* fmt114_vs_plsql_blank_line_before_elseif
+* fmt115_vs_plsql_blank_line_before_exception
+* fmt116_vs_plsql_blank_line_before_loop
+* fmt117_vs_plsql_blank_line_before_each_exception_after_first
+* fmt118_vs_plsql_blank_line_before_variable_declaration
+* fmt119_vs_plsql_blank_line_after_variable_declaration
+* fmt120_vs_plsql_blank_line_after_procedure_parameter_declaration
+
+
 
