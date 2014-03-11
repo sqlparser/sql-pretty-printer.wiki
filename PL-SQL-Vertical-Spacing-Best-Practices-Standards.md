@@ -3,7 +3,9 @@ Vertical spacing helps distance elements in the code from one another, reducing 
 * Before lines containing the keywords IF, ELSE, ELSIF, and EXCEPTION. If the line is preceded by a comment, place the blank line before the comment instead of before the line of text.
 
   > *Option:*  **fmt112_vs_plsql_blank_line_before_if** = **true**, type: **TFmtBoolean**.
+
   > *Option:*  **fmt113_vs_plsql_blank_line_before_else** = **true**, type: **TFmtBoolean**.
+
   > *Option:*  **fmt114_vs_plsql_blank_line_before_elseif** = **true**, type: **TFmtBoolean**.
 
   ```SQL
@@ -45,6 +47,8 @@ Vertical spacing helps distance elements in the code from one another, reducing 
 
 * Before each exception after the first declared within the EXCEPTION section of a PL/SQL block.
 
+  > *Option:*  **fmt117_vs_plsql_blank_line_before_each_exception_after_first** = **true**, type: **TFmtBoolean**.
+
   ```SQL
   EXCEPTION
     WHEN NO_DATA_FOUND THEN
@@ -59,6 +63,11 @@ Vertical spacing helps distance elements in the code from one another, reducing 
 
 * Before and after the variable, constant, and type declarations for a PL/SQL block.
 
+  > *Option:*  **fmt118_vs_plsql_blank_line_before_variable_declaration** = **true**, type: **TFmtBoolean**.
+
+  > *Option:*  **fmt119_vs_plsql_blank_line_after_variable_declaration** = **true**, type: **TFmtBoolean**.
+
+
   ```SQL
   PROCEDURE Update_Student_GPA (nSSN IN     number)
   IS
@@ -72,6 +81,7 @@ Vertical spacing helps distance elements in the code from one another, reducing 
   ```
 
 * Following the declaration of the procedure and its parameters
+  > *Option:*  **fmt120_vs_plsql_blank_line_after_procedure_parameter_declaration** = **true**, type: **TFmtBoolean**.
 
   ```SQL
   PROCEDURE Update_Student_GPA (nSSN IN     number)
