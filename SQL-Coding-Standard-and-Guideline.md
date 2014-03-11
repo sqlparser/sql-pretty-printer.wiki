@@ -42,8 +42,8 @@ In the real-world, organizations adopting a standard for formatting **increase p
    * [Space inside parenthesis of function call](Space-inside-parenthesis-of-function-call)
    * [Space inside parenthesis of type name specification of create table statement](Space-inside-parenthesis-of-type-name-specification-of-create-table-statement)
 
-#### Blank lines
- * [Generic rules](Blank-lines-in-multiple-SQLs)
+#### Blank lines(vertical spacing)
+ * [Generic rules](Blank-lines(vertical-spacing)-in-multiple-SQLs)
  * [PL/SQL vertical spacing best practices standards](PL-SQL-Vertical-Spacing-Best-Practices-Standards)
  * [No blank lines between continuously SQL Server set statement](SQL-Server-set-statement)
  * [Add a blank line after SQL Server GO statement](SQL-Server-Go-Statement)
