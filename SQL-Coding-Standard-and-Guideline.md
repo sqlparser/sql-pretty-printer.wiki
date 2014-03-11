@@ -79,6 +79,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
  * [Boolean option](SQL-format-boolean-option)
  * [Int option](SQL-format-int-option)
  * [Logical condition operator AND OR option](SQL-logical-condition-operator-AND-OR-option)
+ * [Vertical spacing](SQL-format-vertical-spacing)
 
 #### [List of format options](List-of-format-options)
 
