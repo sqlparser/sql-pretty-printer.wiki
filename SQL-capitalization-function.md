@@ -1,4 +1,5 @@
 Function name has a dedicated case option.
+> *Option:*  **fmt107_case_function_name** = **init_cap**, type: **TFmtCase**.
 
   ```SQL
   SELECT DEPARTMENT_ID, 
