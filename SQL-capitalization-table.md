@@ -1,4 +1,5 @@
 Table name has a dedicated case option.
+> *Option:*  **fmt105_case_table_name** = **upper**, type: **TFmtCase**.
 
   ```SQL
   SELECT department_id, 
