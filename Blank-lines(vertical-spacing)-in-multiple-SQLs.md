@@ -1,3 +1,5 @@
+Rules specified here maybe overwritten by any rules apply to specific sql statement. 
+
 Original SQL:
 
 ```SQL
@@ -30,6 +32,7 @@ GO
 ```
 
 * Merge blank lines into one blank line
+  > *Option:*  **fmt121_vs_generic** = **merge_into_one**, type: **TFmtVerticalSpacing**.
 
   ```SQL
   CREATE FUNCTION dbo.Isoweek 
@@ -57,6 +60,7 @@ GO
   ```
 
 * Merge blank lines into one blank line, insert a blank line after each statement if not exists.
+  > *Option:*  **fmt121_vs_generic** = **merge_into_one_and_insert_blank_line_if_not_exists**, type: **TFmtVerticalSpacing**.
 
   ```SQL
   CREATE FUNCTION dbo.Isoweek 
@@ -85,6 +89,7 @@ GO
   ```
 
 * Remove all blank lines
+  > *Option:*  **fmt121_vs_generic** = **remove_all**, type: **TFmtVerticalSpacing**.
 
   ```SQL
   CREATE FUNCTION dbo.Isoweek 
