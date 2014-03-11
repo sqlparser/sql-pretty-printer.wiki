@@ -1,4 +1,5 @@
 * No space
+  > *Option:*  **fmt096_space_padding_expression_parenthesis** = **false**, type: **TFmtBoolean**.
 
   ```SQL
   SELECT (((a - b) - c))  
@@ -6,6 +7,7 @@
   ```
 
 * One space
+  > *Option:*  **fmt096_space_padding_expression_parenthesis** = **true**, type: **TFmtBoolean**.
 
   ```SQL
   SELECT (( ( a - b ) - c ))  
@@ -13,6 +15,7 @@
   ```
 
 * Do not use spaces between multiple parentheses or semicolons (;). Always precede the first opening parenthesis of a set with a space.
+  > *Option:*  **fmt096_space_padding_expression_parenthesis** = **false**, type: **TFmtBoolean**.
 
   ```SQL
   AND (((x < 5) AND (y < 5))
