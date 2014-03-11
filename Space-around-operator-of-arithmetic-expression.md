@@ -1,5 +1,6 @@
 * No space around arithmetic operator
-  
+  > *Option:*  **fmt094_space_around_operator** = **false**, type: **TFmtBoolean**.
+
   ```SQL
   SELECT *  
   FROM   dual  
@@ -11,6 +12,7 @@
   ```
 
 * Space around arithmetic operator
+  > *Option:*  **fmt094_space_around_operator** = **true**, type: **TFmtBoolean**.
 
   ```SQL
   SELECT *  
