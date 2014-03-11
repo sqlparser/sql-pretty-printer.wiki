@@ -119,5 +119,7 @@
 * fmt119_vs_plsql_blank_line_after_variable_declaration
 * fmt120_vs_plsql_blank_line_after_procedure_parameter_declaration
 * fmt121_vs_generic
+* fmt122_vs_mssql_set
+* fmt123_vs_mssql_blank_line_after_go
 
 
