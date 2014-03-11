@@ -1,4 +1,5 @@
 * No space
+  > *Option:*  **fmt097_space_padding_subquery_parenthesis** = **false**, type: **TFmtBoolean**.
 
   ```SQL
   SELECT last_name  
@@ -9,6 +10,7 @@
   ```
 
 * One space
+  > *Option:*  **fmt097_space_padding_subquery_parenthesis** = **true**, type: **TFmtBoolean**.
 
   ```SQL
   SELECT last_name  
