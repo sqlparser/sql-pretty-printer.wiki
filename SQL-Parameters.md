@@ -1,4 +1,5 @@
 ##### Parameter declaration
+###### Parameter style
  * [Create function/procedure](SQL-Server-create-function-procedure)
  * [IN and OUT keywords in parameter declaration](Align-the-IN-and-OUT-keywords-of-parameter-declaration)
 
