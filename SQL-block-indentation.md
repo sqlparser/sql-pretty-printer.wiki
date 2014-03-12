@@ -61,13 +61,13 @@
 
   * BEGIN keyword can be specified not on a new line (Apply to BEGIN keyword in if/while/loop statement only )
 
-    > *Option:*  **fmt128_indent_procedure_body_begin_keyword_in_newline** = **false**, type: **TFmtBoolean**.
+    > *Option:*  **fmt134_indent_if_body_begin_keyword_in_newline** = **false**, type: **TFmtBoolean**.
 
-    > *Option:*  **fmt130_indent_procedure_body_end_keyword_in_newline** = **true**, type: **TFmtBoolean**.
+    > *Option:*  **fmt136_indent_if_body_end_keyword_in_newline** = **true**, type: **TFmtBoolean**.
 
-    > *Option:*  **fmt131_indent_procedure_body_end_keyword** = **2**, type: **TFmtInt**.
+    > *Option:*  **fmt137_indent_if_body_end_keyword** = **2**, type: **TFmtInt**.
 
-    > *Option:*  **fmt132_indent_procedure_body_begin_end_block** = **2**, type: **TFmtInt**.
+    > *Option:*  **fmt138_indent_if_body_begin_end_block** = **2**, type: **TFmtInt**.
 
     > *Option:*  **fmt139_indent_else_body** = **2**, type: **TFmtInt**.
 
