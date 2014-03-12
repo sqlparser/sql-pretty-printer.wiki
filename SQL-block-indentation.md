@@ -35,6 +35,7 @@
   ```
   
   * Specify indentation size of BEGIN/END keyword, indentation size of SQLs inside block related to BEGIN/END keyword.
+
   > *Option:*  **fmt128_indent_procedure_body_begin_keyword_in_newline** = **true**, type: **TFmtBoolean**.
 
   > *Option:*  **fmt129_indent_procedure_body_begin_keyword** = **2**, type: **TFmtInt**.
