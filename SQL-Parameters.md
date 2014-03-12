@@ -3,6 +3,7 @@
 * Fit into one line
   > *Option:*  **fmt151_parameter_list_style** = **fit_into_one_line**, type: **TFmtListStyle**.
 
+
       ```SQL
       CREATE FUNCTION dbo.Fn_gettoporders(@custid AS INT,@n AS INT, @test AS CHAR)  
       RETURNS TABLE  
