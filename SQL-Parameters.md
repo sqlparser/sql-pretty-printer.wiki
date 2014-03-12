@@ -31,12 +31,25 @@
   ```
 
   * Comma at the end of line
+    > *Option:*  **fmt152_parameter_list_comma_option** = **after_item**, type: **TFmtCommaOption**.
+
+    ```SQL
+    CREATE FUNCTION dbo.Fn_gettoporders(
+       @custid AS INT,
+       @n AS INT, 
+       @test AS CHAR)  
+    RETURNS TABLE  
+    AS  
+      <function body>  
+    GO        
+    ```
+
   * Comma at the begin of line
   * Comma at the begin of line, align parameters.
   * Comma at the begin of line, align parameters, space between comma and space is 1 or n
   
- * [Create function/procedure](SQL-Server-create-function-procedure)
- * [IN and OUT keywords in parameter declaration](Align-the-IN-and-OUT-keywords-of-parameter-declaration)
+* [Create function/procedure](SQL-Server-create-function-procedure)
+* [IN and OUT keywords in parameter declaration](Align-the-IN-and-OUT-keywords-of-parameter-declaration)
 
 ##### Parameter in function call
  * [SQL function](SQL-function)
