@@ -1,4 +1,4 @@
-#### Parameter declaration
+#### 1. Parameter declaration
 ##### Parameter style
 * Fit into one line
   > *Option:*  **fmt151_parameter_list_style** = **fit_into_one_line**, type: **TFmtListStyle**.
@@ -133,6 +133,6 @@
 ##### [IN and OUT keywords in parameter declaration](Align-the-IN-and-OUT-keywords-of-parameter-declaration)
 
 
-#### Parameter in function call
+#### 2. Parameter in function call
 ##### [SQL function](SQL-function)
 ##### [PL/SQL Parameters in function call](Align-parameters-in-function-call)
