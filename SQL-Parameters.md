@@ -103,7 +103,7 @@
     <function body>  
   GO        
   ```
-[##### IN and OUT keywords in parameter declaration](Align-the-IN-and-OUT-keywords-of-parameter-declaration)
+##### [IN and OUT keywords in parameter declaration](Align-the-IN-and-OUT-keywords-of-parameter-declaration)
 
   
 * [Create function/procedure](SQL-Server-create-function-procedure)
