@@ -13,6 +13,12 @@ END IF;
 ```
 
 Formatted SQL:
+> *Option:*  **fmt133_indent_if_body** = **4**, type: **TFmtInt**.
+
+> *Option:*  **fmt145_indent_elsif_body** = **3**, type: **TFmtInt**.
+
+> *Option:*  **fmt139_indent_else_body** = **3**, type: **TFmtInt**.
+
 
 ```SQL
 IF (x < 7) THEN
