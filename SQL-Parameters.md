@@ -30,6 +30,11 @@
   GO        
   ```
 
+  * Comma at the end of line
+  * Comma at the begin of line
+  * Comma at the begin of line, align parameters.
+  * Comma at the begin of line, align parameters, space between comma and space is 1 or n
+  
  * [Create function/procedure](SQL-Server-create-function-procedure)
  * [IN and OUT keywords in parameter declaration](Align-the-IN-and-OUT-keywords-of-parameter-declaration)
 
