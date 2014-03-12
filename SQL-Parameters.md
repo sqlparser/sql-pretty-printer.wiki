@@ -1,7 +1,3 @@
-### Table of contents
-
-[TOC]
-
 #### Parameter declaration
 ##### Parameter style
 * Fit into one line
