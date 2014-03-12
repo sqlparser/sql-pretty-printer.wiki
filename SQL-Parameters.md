@@ -1,3 +1,7 @@
+### Table of contents
+
+[TOC]
+
 #### Parameter declaration
 ##### Parameter style
 * Fit into one line
@@ -132,8 +136,6 @@
 
 ##### [IN and OUT keywords in parameter declaration](Align-the-IN-and-OUT-keywords-of-parameter-declaration)
 
-  
-* [Create function/procedure](SQL-Server-create-function-procedure)
 
 ##### Parameter in function call
  * [SQL function](SQL-function)
