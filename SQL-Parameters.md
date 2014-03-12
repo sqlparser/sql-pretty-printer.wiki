@@ -1,5 +1,5 @@
 #### 1. Parameter declaration
-##### Parameter style
+##### 1.1 Parameter style
 * Fit into one line
   > *Option:*  **fmt151_parameter_list_style** = **fit_into_one_line**, type: **TFmtListStyle**.
 
@@ -88,7 +88,7 @@
     GO        
     ```
 
-##### Parameter list block
+##### 1.2 Parameter list block
   > *Option:*  **fmt154_parameter_list_start_parenthesis_in_newline** = **true**, type: **TFmtBoolean**.
 
   > *Option:*  **fmt155_parameter_list_start_parenthesis_indent** = **n**, type: **int**.
@@ -115,7 +115,7 @@
   ```
 
 
-##### Parameter align data type
+##### 1.3 Parameter align data type
 > *Option:*  **fmt160_parameter_list_align_data_type** = **true**, type: **TFmtBoolean**.
 
 
@@ -130,9 +130,9 @@
   GO        
   ```
 
-##### [IN and OUT keywords in parameter declaration](Align-the-IN-and-OUT-keywords-of-parameter-declaration)
+##### 1.4 [IN and OUT keywords in parameter declaration](Align-the-IN-and-OUT-keywords-of-parameter-declaration)
 
 
 #### 2. Parameter in function call
-##### [SQL function](SQL-function)
-##### [PL/SQL Parameters in function call](Align-parameters-in-function-call)
+##### 2.1 [SQL function](SQL-function)
+##### 2.2 [PL/SQL Parameters in function call](Align-parameters-in-function-call)
