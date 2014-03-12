@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 #### Parameter declaration
 ##### Parameter style
 * Fit into one line
