@@ -4,16 +4,16 @@
   > *Option:*  **fmt151_parameter_list_style** = **fit_into_one_line**, type: **TFmtListStyle**.
 
   ```SQL
-      CREATE FUNCTION dbo.Fn_gettoporders(@custid AS INT,@n AS INT, @test AS CHAR)  
-      RETURNS TABLE  
-      AS  
-        RETURN  
-          SELECT TOP(@n) *  
-          FROM   sales.salesorderheader  
-          WHERE  customerid = @custid  
-          ORDER  BY totaldue DESC  
-      
-      GO        
+  CREATE FUNCTION dbo.Fn_gettoporders(@custid AS INT,@n AS INT, @test AS CHAR)  
+  RETURNS TABLE  
+  AS  
+    RETURN  
+      SELECT TOP(@n) *  
+      FROM   sales.salesorderheader  
+      WHERE  customerid = @custid  
+      ORDER  BY totaldue DESC  
+  
+  GO        
   ```
 
 * Stacked
