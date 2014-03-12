@@ -134,5 +134,5 @@
 
 
 #### Parameter in function call
- ##### [SQL function](SQL-function)
- ##### [PL/SQL Parameters in function call](Align-parameters-in-function-call)
+##### [SQL function](SQL-function)
+##### [PL/SQL Parameters in function call](Align-parameters-in-function-call)
