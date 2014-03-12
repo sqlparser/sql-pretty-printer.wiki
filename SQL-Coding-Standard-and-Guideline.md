@@ -29,8 +29,6 @@ In the real-world, organizations adopting a standard for formatting **increase p
  * [Main keywords](Alignments-main-keywords)
  * [Select list column alias](Alignments-select-list-column-alias)
  * [Oracle PL/SQL operators](Align-oracle-PLSQL-operators)
- * [IN and OUT keywords in parameter specification](Align-the-IN-and-OUT-keywords-of-parameter-specification)
- * [PL/SQL Parameters in function call](Align-parameters-in-function-call)
 
 #### Whitespace
  * Padding
