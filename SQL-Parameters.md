@@ -90,19 +90,19 @@
     ```
 
 ##### Parameter align data type
-    > *Option:*  **fmt160_parameter_list_align_data_type** = **true**, type: **TFmtBoolean**.
+> *Option:*  **fmt160_parameter_list_align_data_type** = **true**, type: **TFmtBoolean**.
 
 
-    ```SQL
-    CREATE FUNCTION dbo.Fn_gettoporders(
-        @custid AS INT,
-        @n      AS INT, 
-        @test   AS CHAR)  
-    RETURNS TABLE  
-    AS  
-      <function body>  
-    GO        
-    ```
+  ```SQL
+  CREATE FUNCTION dbo.Fn_gettoporders(
+      @custid AS INT,
+      @n      AS INT, 
+      @test   AS CHAR)  
+  RETURNS TABLE  
+  AS  
+    <function body>  
+  GO        
+  ```
   
 * [Create function/procedure](SQL-Server-create-function-procedure)
 * [IN and OUT keywords in parameter declaration](Align-the-IN-and-OUT-keywords-of-parameter-declaration)
