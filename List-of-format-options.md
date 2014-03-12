@@ -155,5 +155,6 @@
 * fmt155_parameter_list_start_parenthesis_indent
 * fmt156_parameter_list_end_parenthesis_in_newline
 * fmt157_parameter_list_end_parenthesis_indent
-* fmt158_parameter_list_first_field_in_newline
-* fmt159_parameter_list_first_field_indent
+* fmt158_parameter_list_first_item_in_newline
+* fmt159_parameter_list_first_item_indent
+* fmt160_parameter_list_align_data_type
