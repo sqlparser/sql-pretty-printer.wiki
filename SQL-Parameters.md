@@ -45,8 +45,50 @@
     ```
 
   * Comma at the begin of line
+    > *Option:*  **fmt152_parameter_list_comma_option** = **before_item**, type: **TFmtCommaOption**.
+
+    ```SQL
+    CREATE FUNCTION dbo.Fn_gettoporders(
+       @custid AS INT
+       ,@n AS INT 
+       ,@test AS CHAR)  
+    RETURNS TABLE  
+    AS  
+      <function body>  
+    GO        
+    ```
+
   * Comma at the begin of line, align parameters.
+    > *Option:*  **fmt152_parameter_list_comma_option** = **before_item_outside_list**, type: **TFmtCommaOption**.
+
+    ```SQL
+    CREATE FUNCTION dbo.Fn_gettoporders(
+        @custid AS INT
+       ,@n AS INT 
+       ,@test AS CHAR)  
+    RETURNS TABLE  
+    AS  
+      <function body>  
+    GO        
+    ```
+
   * Comma at the begin of line, align parameters, space between comma and space is 1 or n
+    > *Option:*  **fmt152_parameter_list_comma_option** = **before_item_outside_list_with_n_space**, type: **TFmtCommaOption**.
+
+    > *Option:*  **fmt153_parameter_list_comma_space** = **n**, type: **int**.
+
+
+    ```SQL
+    CREATE FUNCTION dbo.Fn_gettoporders(
+        @custid AS INT
+       ,@n AS INT 
+       ,@test AS CHAR)  
+    RETURNS TABLE  
+    AS  
+      <function body>  
+    GO        
+    ```
+
   
 * [Create function/procedure](SQL-Server-create-function-procedure)
 * [IN and OUT keywords in parameter declaration](Align-the-IN-and-OUT-keywords-of-parameter-declaration)
