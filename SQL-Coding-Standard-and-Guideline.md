@@ -22,6 +22,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
  * [Common table expression](Common-table-expression)
  * [SQL expression/condition](SQL-expression)
  * [SQL function](SQL-function)
+ * [SQL parameters](SQL-Parameters)
  * [XML-related queries](SQL-XML-related-query)
 
 #### Alignments
