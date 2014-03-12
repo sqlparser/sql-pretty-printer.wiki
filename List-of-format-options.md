@@ -148,3 +148,12 @@
 * fmt148_indent_elsif_body_end_keyword_in_newline
 * fmt149_indent_elsif_body_end_keyword
 * fmt150_indent_elsif_body_begin_end_block
+* fmt151_parameter_list_style
+* fmt152_parameter_list_comma_option
+* fmt153_parameter_list_comma_space
+* fmt154_parameter_list_start_parenthesis_in_newline
+* fmt155_parameter_list_start_parenthesis_indent
+* fmt156_parameter_list_end_parenthesis_in_newline
+* fmt157_parameter_list_end_parenthesis_indent
+* fmt158_parameter_list_first_field_in_newline
+* fmt159_parameter_list_first_field_indent
