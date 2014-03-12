@@ -17,6 +17,18 @@
   ```
 
 * Stacked
+  > *Option:*  **fmt151_parameter_list_style** = **stacked**, type: **TFmtListStyle**.
+
+  ```SQL
+  CREATE FUNCTION dbo.Fn_gettoporders(
+     @custid AS INT,
+     @n AS INT, 
+     @test AS CHAR)  
+  RETURNS TABLE  
+  AS  
+    <function body>  
+  GO        
+  ```
 
  * [Create function/procedure](SQL-Server-create-function-procedure)
  * [IN and OUT keywords in parameter declaration](Align-the-IN-and-OUT-keywords-of-parameter-declaration)
