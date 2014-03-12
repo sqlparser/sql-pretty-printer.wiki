@@ -60,6 +60,7 @@
     ```
 
   * BEGIN keyword can be specified not on a new line (Apply to BEGIN keyword in if/while/loop statement only )
+
   > *Option:*  **fmt128_indent_procedure_body_begin_keyword_in_newline** = **false**, type: **TFmtBoolean**.
 
   > *Option:*  **fmt130_indent_procedure_body_end_keyword_in_newline** = **true**, type: **TFmtBoolean**.
