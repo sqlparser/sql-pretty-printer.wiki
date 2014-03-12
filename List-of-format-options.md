@@ -121,5 +121,15 @@
 * fmt121_vs_generic
 * fmt122_vs_mssql_set
 * fmt123_vs_mssql_blank_line_after_go
+* fmt124_indent_generic
+* fmt125_indent_use_tab
+* fmt126_indent_tab_size
+* fmt127_indent_procedure_body
+* fmt128_indent_if_section
+* fmt129_indent_else_section
+* fmt130_indent_block_begin
+* fmt131_indent_block_end
+* fmt132_indent_block_begin_in_newline
+* fmt133_indent_block_end_in_newline
 
 
