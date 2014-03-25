@@ -6,7 +6,7 @@
 
   > *Option:*  **fmt037_subquery_select_keyword_in_newline** = **true**, type: **TFmtBoolean**.
 
-  > *Option:*  **fmt038_subquery_select_keyword_indent** = **n**, type: **TFmtBoolean**.
+  > *Option:*  **fmt038_subquery_select_keyword_indent** = **n**, type: **TFmtBoolean**. If start parenthesis is start from new line, then this value is offset to the column position of start parenthesis, otherwise, it's offset to the first column of previous line.
 
   > *Option:*  **fmt035_subquery_end_parenthesis_in_newline** = **true**, type: **TFmtBoolean**.
     If end parenthesis is at new line, it must be at the same column with start parenthesis.
