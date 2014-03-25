@@ -66,12 +66,12 @@
 	* fmt027_orderby_list_style 
 
 * Select as subquery(9758026)
-		* fmt033_subquery_start_parenthesis_in_newline
-			* false
-			* true
-				* fmt034_subquery_start_parenthesis_indent 
-		* fmt037_subquery_select_keyword_in_newline 
-			* false
-			* true
-				* fmt038_subquery_select_keyword_indent 
-		* fmt035_subquery_end_parenthesis_in_newline 
+  * fmt033_subquery_start_parenthesis_in_newline
+    * false
+    * true
+      * fmt034_subquery_start_parenthesis_indent 
+  * fmt037_subquery_select_keyword_in_newline 
+    * false
+    * true
+      * fmt038_subquery_select_keyword_indent 
+  * fmt035_subquery_end_parenthesis_in_newline 
