@@ -1,9 +1,9 @@
 * select list(9757063,https://gist.github.com/sqlparser/9757063)
-  fmt002_select_list_in_newline
+  * fmt002_select_list_in_newline
   	false
   	true
   		fmt008_select_list_indent 
-  fmt001_select_list_style
+  * fmt001_select_list_style
   	fit_into_one_line
   	stacked
   		fmt003_select_list_comma_option
