@@ -1,1 +1,1 @@
-* Select list
+* [Select list](sql-preview-select-list)
