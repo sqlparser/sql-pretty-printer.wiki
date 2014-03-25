@@ -9,8 +9,7 @@
   > *Option:*  **fmt038_subquery_select_keyword_indent** = **n**, type: **TFmtBoolean**.
 
   > *Option:*  **fmt035_subquery_end_parenthesis_in_newline** = **true**, type: **TFmtBoolean**.
-
-     If end parenthesis is at new line, it must be at the same column with start parenthesis.
+    If end parenthesis is at new line, it must be at the same column with start parenthesis.
 
 
     ```SQL
