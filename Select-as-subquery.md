@@ -1,3 +1,4 @@
+* Subquery 
 
 > *Option:*  **fmt033_subquery_start_parenthesis_in_newline** = **true**, type: **TFmtBoolean**.
 
