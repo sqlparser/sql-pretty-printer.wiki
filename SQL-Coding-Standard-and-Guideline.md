@@ -87,3 +87,4 @@ In the real-world, organizations adopting a standard for formatting **increase p
  * [SQL formatter desktop version](http://www.dpriver.com/products/sqlpp/desktop_index.php)
  * [SQL formatter for SQL Server Management Studio](http://www.dpriver.com/products/sqlpp/ssms_index.php)
  * [SQL formatter for Visual Studio](http://www.dpriver.com/products/sqlpp/vs_index.php)
+ * [SQL Preview](SQL-Preview)
