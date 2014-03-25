@@ -9,8 +9,8 @@
   > *Option:*  **fmt038_subquery_select_keyword_indent** = **n**, type: **TFmtBoolean**.
 
   > *Option:*  **fmt035_subquery_end_parenthesis_in_newline** = **true**, type: **TFmtBoolean**.
+     if end parenthesis is at new line, it must be at the same column with start parenthesis.
 
-  > *Option:*  **fmt036_subquery_end_parenthesis_indent** = **n**, type: **TFmtBoolean**.
 
     ```SQL
     SELECT SUM (Sales) FROM Store_Information
