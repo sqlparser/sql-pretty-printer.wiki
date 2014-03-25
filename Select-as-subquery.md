@@ -1,16 +1,16 @@
 * Subquery 
 
-> *Option:*  **fmt033_subquery_start_parenthesis_in_newline** = **true**, type: **TFmtBoolean**.
+  > *Option:*  **fmt033_subquery_start_parenthesis_in_newline** = **true**, type: **TFmtBoolean**.
 
-> *Option:*  **fmt034_subquery_start_parenthesis_indent** = **n**, type: **TFmtBoolean**.
+  > *Option:*  **fmt034_subquery_start_parenthesis_indent** = **n**, type: **TFmtBoolean**.
 
-> *Option:*  **fmt037_subquery_select_keyword_in_newline** = **true**, type: **TFmtBoolean**.
+  > *Option:*  **fmt037_subquery_select_keyword_in_newline** = **true**, type: **TFmtBoolean**.
 
-> *Option:*  **fmt038_subquery_select_keyword_indent** = **n**, type: **TFmtBoolean**.
+  > *Option:*  **fmt038_subquery_select_keyword_indent** = **n**, type: **TFmtBoolean**.
 
-> *Option:*  **fmt035_subquery_end_parenthesis_in_newline** = **true**, type: **TFmtBoolean**.
+  > *Option:*  **fmt035_subquery_end_parenthesis_in_newline** = **true**, type: **TFmtBoolean**.
 
-> *Option:*  **fmt036_subquery_end_parenthesis_indent** = **n**, type: **TFmtBoolean**.
+  > *Option:*  **fmt036_subquery_end_parenthesis_indent** = **n**, type: **TFmtBoolean**.
 
     ```SQL
     SELECT SUM (Sales) FROM Store_Information
@@ -21,7 +21,9 @@
            );
     ```
 
+
 * Put comparison operator after subquery into new line
+
   ```SQL
   SELECT [CategoryID] AS [CategoryId], 
   FROM   [dbo].[Categories] 
