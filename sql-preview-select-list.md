@@ -8,7 +8,7 @@
   	* stacked
   		* fmt003_select_list_comma_option
   
-* into clause(9757095)
+* into clause([9757095](https://gist.github.com/sqlparser/9757095))
 	* fmt005_select_into_clause_in_newline
 		* false
 		* true
