@@ -14,7 +14,7 @@
 		* true
 			* fmt006_select_into_clause_indent
 	
-* from clause(9757122)
+* from clause([9757122](https://gist.github.com/sqlparser/9757122))
 	* fmt009_select_table_in_newline 	
 		* false
 		* true
@@ -24,7 +24,7 @@
   	  * stacked
   	    * fmt011_select_table_list_comma_option
   
-* from clause(join)(9757963)
+* from clause(join)([9757963](https://gist.github.com/sqlparser/9757963))
 	* fmt013_join_indent
 		* 0:   Join clause at the same level with from clause
 		* n>0: Join clause at the sub level with from clause
@@ -37,7 +37,7 @@
 		* true
 			* fmt090_join_on_indent		 
 			
-* where clause(9757983)
+* where clause([9757983](https://gist.github.com/sqlparser/9757983))
 	* fmt017_where_condition_in_newline 
 		* false
 		* true
@@ -45,27 +45,27 @@
 	* fmt019_where_condition_andor 
 
 		
-* Group by clause(9757994)
+* Group by clause([9757994](https://gist.github.com/sqlparser/9757994))
 	* fmt021_groupby_list_in_newline 
 		* false
 		* true
 			* fmt022_groupby_list_indent 
 	* fmt020_groupby_list_style 
 			
-* Having clause(9758005)
+* Having clause([9758005](https://gist.github.com/sqlparser/9758005))
 	* fmt025_having_condition_in_newline 
 		* false
 		* true
 			* fmt026_having_condition_indent 
 			
-* Order by clause(9758016)
+* Order by clause([9758016](https://gist.github.com/sqlparser/9758016))
 	* fmt028_orderby_list_in_newline 
 		* false
 		* true
 			* fmt029_orderby_list_indent
 	* fmt027_orderby_list_style 
 
-* Select as subquery(9758026)
+* Select as subquery([9758026](https://gist.github.com/sqlparser/9758026))
   * fmt033_subquery_start_parenthesis_in_newline
     * false
     * true
