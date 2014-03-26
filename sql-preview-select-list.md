@@ -20,9 +20,9 @@
 		* true
 			* fmt010_select_table_indent
 	* fmt007_select_table_list_style 
-  	* fit_into_one_line
-  	* stacked
-  		* fmt011_select_table_list_comma_option
+  	  * fit_into_one_line
+  	  * stacked
+  	    * fmt011_select_table_list_comma_option
   
 * from clause(join)(9757963)
 	* fmt013_join_indent
