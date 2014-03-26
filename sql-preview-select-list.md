@@ -1,4 +1,4 @@
-* select list(9757063,https://gist.github.com/sqlparser/9757063)
+* select list(sqlid: [9757063](https://gist.github.com/sqlparser/9757063))
   * fmt002_select_list_in_newline
   	* false
   	* true
