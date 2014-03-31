@@ -1,4 +1,4 @@
-创建一个web前端UI应用,让用户以向导方式（wizard）浏览各种SQL格式化参数，同时选择参数值，查看这些参数作用于SQL时的效果。
+创建一个web前端UI应用,让用户以向导方式（wizard）浏览各种SQL格式化参数，同时选择参数值，预览这些参数作用于SQL时的效果。
 当用户选择完参数后，存储这些参数和对应值。（以json或XML格式）
 
 1. 本次任务中要支持的格式化参数见：https://github.com/sqlparser/sql-pretty-printer/wiki/sql-preview-select-list
