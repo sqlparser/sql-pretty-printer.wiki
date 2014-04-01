@@ -20,5 +20,7 @@ https://github.com/sqlparser/sql-pretty-printer/blob/master/sqlpreview_front_ui.
 8. All format options and it's value should be saved in a text file in json or XML format，able to show the hierarchical structure of all format options. This file should be saved in a directory in server side, using timestamp as file name.
 
 9. You should know AJAX,CSS,json or XML, able to use github 
+
 10. This job should be finished in 2 weeks.
 
+11. This job is a part of a big project. hope we can create a long term partnership.
