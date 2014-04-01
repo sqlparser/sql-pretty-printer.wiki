@@ -13,5 +13,5 @@ https://github.com/sqlparser/sql-pretty-printer/blob/master/sqlpreview_front_ui.
 8. 设计参数和对应值的存储格式（以json或XML格式），能体现用户选择时这些参数的层次关系，并保存到服务器端的设定目录下，文件名为服务器端的时间戳。
 9. 实现技术涉及AJAX,CSS,json/XML等，有github使用经验更好。
 10. 1周实现基本功能，2周内完成，成功合作者有机会获得二期任务。
-11. 本任务报价1000元
+
 
