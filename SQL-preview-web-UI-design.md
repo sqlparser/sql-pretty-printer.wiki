@@ -1,4 +1,4 @@
-Create a front web UI application, help end user to pickup SQL format options via web page using wizard mode. Able to preview SQL format during setting value for various format options. After user choosing value of all format options, save format option and values in json or XML format.
+Create a front web UI application, help end user to pickup SQL format options via web page using wizard mode. Able to preview SQL format during setting value for various format options. After user choosing value of all format options, save format option and values in a file with json or XML format.
 
 
 1. Format options need to be supported： https://github.com/sqlparser/sql-pretty-printer/wiki/sql-preview-select-list
