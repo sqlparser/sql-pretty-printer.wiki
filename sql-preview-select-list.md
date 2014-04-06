@@ -8,7 +8,7 @@
   	* stacked
   		* fmt003_select_list_comma_option
 
-  samples for json code to save above sqlid with format options(this json code will be used to transport information between web application and back-end program).
+  Samples for json code to save above sqlid with format options(this json code will be used to transport information from web application to back-end program).
 
   ```json
   {"sqlid":"9757063",
