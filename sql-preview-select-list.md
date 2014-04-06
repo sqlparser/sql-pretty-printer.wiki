@@ -7,6 +7,20 @@
   	* fit_into_one_line
   	* stacked
   		* fmt003_select_list_comma_option
+
+  samples for json code to save above sqlid with format options(this json code will be used to transport information between web application and back-end program).
+
+  ```joson
+  {"sqlid":"9757063",
+    "formatOptons":
+  	[{"fmt002_select_list_in_newline":true, "fmt008_select_list_indent":2},
+  	 {"fmt001_select_list_style":"stacked", "fmt003_select_list_comma_option":"after_item"}
+  	]
+  }
+  ```
+
+  ```joson
+  ```
   
 * into clause([9757095](https://gist.github.com/sqlparser/9757095))
 	* fmt005_select_into_clause_in_newline
