@@ -19,12 +19,22 @@
   }
   ```
 
+  Or,
+
   ```json
   {"sqlid":"9757063",
     "formatOptons":
   	[{"fmt002_select_list_in_newline":false},
   	 {"fmt001_select_list_style":"fit_into_one_line"}
   	]
+  }
+  ```
+
+  Sample json code send from back-end program to web application
+
+  ```json
+  { "sqlid":"9757063", 
+    "formattedSql":"SELECT Name, ProductNumber, ListPrice AS Price\nFROM Production.Product\nORDER BY Name ASC;"
   }
   ```
   
