@@ -10,7 +10,7 @@
 
   samples for json code to save above sqlid with format options(this json code will be used to transport information between web application and back-end program).
 
-  ```joson
+  ```json
   {"sqlid":"9757063",
     "formatOptons":
   	[{"fmt002_select_list_in_newline":true, "fmt008_select_list_indent":2},
@@ -19,7 +19,13 @@
   }
   ```
 
-  ```joson
+  ```json
+  {"sqlid":"9757063",
+    "formatOptons":
+  	[{"fmt002_select_list_in_newline":false},
+  	 {"fmt001_select_list_style":"fit_into_one_line"}
+  	]
+  }
   ```
   
 * into clause([9757095](https://gist.github.com/sqlparser/9757095))
