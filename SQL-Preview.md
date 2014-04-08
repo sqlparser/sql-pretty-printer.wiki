@@ -13,7 +13,7 @@
   * [Oracle PL/SQL operators](SQL-preview-Oracle-PL-SQL-operators)
 * [Whitespace padding](SQL-preview-whitespace-padding) 
 * Blank lines(vertical spacing)
-  * [generic rule]()
+  * [Generic rule](SQL-preview-blank-lines(vertical-spacing)-in-multiple-SQLs)
   * [PL/SQL vertical spacing best practices standards]()
   * [Blank lines between continuously SQL Server set statement]()
   * [Add a blank line after SQL Server GO statement]()
