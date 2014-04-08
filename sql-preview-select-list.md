@@ -6,9 +6,9 @@
   * fmt001_select_list_style
   	* fit_into_one_line
   	* **stacked**
-  		* fmt003_select_list_comma_option
-                  * before_item_outside_list_with_n_space
-                    * fmt004_select_list_comma_space
+  	  * fmt003_select_list_comma_option
+            * before_item_outside_list_with_n_space
+              * fmt004_select_list_comma_space
 
   Samples for json code to save above sqlid with format options(this json code will be used to transport information from web application to back-end program).
 
