@@ -45,7 +45,7 @@
 
 
 * Stacked set clause items 
-  > *Option:*  **fmt065_update_set_clause_list_style** = **fit_into_one_line**, type: **TFmtListStyle**.
+  > *Option:*  **fmt065_update_set_clause_list_style** = **stacked**, type: **TFmtListStyle**.
 
     * Comma in the end of line
         > *Option:*  **fmt066_update_set_clause_list_comma_option** = **after_item**, type: **TFmtCommaOption**.
