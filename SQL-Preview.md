@@ -3,3 +3,4 @@
 * [Select statement](sql-preview-select-list)
 * [Insert statement](sql-preview-insert-statement)
 * [Update statement](SQL-preview-update-statement)
+* [Create table](SQL-preview-create-table)
