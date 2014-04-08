@@ -1,9 +1,9 @@
-* Whole statement fit into one line
+* Whole statement fit into one line([sqlid:10098765](https://gist.github.com/sqlparser/10098765))
   * fmt068_createtable_fit_into_one_line 
     * false
     * **true**
 
-* Field list style
+* Field list style([sqlid:10098765](https://gist.github.com/sqlparser/10098765))
   * fmt069_createtable_field_list_style 
     * **fit_into_one_line**
     * stacked
@@ -25,7 +25,7 @@
     * true
       * fmt077_createtable_field_list_first_field_indent (default:2)
 
-* Subquery in create table
+* Subquery in create table([sqlid:10098815](https://gist.github.com/sqlparser/10098815))
   * fmt078_createtable_subquery_as_in_newline
     * false
     * **true**
