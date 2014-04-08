@@ -17,3 +17,7 @@
   * [PL/SQL vertical spacing best practices standards](SQL-preview-PL-SQL-Vertical-Spacing)
   * [Blank lines between continuously SQL Server set statement](SQL-preview-SQL-Server-set-statement)
   * [Add a blank line after SQL Server GO statement](SQL-preview-SQL-Server-Go-Statement)
+* Indentation
+  * [Generic rule](Indentation-general-indentation-size)
+  * [SQL block]()
+  * [If statement]()
