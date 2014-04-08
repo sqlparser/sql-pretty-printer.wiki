@@ -5,3 +5,4 @@
 * [Update statement](SQL-preview-update-statement)
 * [Create table](SQL-preview-create-table)
 * [Case expression](SQL-preview-case-expression)
+* [Common table expression](SQL-preview-common-table-expression)
