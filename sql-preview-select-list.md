@@ -105,7 +105,7 @@
 			
 * Order by clause([9758016](https://gist.github.com/sqlparser/9758016))
 	* fmt028_orderby_list_in_newline 
-		* false
+		* **false**
 		* true
 		  * fmt029_orderby_list_indent(default:2)
 
