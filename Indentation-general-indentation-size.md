@@ -1,4 +1,4 @@
-* General indentation size
+* General indentation size([sqlid:10105284](https://gist.github.com/sqlparser/10105284))
   * fmt124_indent_generic(default:2)
 
 * Use tab to indent
