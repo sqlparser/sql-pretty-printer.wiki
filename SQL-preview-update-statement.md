@@ -16,5 +16,6 @@
   * fmt065_update_set_clause_list_style
     * **fit_into_one_line**
     * stacked
-      * before_item_outside_list_with_n_space
-        * fmt067_update_set_clause_list_comma_space (default:1)
+      * fmt066_update_set_clause_list_comma_option 
+        * before_item_outside_list_with_n_space
+          * fmt067_update_set_clause_list_comma_space (default:1)
