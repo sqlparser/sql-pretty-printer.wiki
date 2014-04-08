@@ -3,7 +3,7 @@
     * **true**
     * false
 
-* Column list
+* Column list([sqlid:10084441](https://gist.github.com/sqlparser/10084441))
   * fmt040_insert_column_list_style
     * **fit_into_one_line**
     * stacked
@@ -11,7 +11,7 @@
         * before_item_outside_list_with_n_space
           * fmt043_insert_column_list_comma_space
 
-* Value list
+* Value list([sqlid:10084465](https://gist.github.com/sqlparser/10084465))
   * fmt041_insert_value_list_style
     * **fit_into_one_line**
     * stacked
