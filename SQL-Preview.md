@@ -2,3 +2,4 @@
 * [Web UI design requirements, CN](SQL-preview-web-UI)
 * [Select statement](sql-preview-select-list)
 * [Insert statement](sql-preview-insert-statement)
+* [Update statement](SQL-preview-update-statement)
