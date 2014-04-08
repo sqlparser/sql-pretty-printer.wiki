@@ -5,6 +5,7 @@ Define the style that how to format a list of items such as select list, order b
  * Available values:
   * value: 0, text: fit_into_one_line
   * value: 1, text: stacked 
+  * value: 2, text: fit_into_one_line_if_possible
 
 
 ##### Samples
