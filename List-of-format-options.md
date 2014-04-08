@@ -159,3 +159,4 @@
 * fmt159_parameter_list_first_item_indent
 * fmt160_parameter_list_align_data_type
 * fmt161_insert_value_list_comma_option
+* fmt162_insert_value_list_comma_space
