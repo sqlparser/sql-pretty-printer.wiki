@@ -57,7 +57,7 @@
   	  * stacked
   	    * fmt011_select_table_list_comma_option
               * before_item_outside_list_with_n_space
-                * fmt012_select_table_list_comma_space
+                * fmt012_select_table_list_comma_space(default:1)
   
 * from clause(join)([9757963](https://gist.github.com/sqlparser/9757963))
 	* fmt013_join_indent
@@ -78,8 +78,8 @@
 	* fmt017_where_condition_in_newline 
 		* **false**
 		* true
-			* fmt018_where_condition_indent
-                          * **2**
+		  * fmt018_where_condition_indent(default:2)
+
 	* fmt019_where_condition_andor 
 
 		
@@ -94,7 +94,7 @@
           * stacked
             * fmt023_groupby_list_comma_option
               * before_item_outside_list_with_n_space
-                * fmt024_groupby_list_comma_space
+                * fmt024_groupby_list_comma_space(default:1)
 			
 * Having clause([9758005](https://gist.github.com/sqlparser/9758005))
 	* fmt025_having_condition_in_newline 
@@ -129,3 +129,6 @@
       * fmt038_subquery_select_keyword_indent(default:2) 
 
   * fmt035_subquery_end_parenthesis_in_newline 
+    * **false**
+    * true
+      * fmt036_subquery_end_parenthesis_indent(default:2) 
