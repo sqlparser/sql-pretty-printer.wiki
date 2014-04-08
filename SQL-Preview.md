@@ -7,3 +7,7 @@
 * [Case expression](SQL-preview-case-expression)
 * [Common table expression](SQL-preview-common-table-expression)
 * [SQL parameters](SQL-preview-SQL-Parameters)
+* Alignments
+  * [Main keywords](Alignment-main-keywords)
+  * [Select list column alias](sql-preview-alignments-select-list-column-alias)
+  * [Oracle PL/SQL operators]()
