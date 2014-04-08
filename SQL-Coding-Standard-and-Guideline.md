@@ -47,7 +47,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
  * [Add a blank line after SQL Server GO statement](SQL-Server-Go-Statement)
 
 #### Indentation
- * [Generic rulesn](SQL-indentation-general)
+ * [Generic rules](SQL-indentation-general)
  * [SQL block with or without BEGIN/END keyword](SQL-block-indentation)
  * [If statement](Indentation-if-statement)
  * [PL/SQL exception](Indentation-PLSQL-exception)
