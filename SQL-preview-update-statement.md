@@ -12,7 +12,7 @@
     * true
       * fmt064_update_where_condition_indent (default:2)
 
-* Set clause items
+* Set clause items([sqlid:10098122](https://gist.github.com/sqlparser/10098122))
   * fmt065_update_set_clause_list_style
     * **fit_into_one_line**
     * stacked
