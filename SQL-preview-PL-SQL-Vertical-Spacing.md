@@ -9,17 +9,17 @@
     * **false**
     * true
 
-* Blank line before keywords LOOP([sqlid:10102947](https://gist.github.com/sqlparser/10102947))
+* Blank line before keywords LOOP([sqlid:10103035](https://gist.github.com/sqlparser/10103035))
   * fmt116_vs_plsql_blank_line_before_loop 
     * **false**
     * true
 
-* Blank line before declare section within the EXCEPTION([sqlid:10102947](https://gist.github.com/sqlparser/10102947))
+* Blank line before declare section within the EXCEPTION([sqlid:10103081](https://gist.github.com/sqlparser/10103081))
   * fmt117_vs_plsql_blank_line_before_each_exception_after_first
     * **false**
     * true
 
-* Before and after the variable, constant, and type declarations([sqlid:10102947](https://gist.github.com/sqlparser/10102947))
+* Before and after the variable, constant, and type declarations([sqlid:10103136](https://gist.github.com/sqlparser/10103136))
   * fmt118_vs_plsql_blank_line_before_variable_declaration 
     * **false**
     * true
@@ -27,7 +27,7 @@
     * **false**
     * true
 
-* Following the declaration of the procedure and its parameters([sqlid:10102947](https://gist.github.com/sqlparser/10102947))
+* Following the declaration of the procedure and its parameters([sqlid:10103184](https://gist.github.com/sqlparser/10103184))
   * fmt120_vs_plsql_blank_line_after_procedure_parameter_declaration  
     * **false**
     * true
