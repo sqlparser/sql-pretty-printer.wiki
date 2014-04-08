@@ -23,15 +23,15 @@
   * fmt044_insert_column_list_start_parenthesis_in_newline 
     * **false**
     * true
-      * fmt045_insert_column_list_start_parenthesis_indent 
+      * fmt045_insert_column_list_start_parenthesis_indent(default:2) 
   * fmt046_insert_column_list_end_parenthesis_in_newline 
     * **false**
     * true
-      * fmt047_insert_column_list_end_parenthesis_indent
+      * fmt047_insert_column_list_end_parenthesis_indent(default:2)
   * fmt048_insert_column_list_first_column_in_newline
     * **false**
     * true
-      * fmt049_insert_column_list_first_column_indent 
+      * fmt049_insert_column_list_first_column_indent(default:2) 
 
 * Insert subquery indentation([sqlid:10085055](https://gist.github.com/sqlparser/10085055))
   * fmt056_insert_subquery_indent(default:2)
