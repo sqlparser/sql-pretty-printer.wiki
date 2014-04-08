@@ -3,9 +3,9 @@ Option used to align main keywords or list items.
 ##### Type definition
 * Type name: TFmtAlign
 * Available values:
-  * value: 0, text: align_left
-  * value: 1, text: align_right
-  * value: 2, text: align_none
+  * value: 0, text: left
+  * value: 1, text: right
+  * value: 2, text: none
 
 ##### Samples
 * Align left
