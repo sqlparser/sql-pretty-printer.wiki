@@ -15,5 +15,5 @@
 * Blank lines(vertical spacing)
   * [Generic rule](SQL-preview-blank-lines(vertical-spacing)-in-multiple-SQLs)
   * [PL/SQL vertical spacing best practices standards](SQL-preview-PL-SQL-Vertical-Spacing)
-  * [Blank lines between continuously SQL Server set statement]()
-  * [Add a blank line after SQL Server GO statement]()
+  * [Blank lines between continuously SQL Server set statement](SQL-preview-SQL-Server-set-statement)
+  * [Add a blank line after SQL Server GO statement](SQL-preview-SQL-Server-Go-Statement)
