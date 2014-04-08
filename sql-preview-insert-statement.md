@@ -4,4 +4,8 @@
     * false
 
 * Column list
+  * fmt040_insert_column_list_style
+    * fit_into_one_line
+    * stacked
+
 * Value list
