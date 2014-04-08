@@ -18,3 +18,18 @@
       * fmt161_insert_value_list_comma_option
         * before_item_outside_list_with_n_space
           * fmt162_insert_value_list_comma_space
+
+* Parenthesis and first column option([sqlid:10084951](https://gist.github.com/sqlparser/10084951))
+  * fmt044_insert_column_list_start_parenthesis_in_newline 
+    * true
+      * fmt045_insert_column_list_start_parenthesis_indent 
+    * **false**
+  * fmt046_insert_column_list_end_parenthesis_in_newline 
+    * true
+      * fmt047_insert_column_list_end_parenthesis_indent
+    * **false**
+  * fmt048_insert_column_list_first_column_in_newline
+    * true
+      * fmt049_insert_column_list_first_column_indent 
+    * **false**
+
