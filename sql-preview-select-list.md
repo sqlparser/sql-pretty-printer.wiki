@@ -50,8 +50,8 @@
 	* fmt009_select_table_in_newline 	
 		* **false**
 		* true
-		  * fmt010_select_table_indent
-                    * **2**
+		  * fmt010_select_table_indent(default:2)
+
 	* fmt007_select_table_list_style 
   	  * **fit_into_one_line**
   	  * stacked
@@ -66,13 +66,13 @@
 	* fmt014_join_table_in_newline 
 		* **false**
 		* true
-			* fmt015_join_table_indent
-                          * **2**
+			* fmt015_join_table_indent(default:2)
+
 	* fmt016_join_on_in_newline 
 		* **false**
 		* true
-			* fmt090_join_on_indent		 
-                          * **2**
+  		  * fmt090_join_on_indent(default:2)		 
+
 			
 * where clause([9757983](https://gist.github.com/sqlparser/9757983))
 	* fmt017_where_condition_in_newline 
@@ -87,8 +87,8 @@
 	* fmt021_groupby_list_in_newline 
 		* **false**
 		* true
-			* fmt022_groupby_list_indent 
-                          * **2**
+ 		  * fmt022_groupby_list_indent(default:2) 
+
 	* fmt020_groupby_list_style 
           * **fit_into_one_line**
           * stacked
@@ -100,31 +100,32 @@
 	* fmt025_having_condition_in_newline 
 		* **false**
 		* true
-			* fmt026_having_condition_indent
-                          * **2** 
+		  * fmt026_having_condition_indent(default:2)
+
 			
 * Order by clause([9758016](https://gist.github.com/sqlparser/9758016))
 	* fmt028_orderby_list_in_newline 
 		* false
 		* true
-			* fmt029_orderby_list_indent
+		  * fmt029_orderby_list_indent(default:2)
+
 	* fmt027_orderby_list_style 
           * **fit_into_one_line**
           * stacked
             * fmt030_orderby_list_comma_option
               * before_item_outside_list_with_n_space
-                * fmt031_orderby_list_comma_space
+                * fmt031_orderby_list_comma_space(default:1)
 
 * Select as subquery([9758026](https://gist.github.com/sqlparser/9758026))
   * fmt033_subquery_start_parenthesis_in_newline
     * **false**
     * true
-      * fmt034_subquery_start_parenthesis_indent
-        * **2**
+      * fmt034_subquery_start_parenthesis_indent(default:2)
+
 
   * fmt037_subquery_select_keyword_in_newline 
     * **false**
     * true
-      * fmt038_subquery_select_keyword_indent 
-        * **2**
+      * fmt038_subquery_select_keyword_indent(default:2) 
+
   * fmt035_subquery_end_parenthesis_in_newline 
