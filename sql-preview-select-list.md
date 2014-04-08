@@ -2,7 +2,7 @@
   * fmt002_select_list_in_newline
   	* **false**
   	* true
-  		* fmt008_select_list_indent 
+  	  * fmt008_select_list_indent(default:2)
   * fmt001_select_list_style
   	* fit_into_one_line
   	* **stacked**
