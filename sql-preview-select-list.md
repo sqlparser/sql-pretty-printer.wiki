@@ -44,15 +44,15 @@
 	* fmt005_select_into_clause_in_newline
 		* **false**
 		* true
-			* fmt006_select_into_clause_indent
-                          * **2**
+		  * fmt006_select_into_clause_indent
+                    * **2**
 	
 * from clause([9757122](https://gist.github.com/sqlparser/9757122))
 	* fmt009_select_table_in_newline 	
 		* **false**
 		* true
-			* fmt010_select_table_indent
-                          * **2**
+		  * fmt010_select_table_indent
+                    * **2**
 	* fmt007_select_table_list_style 
   	  * **fit_into_one_line**
   	  * stacked
