@@ -8,6 +8,6 @@
 * [Common table expression](SQL-preview-common-table-expression)
 * [SQL parameters](SQL-preview-SQL-Parameters)
 * Alignments
-  * [Main keywords](Alignment-main-keywords)
+  * [Main keywords](SQL-preview-alignment-main-keywords)
   * [Select list column alias](sql-preview-alignments-select-list-column-alias)
-  * [Oracle PL/SQL operators]()
+  * [Oracle PL/SQL operators](SQL-preview-Oracle-PL-SQL-operators)
