@@ -1,4 +1,4 @@
-* Parameter declaration
+* Parameter declaration([sqlid:10099814](https://gist.github.com/sqlparser/10099814))
   * Parameter style
     * fmt151_parameter_list_style
       * **fit_into_one_line**
@@ -23,12 +23,12 @@
     * fmt160_parameter_list_align_data_type
       * **false**
       * true
-  * Align the IN and OUT keyword
+  * Align the IN and OUT keyword([sqlid:10099886](https://gist.github.com/sqlparser/10099886))
     * fmt092_align_parameter_in_out 
       * **false**
       * true
 
-* Parameter in function call
+* Parameter in function call([sqlid:10099916](https://gist.github.com/sqlparser/10099916))
   * SQL function
     * Parameters style
       * fmt085_function_call_parameter_list_style
@@ -37,7 +37,7 @@
           * fmt086_function_call_parameter_list_comma_option 
             * before_item_outside_list_with_n_space
               * fmt087_function_call_parameter_list_comma_space(default:1)
-  * PL/SQL Parameters in function call
+  * PL/SQL Parameters in function call([sqlid:10099947](https://gist.github.com/sqlparser/10099947))
     * fmt093_align_plsql_function_call_parameter 
       * **false**
       * true
