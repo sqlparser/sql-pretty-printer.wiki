@@ -12,3 +12,4 @@
   * [Select list column alias](sql-preview-alignments-select-list-column-alias)
   * [Oracle PL/SQL operators](SQL-preview-Oracle-PL-SQL-operators)
 * [Whitespace padding](SQL-preview-whitespace-padding) 
+* Blank lines(vertical spacing)
