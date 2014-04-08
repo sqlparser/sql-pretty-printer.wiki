@@ -1,4 +1,4 @@
-* Main clause newline option
+* Main clause newline option([sqlid:10098122](https://gist.github.com/sqlparser/10098122))
   * fmt057_update_table_in_new_line
     * **false**
     * true
