@@ -33,3 +33,6 @@
       * fmt049_insert_column_list_first_column_indent 
     * **false**
 
+* Insert subquery indentation([sqlid:10085055](https://gist.github.com/sqlparser/10085055))
+  * fmt056_insert_subquery_indent
+    * **2**
