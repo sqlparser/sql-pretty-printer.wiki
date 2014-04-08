@@ -18,7 +18,7 @@
   ```
 
 * AS keyword in new line
-    > *Option:*  **fmt082_cte_as_in_newline** = **false**, type: **TFmtBoolean**.
+    > *Option:*  **fmt082_cte_as_in_newline** = **true**, type: **TFmtBoolean**.
 
     > *Option:*  **fmt083_cte_as_indent** = **n**, type: **int**.
 
