@@ -33,7 +33,7 @@
     * true
       * fmt049_insert_column_list_first_column_indent(default:2) 
 
-* Parenthesis and first value option([sqlid:10084951](https://gist.github.com/sqlparser/10084951))
+* Parenthesis and first value option([sqlid:10238849](https://gist.github.com/sqlparser/10238849))
   * fmt050_insert_value_list_start_parenthesis_in_newline
     * **false**
     * true
