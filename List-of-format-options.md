@@ -165,3 +165,8 @@
 * fmt165_mssql_declare_variables_indent
 * fmt166_mssql_declare_variables_comma_option
 * fmt167_mssql_declare_variables_comma_space
+* fmt168_mssql_execute_parameters_style 
+* fmt169_mssql_execute_parameters_in_newline
+* fmt170_mssql_execute_parameters_indent
+* fmt171_mssql_execute_parameters_comma_option
+* fmt172_mssql_execute_parameters_comma_space
