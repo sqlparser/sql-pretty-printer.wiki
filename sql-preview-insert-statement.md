@@ -33,6 +33,20 @@
     * true
       * fmt049_insert_column_list_first_column_indent(default:2) 
 
+* Parenthesis and first value option([sqlid:10084951](https://gist.github.com/sqlparser/10084951))
+  * fmt050_insert_value_list_start_parenthesis_in_newline
+    * **false**
+    * true
+      * fmt051_insert_value_list_start_parenthesis_indent(default:2) 
+  * fmt052_insert_value_list_end_parenthesis_in_newline
+    * **false**
+    * true
+      * fmt053_insert_value_list_end_parenthesis_indent(default:2)
+  * fmt054_insert_value_list_first_value_in_newline
+    * **false**
+    * true
+      * fmt055_insert_value_list_first_value_indent(default:2) 
+
 * Insert subquery indentation([sqlid:10085055](https://gist.github.com/sqlparser/10085055))
   * fmt056_insert_subquery_indent(default:2)
 
