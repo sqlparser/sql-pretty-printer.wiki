@@ -24,3 +24,5 @@
   * [Keywords and datatype](SQL-preview-capitalization-keywords-and-datatype)
   * [Identifier](SQL-preview-capitalization-identifier)
 * [SQL layout reservation](SQL-preview-layout-reservation)
+* SQL Server
+  * [Declare statement](SQL-preview-declare-statement)
