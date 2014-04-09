@@ -1,10 +1,13 @@
 * Parameters fit into one line
+  > *Option:*  **fmt168_mssql_execute_parameters_style** = **fit_into_one_line**, type: **TFmtListStyle**.
 
   ```SQL
   EXEC Sptrackmember @p_member_id,'2.2',@p_weeknum 
   ```
 
 * Stacked parameter
+  > *Option:*  **fmt168_mssql_execute_parameters_style** = **stacked**, type: **TFmtListStyle**.
+
   * Comma at the end of line
 
   ```SQL
@@ -30,6 +33,10 @@
   ```
 
   * Comma at the begin of line, align parameters, space between comma and variable from 1 to n
+
+        > *Option:*  **fmt171_mssql_execute_parameters_comma_option** = **before_item_outside_list_with_n_space**, type: **TFmtCommaOption**.
+    
+        > *Option:*  **fmt172_mssql_execute_parameters_comma_space** = **n**, type: **int**.
 
   ```SQL
   EXEC  Sptrackmember @p_member_id
