@@ -20,3 +20,5 @@
 * Indentation
   * [Generic rule](Indentation-general-indentation-size)
   * [SQL block](SQL-preview-indentation-sql-block)
+* Capitalization
+  * [Keywords and datatype](SQL-preview-capitalization-keywords-and-datatype)
