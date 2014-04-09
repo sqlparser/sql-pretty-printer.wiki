@@ -26,3 +26,4 @@
 * [SQL layout reservation](SQL-preview-layout-reservation)
 * SQL Server
   * [Declare statement](SQL-preview-declare-statement)
+  * [Execute statement](SQL-preview-SQL-server-execute-statement)
