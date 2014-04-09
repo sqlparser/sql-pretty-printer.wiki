@@ -129,13 +129,13 @@
 * fmt129_indent_procedure_body_begin_keyword
 * fmt130_indent_procedure_body_end_keyword_in_newline
 * fmt131_indent_procedure_body_end_keyword
-* fmt132_indent_procedure_body_begin_end_block
+* fmt132_indent_procedure_body_block_inside_begin_end
 * fmt133_indent_if_body
 * fmt134_indent_if_body_begin_keyword_in_newline
 * fmt135_indent_if_body_begin_keyword
 * fmt136_indent_if_body_end_keyword_in_newline
 * fmt137_indent_if_body_end_keyword
-* fmt138_indent_if_body_begin_end_block
+* fmt138_indent_if_body_block_inside_begin_end
 * fmt139_indent_else_body
 * fmt140_indent_else_body_begin_keyword_in_newline
 * fmt141_indent_else_body_begin_keyword
