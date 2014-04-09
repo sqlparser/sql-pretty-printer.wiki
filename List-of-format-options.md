@@ -160,3 +160,8 @@
 * fmt160_parameter_list_align_data_type
 * fmt161_insert_value_list_comma_option
 * fmt162_insert_value_list_comma_space
+* fmt163_mssql_declare_variables_style 
+* fmt164_mssql_declare_variables_in_newline
+* fmt165_mssql_declare_variables_indent
+* fmt166_mssql_declare_variables_comma_option
+* fmt167_mssql_declare_variables_comma_space
