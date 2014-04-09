@@ -19,5 +19,4 @@
   * [Add a blank line after SQL Server GO statement](SQL-preview-SQL-Server-Go-Statement)
 * Indentation
   * [Generic rule](Indentation-general-indentation-size)
-  * [SQL block]()
-  * [If statement]()
+  * [SQL block](SQL-preview-indentation-sql-block)
