@@ -6,7 +6,7 @@
         * fmt152_parameter_list_comma_option
           * before_item_outside_list_with_n_space
             * fmt153_parameter_list_comma_space(default:1)
-  * Style of parameter list block([sqlid:10099814](https://gist.github.com/sqlparser/10099814))
+  * Parenthesis style([sqlid:10099814](https://gist.github.com/sqlparser/10099814))
     * fmt154_parameter_list_start_parenthesis_in_newline
       * **false**
       * true
