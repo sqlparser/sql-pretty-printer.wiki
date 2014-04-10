@@ -4,4 +4,4 @@
     * stacked
       * fmt171_mssql_execute_parameters_comma_option
         * before_item_outside_list_with_n_space
-          * fmt172_mssql_execute_parameters_comma_space(default:2)
+          * fmt172_mssql_execute_parameters_comma_space(default:1)
