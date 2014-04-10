@@ -1,3 +1,14 @@
+* First parameter in newline
+  > *Option:*  **fmt169_mssql_execute_parameters_in_newline** = **true**, type: **TFmtBoolean**. 
+
+  > *Option:*  **fmt170_mssql_execute_parameters_indent** = **n**, type: **TFmtInt**. 
+
+  ```SQL
+  EXEC Sptrackmember 
+    @p_member_id,'2.2',@p_weeknum 
+  ```
+
+
 * Parameters fit into one line
   > *Option:*  **fmt168_mssql_execute_parameters_style** = **fit_into_one_line**, type: **TFmtListStyle**.
 
