@@ -19,8 +19,10 @@
   > *Option:*  **fmt177_mssql_execute_parameters_align_value** = **true**, type: **TFmtBoolean**. 
 
   ```SQL
-  EXEC Sptrackmember 
-    @p_member_id,'2.2',@p_weeknum 
+    EXEC Spr_store_note 
+      @NoteId      = 0, 
+      @TableTypeId = @TABLE_CUSTOMER,
+      @RecordId    = @CustomerId
   ```
 
 
