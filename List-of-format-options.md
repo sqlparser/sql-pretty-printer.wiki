@@ -170,3 +170,6 @@
 * fmt170_mssql_execute_parameters_indent
 * fmt171_mssql_execute_parameters_comma_option
 * fmt172_mssql_execute_parameters_comma_space
+* fmt173_case_first_when_in_newline
+* fmt174_case_then_expr_in_newline
+* fmt175_case_else_expr_in_newline
