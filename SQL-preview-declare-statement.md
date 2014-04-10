@@ -9,4 +9,4 @@
     * stacked
       * fmt166_mssql_declare_variables_comma_option
         * before_item_outside_list_with_n_space
-          * fmt167_mssql_declare_variables_comma_space (default:2)
+          * fmt167_mssql_declare_variables_comma_space (default:1)
