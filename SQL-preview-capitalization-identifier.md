@@ -27,12 +27,14 @@
     * init_cap
     * init_cap_start_from_second_word
 * Column name([sqlid:10219672](https://gist.github.com/sqlparser/10219672))
+  * fmt106_case_column_name
     * **uppper**
     * lower
     * no_change
     * init_cap
     * init_cap_start_from_second_word
 * Function name([sqlid:10219708](https://gist.github.com/sqlparser/10219708))
+  * fmt107_case_function_name
     * uppper
     * lower
     * no_change
