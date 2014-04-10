@@ -61,3 +61,28 @@
     FROM   production.product  
     ORDER  BY productnumber; 
     ```
+
+* THEN/ELSE expression in newline
+   > *Option:*  **fmt174_case_then_expr_in_newline** = **true**, type: **TFmtBoolean**.
+
+   > *Option:*  **fmt175_case_else_expr_in_newline** = **true**, type: **TFmtBoolean**.
+
+    ```SQL
+    SELECT productnumber, 
+           name, 
+           'Price Range' = CASE  WHEN listprice = 0 THEN 
+                                    'Mfg item - not for resale'  
+                                 WHEN listprice < 50 THEN 
+                                    'Under $50'  
+                                 WHEN listprice >= 50  
+                                      AND listprice < 250 THEN 
+                                    'Under $250'  
+                                 WHEN listprice >= 250  
+                                      AND listprice < 1000 THEN 
+                                    'Under $1000'  
+                                 ELSE 
+                                   'Over $1000'  
+                           END  
+    FROM   production.product  
+    ORDER  BY productnumber; 
+    ```
