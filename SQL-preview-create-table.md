@@ -11,7 +11,7 @@
         * before_item_outside_list_with_n_space
           * fmt071_createtable_field_list_comma_space(default:1)
 
-* Style of field list block([sqlid:10098765](https://gist.github.com/sqlparser/10098765))
+* Parenthesis style([sqlid:10098765](https://gist.github.com/sqlparser/10098765))
   * fmt072_createtable_field_list_start_parenthesis_in_newline
     * **false**
     * true
