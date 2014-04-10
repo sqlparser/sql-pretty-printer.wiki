@@ -1,44 +1,17 @@
 * select list(sqlid: [9757063](https://gist.github.com/sqlparser/9757063))
-  * fmt002_select_list_in_newline
-  	* **false**
-  	* true
-  	  * fmt008_select_list_indent(default:2)
-  * fmt001_select_list_style
+  * listInNewline
+    * fmt002_select_list_in_newline
+    	* **false**
+    	* true
+    	  * fmt008_select_list_indent(default:2)
+  * listStyle
+    * fmt001_select_list_style
   	* fit_into_one_line
   	* **stacked**
   	  * fmt003_select_list_comma_option
             * before_item_outside_list_with_n_space
               * fmt004_select_list_comma_space(default:1)
 
-  Samples for json code to save above sqlid with format options(this json code will be used to transport information from web application to back-end program).
-
-  ```json
-  {"sqlid":"9757063",
-    "formatOptons":
-  	[{"fmt002_select_list_in_newline":true, "fmt008_select_list_indent":2},
-  	 {"fmt001_select_list_style":"stacked", "fmt003_select_list_comma_option":"after_item"}
-  	]
-  }
-  ```
-
-  Or,
-
-  ```json
-  {"sqlid":"9757063",
-    "formatOptons":
-  	[{"fmt002_select_list_in_newline":false},
-  	 {"fmt001_select_list_style":"fit_into_one_line"}
-  	]
-  }
-  ```
-
-  Sample json code send from back-end program to web application
-
-  ```json
-  { "sqlid":"9757063", 
-    "formattedSql":"SELECT Name, ProductNumber, ListPrice AS Price\nFROM Production.Product\nORDER BY Name ASC;"
-  }
-  ```
   
 * into clause([9757095](https://gist.github.com/sqlparser/9757095))
 	* fmt005_select_into_clause_in_newline
