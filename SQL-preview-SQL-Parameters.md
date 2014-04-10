@@ -1,12 +1,12 @@
-* Parameter declaration([sqlid:10099814](https://gist.github.com/sqlparser/10099814))
-  * Parameter style
+* Parameter declaration
+  * Parameter style([sqlid:10099814](https://gist.github.com/sqlparser/10099814))
     * fmt151_parameter_list_style
       * **fit_into_one_line**
       * stacked
         * fmt152_parameter_list_comma_option
           * before_item_outside_list_with_n_space
             * fmt153_parameter_list_comma_space(default:1)
-  * Style of parameter list block
+  * Style of parameter list block([sqlid:10099814](https://gist.github.com/sqlparser/10099814))
     * fmt154_parameter_list_start_parenthesis_in_newline
       * **false**
       * true
@@ -19,7 +19,7 @@
       * **false**
       * true
         * fmt159_parameter_list_first_item_indent (default:2)
-  * Align data type
+  * Align data type([sqlid:10099814](https://gist.github.com/sqlparser/10099814))
     * fmt160_parameter_list_align_data_type
       * **false**
       * true
@@ -28,8 +28,8 @@
       * **false**
       * true
 
-* Parameter in function call([sqlid:10099916](https://gist.github.com/sqlparser/10099916))
-  * SQL function
+* Parameter in function call
+  * SQL function([sqlid:10099916](https://gist.github.com/sqlparser/10099916))
     * Parameters style
       * fmt085_function_call_parameter_list_style
         * **fit_into_one_line**
