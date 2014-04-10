@@ -29,15 +29,14 @@
       * true
 
 * Parameter in function call
-  * SQL function([sqlid:10099916](https://gist.github.com/sqlparser/10099916))
-    * Parameters style
-      * fmt085_function_call_parameter_list_style
-        * **fit_into_one_line**
-        * stacked
-          * fmt086_function_call_parameter_list_comma_option 
-            * before_item_outside_list_with_n_space
-              * fmt087_function_call_parameter_list_comma_space(default:1)
-  * PL/SQL Parameters in function call([sqlid:10099947](https://gist.github.com/sqlparser/10099947))
+  * Parameters style([sqlid:10099916](https://gist.github.com/sqlparser/10099916))
+    * fmt085_function_call_parameter_list_style
+      * **fit_into_one_line**
+      * stacked
+        * fmt086_function_call_parameter_list_comma_option 
+          * before_item_outside_list_with_n_space
+            * fmt087_function_call_parameter_list_comma_space(default:1)
+  * Align PL/SQL Parameters([sqlid:10099947](https://gist.github.com/sqlparser/10099947))
     * fmt093_align_plsql_function_call_parameter 
       * **false**
       * true
