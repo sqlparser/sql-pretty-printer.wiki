@@ -174,3 +174,4 @@
 * fmt174_case_then_expr_in_newline
 * fmt175_case_else_expr_in_newline
 * fmt176_createtable_field_align
+* fmt177_mssql_execute_parameters_align_value
