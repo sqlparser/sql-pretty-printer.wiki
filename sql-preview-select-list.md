@@ -8,9 +8,9 @@
     * fmt001_select_list_style
     	* fit_into_one_line
     	* **stacked**
-  	  * fmt003_select_list_comma_option
-            * before_item_outside_list_with_n_space
-              * fmt004_select_list_comma_space(default:1)
+    	  * fmt003_select_list_comma_option
+              * before_item_outside_list_with_n_space
+                * fmt004_select_list_comma_space(default:1)
 
   
 * into clause([9757095](https://gist.github.com/sqlparser/9757095))
