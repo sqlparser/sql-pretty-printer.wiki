@@ -1,10 +1,3 @@
-* Parameters fit into one line
-  > *Option:*  **fmt168_mssql_execute_parameters_style** = **fit_into_one_line**, type: **TFmtListStyle**.
-
-  ```SQL
-  EXEC Sptrackmember @p_member_id,'2.2',@p_weeknum 
-  ```
-
 * First parameter in newline
   > *Option:*  **fmt169_mssql_execute_parameters_in_newline** = **true**, type: **TFmtBoolean**. 
 
@@ -25,6 +18,12 @@
       @RecordId    = @CustomerId
   ```
 
+* Parameters fit into one line
+  > *Option:*  **fmt168_mssql_execute_parameters_style** = **fit_into_one_line**, type: **TFmtListStyle**.
+
+  ```SQL
+  EXEC Sptrackmember @p_member_id,'2.2',@p_weeknum 
+  ```
 
 * Stacked parameter
   > *Option:*  **fmt168_mssql_execute_parameters_style** = **stacked**, type: **TFmtListStyle**.
