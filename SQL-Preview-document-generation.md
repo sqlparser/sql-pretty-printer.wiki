@@ -18,14 +18,6 @@ https://github.com/sqlparser/sql-pretty-printer/blob/master/sqlFormatOption.json
     * Sample SQL in the preview area should be fetched dynamically based on current format options from back-end program.
 4. When generating html file, there should be a visual process hint.
 5. Always add those 3 titles at the bottom of TOC
-  * SQL Pretty Printer Desktop version
-    * Introduction about this version in main content: 
-       SQL Pretty Printer Desktop Version allows you to format your SQL wherever you are regardless of your Internet connection. It generates various output formats, including text, colorful html (Used in web, blog, wiki, forums) and RTF.
-
-Batch mode enables you to clean up SQL in multifiles under a nested directory. 
-
-While sitting in the tray, you can format SQL in any editor like Microsoft Query Analyzer, UltraEditor or notepad with just one hotkey
-      
-
-  * SQL Pretty Printer Add-in for SSMS
-  * SQL Pretty Printer Add-in for Visual Studio
+  * [SQL Pretty Printer Desktop version](http://www.dpriver.com/products/sqlpp/desktop_index.php) 
+  * [SQL Pretty Printer Add-in for SSMS](http://www.dpriver.com/products/sqlpp/ssms_index.php)
+  * [SQL Pretty Printer Add-in for Visual Studio](http://www.dpriver.com/products/sqlpp/vs_index.php)
