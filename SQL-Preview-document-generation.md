@@ -8,10 +8,9 @@ https://github.com/sqlparser/sql-pretty-printer/blob/master/sqlFormatOption.json
 1. Generate a single html file, css should be included inline.
 2. Use Javascript to generate this html file based on format options.
 3. Structure of this html
-
-  * Toc
+  * TOC
     * Including only the first and second level nodes
-    * Create css for Toc
+    * Create css for TOC
   * Main content
     * Create dedicated css for each level node title (From 1st to 5th, 5 CSS for 5 level node, the most frequently used css should the first 3 levels)
     * Create css for "format option area"
