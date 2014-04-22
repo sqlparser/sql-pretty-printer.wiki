@@ -11,9 +11,9 @@ https://github.com/sqlparser/sql-pretty-printer/blob/master/sqlFormatOption.json
 
   1 Toc
 
-    3.1.1 Including only the first and second level nodes
+    1 Including only the first and second level nodes
 
-    3.1.2 Create css for Toc
+    2 Create css for Toc
 
   2 Main content
 
