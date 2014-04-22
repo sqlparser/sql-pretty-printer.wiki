@@ -21,3 +21,7 @@ https://github.com/sqlparser/sql-pretty-printer/blob/master/sqlFormatOption.json
   * [SQL Pretty Printer Desktop version](http://www.dpriver.com/products/sqlpp/desktop_index.php) 
   * [SQL Pretty Printer Add-in for SSMS](http://www.dpriver.com/products/sqlpp/ssms_index.php)
   * [SQL Pretty Printer Add-in for Visual Studio](http://www.dpriver.com/products/sqlpp/vs_index.php)
+6. URLs at bottom:
+  * [Sql pretty printer](http://www.dpriver.com)
+  * [Feedback](info@dpriver.com)
+  * [Company](http://www.gudusoft.com)
