@@ -1,5 +1,5 @@
 Generate a "SQL coding standard and guideline" html document based on sql format options user selected 
-via this web app: sql style: http://www.wangz.net/sqlstyle/
+via this web app: sql style: http://demo.xicom.in/sql_pretty_printer/
 
 User can set format options one by one, or loading from existing json file.
 
