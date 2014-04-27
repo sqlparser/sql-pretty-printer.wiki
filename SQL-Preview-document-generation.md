@@ -4,6 +4,8 @@ via this web app: sql style: http://demo.xicom.in/sql_pretty_printer/
 the template of generated html file is here:
 https://github.com/sqlparser/sql-pretty-printer/blob/master/sqlstyle_document.png
 
+This template is for your reference only, you should try your best to design a professional layout with your skill, this page should be search engine friendly as well.
+
 User can set format options one by one, or loading from existing json file.
 
 https://github.com/sqlparser/sql-pretty-printer/blob/master/sqlFormatOption.json
