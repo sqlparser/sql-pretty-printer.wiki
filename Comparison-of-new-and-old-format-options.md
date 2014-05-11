@@ -29,7 +29,11 @@
 * fmt029_orderby_list_indent
 * fmt030_orderby_list_comma_option
 * fmt031_orderby_list_comma_space
-* fmt032_subquery_in_newline
+* fmt032_subquery_in_newline 
+   ===> Subquery_Newline_After_IN
+   ===> Subquery_Newline_After_EXISTS
+   ===> Subquery_Newline_After_ComparisonOperator
+   ===> Subquery_Newline_Before_ComparisonOperator
 * fmt033_subquery_start_parenthesis_in_newline
 * fmt034_subquery_start_parenthesis_indent
 * fmt035_subquery_end_parenthesis_in_newline
