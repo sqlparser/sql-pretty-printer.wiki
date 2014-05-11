@@ -13,7 +13,7 @@
 * fmt013_join_indent ===> AlignJoinWithFromKeyword
 * fmt014_join_table_in_newline
 * fmt015_join_table_indent
-* fmt016_join_on_in_newline ===> Select_FromclauseJoinOnInNewline
+* fmt016_join_on_in_newline ===> **Select_FromclauseJoinOnInNewline**
 * <=== AlignAndOrWithOnInJoinClause 
 * fmt017_where_condition_in_newline ===> LinefeedsAndOr_option
 * fmt018_where_condition_indent ===> WhereClauseInNewline
