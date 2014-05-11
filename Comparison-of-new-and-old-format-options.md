@@ -1,6 +1,6 @@
-* fmt001_select_list_style ====> gFmtOpt.Select_Columnlist_Style
+* fmt001_select_list_style ====> Select_Columnlist_Style
 * fmt002_select_list_in_newline
-* fmt003_select_list_comma_option 
+* fmt003_select_list_comma_option ===> Select_Columnlist_Comma
 * fmt004_select_list_comma_space 
 * fmt005_select_into_clause_in_newline
 * fmt006_select_into_clause_indent
