@@ -19,15 +19,15 @@
 * fmt018_where_condition_indent ===> WhereClauseInNewline
 * fmt019_where_condition_andor ===> AndOrUnderWhere
 * <=== WhereClauseAlignExpr
-* fmt020_groupby_list_style 
-* fmt021_groupby_list_in_newline
+* fmt020_groupby_list_style ===> Select_Groupby_Style
+* fmt021_groupby_list_in_newline ===> GroupByClauseInNewline
 * fmt022_groupby_list_indent
 * fmt023_groupby_list_comma_option
 * fmt024_groupby_list_comma_space
-* fmt025_having_condition_in_newline
+* fmt025_having_condition_in_newline ===> HavingClauseInNewline
 * fmt026_having_condition_indent 
-* fmt027_orderby_list_style 
-* fmt028_orderby_list_in_newline
+* fmt027_orderby_list_style ===> Select_Orderby_Style
+* fmt028_orderby_list_in_newline ===> OrderByClauseInNewline
 * fmt029_orderby_list_indent
 * fmt030_orderby_list_comma_option
 * fmt031_orderby_list_comma_space
@@ -40,23 +40,24 @@
 * fmt038_subquery_select_keyword_indent
 * <=== TreatDistinctAsVirtualColumn
 * fmt039_insert_fit_into_one_line
-* fmt040_insert_column_list_style
-* fmt041_insert_value_list_style
+* fmt040_insert_column_list_style ===> Insert_Columnlist_Style
+* fmt041_insert_value_list_style ===> Insert_Valuelist_Style
 * fmt042_insert_column_list_comma_option
 * fmt043_insert_column_list_comma_space
-* fmt044_insert_column_list_start_parenthesis_in_newline
+* fmt044_insert_column_list_start_parenthesis_in_newline ===> Insert_Parenthesis_in_separate_line
 * fmt045_insert_column_list_start_parenthesis_indent
-* fmt046_insert_column_list_end_parenthesis_in_newline
+* fmt046_insert_column_list_end_parenthesis_in_newline  ===> Insert_Parenthesis_in_separate_line
 * fmt047_insert_column_list_end_parenthesis_indent
 * fmt048_insert_column_list_first_column_in_newline
 * fmt049_insert_column_list_first_column_indent
-* fmt050_insert_value_list_start_parenthesis_in_newline
+* fmt050_insert_value_list_start_parenthesis_in_newline ===> Insert_Parenthesis_in_separate_line
 * fmt051_insert_value_list_start_parenthesis_indent
-* fmt052_insert_value_list_end_parenthesis_in_newline
+* fmt052_insert_value_list_end_parenthesis_in_newline ===> Insert_Parenthesis_in_separate_line
 * fmt053_insert_value_list_end_parenthesis_indent
 * fmt054_insert_value_list_first_value_in_newline
 * fmt055_insert_value_list_first_value_indent
 * fmt056_insert_subquery_indent
+* <=== Insert_Columns_Per_line
 * fmt057_update_table_in_new_line
 * fmt058_update_from_table_in_new_line
 * fmt059_update_set_clause_in_new_line
