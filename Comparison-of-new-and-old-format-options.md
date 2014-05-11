@@ -107,18 +107,20 @@
 * fmt097_space_padding_subquery_parenthesis ===> WSPadding_ParenthesesOfSubQuery
 * fmt098_space_padding_function_call ===> WSPadding_ParenthesesInFunctionCall
 * fmt099_space_padding_datatype_parenthesis ===> WSPadding_ParenthesesOfTypename
-* fmt100_case_keyword
-* fmt101_case_datatype
-* fmt102_case_identifier
-* fmt103_case_quoted_identifier
-* fmt104_case_prefixed_identifier
-* fmt105_case_table_name
-* fmt106_case_column_name
-* fmt107_case_function_name
-* fmt108_case_alias_name
+* fmt100_case_keyword ===> case_keywords
+* fmt101_case_datatype ===> case_datatype
+* fmt102_case_identifier ===> case_identifier
+* fmt103_case_quoted_identifier ===> case_quoted_Identifier
+* fmt104_case_prefixed_identifier ===> case_prefix_identitfer
+* fmt105_case_table_name ===> case_table_name
+* fmt106_case_column_name ===> case_column_name
+* fmt107_case_function_name ===> case_funcname
+* fmt108_case_alias_name ===> case_alias_name
 * fmt109_case_table_alias_name
 * fmt110_case_column_alias_name
-* fmt111_case_variable
+* fmt111_case_variable ===> case_variable_name
+* <=== identifier_prefix_list
+* <=== case_builtinfunc 
 * fmt112_vs_plsql_blank_line_before_if
 * fmt113_vs_plsql_blank_line_before_else
 * fmt114_vs_plsql_blank_line_before_elseif
