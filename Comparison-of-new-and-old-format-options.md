@@ -66,18 +66,18 @@
 * fmt062_update_from_table_indent
 * fmt063_update_set_clause_indent
 * fmt064_update_where_condition_indent
-* fmt065_update_set_clause_list_style
+* fmt065_update_set_clause_list_style ===> **Update_Columnlist_Style**
 * fmt066_update_set_clause_list_comma_option
 * fmt067_update_set_clause_list_comma_space
 * fmt068_createtable_fit_into_one_line
-* fmt069_createtable_field_list_style
-* fmt070_createtable_field_list_comma_option
+* fmt069_createtable_field_list_style ===> **Createtable_Fieldlist_Style**
+* fmt070_createtable_field_list_comma_option ===> **Createtable_Fieldlist_Comma_option**
 * fmt071_createtable_field_list_comma_space
-* fmt072_createtable_field_list_start_parenthesis_in_newline
-* fmt073_createtable_field_list_start_parenthesis_indent
-* fmt074_createtable_field_list_end_parenthesis_in_newline
-* fmt075_createtable_field_list_end_parenthesis_indent
-* fmt076_createtable_field_list_first_field_in_newline
+* fmt072_createtable_field_list_start_parenthesis_in_newline ===> **BEStyle_createtable_leftBEOnNewline**
+* fmt073_createtable_field_list_start_parenthesis_indent ===> **BEStyle_createtable_leftBEIndentSize**
+* fmt074_createtable_field_list_end_parenthesis_in_newline ===> **BEStyle_createtable_rightBEOnNewline**
+* fmt075_createtable_field_list_end_parenthesis_indent ===> **BEStyle_createtable_rightBEIndentSize**
+* fmt076_createtable_field_list_first_field_in_newline ===> **Createtable_ListitemInNewLine**
 * fmt077_createtable_field_list_first_field_indent
 * fmt078_createtable_subquery_as_in_newline
 * fmt079_createtable_subquery_as_indent
@@ -178,5 +178,5 @@
 * fmt173_case_first_when_in_newline
 * fmt174_case_then_expr_in_newline
 * fmt175_case_else_expr_in_newline
-* fmt176_createtable_field_align
+* fmt176_createtable_field_align ===> **Createtable_Fieldlist_Style_option**
 * fmt177_mssql_execute_parameters_align_value
