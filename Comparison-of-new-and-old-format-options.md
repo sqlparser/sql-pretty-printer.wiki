@@ -136,30 +136,30 @@
 * fmt124_indent_generic ===> IndentLen
 * fmt125_indent_use_tab ===> UseTab
 * fmt126_indent_tab_size ===> TabSize
-* fmt127_indent_procedure_body
+* fmt127_indent_procedure_body ===> BEStyle_Function_BodyIndent
 * fmt128_indent_procedure_body_begin_keyword_in_newline
 * fmt129_indent_procedure_body_begin_keyword
 * fmt130_indent_procedure_body_end_keyword_in_newline
 * fmt131_indent_procedure_body_end_keyword
-* fmt132_indent_procedure_body_block_inside_begin_end
-* fmt133_indent_if_body
-* fmt134_indent_if_body_begin_keyword_in_newline
-* fmt135_indent_if_body_begin_keyword
+* fmt132_indent_procedure_body_block_inside_begin_end ===> BEStyle_BlockIndentSize
+* fmt133_indent_if_body ===> BEStyle_IfElseSingleStmtIndentSize
+* fmt134_indent_if_body_begin_keyword_in_newline ===> BEStyle_Block_leftBEOnNewline
+* fmt135_indent_if_body_begin_keyword ===> BEStyle_Block_leftBEIndentSize
 * fmt136_indent_if_body_end_keyword_in_newline
-* fmt137_indent_if_body_end_keyword
-* fmt138_indent_if_body_block_inside_begin_end
-* fmt139_indent_else_body
-* fmt140_indent_else_body_begin_keyword_in_newline
-* fmt141_indent_else_body_begin_keyword
+* fmt137_indent_if_body_end_keyword ===> BEStyle_Block_rightBEIndentSize
+* fmt138_indent_if_body_block_inside_begin_end ===> BEStyle_BlockIndentSize
+* fmt139_indent_else_body ===> BEStyle_IfElseSingleStmtIndentSize
+* fmt140_indent_else_body_begin_keyword_in_newline ===> BEStyle_Block_leftBEOnNewline
+* fmt141_indent_else_body_begin_keyword ===> BEStyle_Block_leftBEIndentSize
 * fmt142_indent_else_body_end_keyword_in_newline
-* fmt143_indent_else_body_end_keyword
-* fmt144_indent_else_body_begin_end_block
-* fmt145_indent_elsif_body
-* fmt146_indent_elsif_body_begin_keyword_in_newline
-* fmt147_indent_elsif_body_begin_keyword
+* fmt143_indent_else_body_end_keyword ===> BEStyle_Block_rightBEIndentSize
+* fmt144_indent_else_body_begin_end_block ===> BEStyle_BlockIndentSize
+* fmt145_indent_elsif_body ===> BEStyle_IfElseSingleStmtIndentSize
+* fmt146_indent_elsif_body_begin_keyword_in_newline ===> BEStyle_Block_leftBEOnNewline
+* fmt147_indent_elsif_body_begin_keyword ===> BEStyle_Block_leftBEIndentSize
 * fmt148_indent_elsif_body_end_keyword_in_newline
-* fmt149_indent_elsif_body_end_keyword
-* fmt150_indent_elsif_body_begin_end_block
+* fmt149_indent_elsif_body_end_keyword ===> BEStyle_Block_rightBEIndentSize
+* fmt150_indent_elsif_body_begin_end_block ===> BEStyle_BlockIndentSize
 * fmt151_parameter_list_style ===> Parameters_Style
 * fmt152_parameter_list_comma_option ===> Parameters_Comma
 * fmt153_parameter_list_comma_space
