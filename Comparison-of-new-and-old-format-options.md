@@ -1,5 +1,5 @@
-* fmt001_select_list_style ====> Select_Columnlist_Style
-* fmt002_select_list_in_newline
+* fmt001_select_list_style ===> Select_Columnlist_Style
+* fmt002_select_list_in_newline ===> SelectItemInNewLine
 * fmt003_select_list_comma_option ===> Select_Columnlist_Comma
 * fmt004_select_list_comma_space 
 * fmt005_select_into_clause_in_newline
@@ -36,6 +36,7 @@
 * fmt036_subquery_end_parenthesis_indent
 * fmt037_subquery_select_keyword_in_newline
 * fmt038_subquery_select_keyword_indent
+* <=== TreatDistinctAsVirtualColumn
 * fmt039_insert_fit_into_one_line
 * fmt040_insert_column_list_style
 * fmt041_insert_value_list_style
@@ -86,7 +87,7 @@
 * fmt086_function_call_parameter_list_comma_option
 * fmt087_function_call_parameter_list_comma_space
 * fmt088_align_main_keyword
-* fmt089_align_as_keyword_in_select_list
+* fmt089_align_as_keyword_in_select_list ===> AlignAliasInSelectList
 * fmt090_join_on_indent
 * fmt091_align_similar_operators
 * fmt092_align_parameter_in_out
