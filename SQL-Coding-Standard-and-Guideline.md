@@ -83,6 +83,8 @@ In the real-world, organizations adopting a standard for formatting **increase p
 
 #### [List of format options](List-of-format-options)
 
+#### [Comparison of new and old format options](Comparison-of-new-and-old-format-options)
+
 #### [How SQL is organized](SQL-organisation)
 
 #### Links
