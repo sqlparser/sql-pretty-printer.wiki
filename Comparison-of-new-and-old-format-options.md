@@ -81,27 +81,32 @@
 * fmt077_createtable_field_list_first_field_indent
 * fmt078_createtable_subquery_as_in_newline
 * fmt079_createtable_subquery_as_indent
-* fmt080_case_indent
-* fmt081_case_then_in_newline
-* fmt082_cte_as_in_newline
+* fmt080_case_indent ===> gFmtOpt.Indent_CaseFromSwitch
+* fmt081_case_then_in_newline ===> CaseWhenThenInSameLine
+* fmt082_cte_as_in_newline ===> CTE_NewlineBeforeAs
+* <=== Indent_Case_Then
+* <=== CaseWhenInSamelineAsCase 
+* <=== CaseThenExprInNewline 
+* <=== CaseElseExprInNewline 
 * fmt083_cte_as_indent
 * fmt084_condition_with_logical_structure
-* fmt085_function_call_parameter_list_style
-* fmt086_function_call_parameter_list_comma_option
+* fmt085_function_call_parameter_list_style ===> FunctionCall_Parameters_Style
+* fmt086_function_call_parameter_list_comma_option ===> FunctionCall_Parameters_Comma
 * fmt087_function_call_parameter_list_comma_space
-* fmt088_align_main_keyword
+* fmt088_align_main_keyword ===> Select_keywords_alignOption
 * fmt089_align_as_keyword_in_select_list ===> AlignAliasInSelectList
 * <=== AlignAliasInFromClause
+* <=== TrueLeft
 * fmt090_join_on_indent
 * fmt091_align_similar_operators
 * fmt092_align_parameter_in_out
 * fmt093_align_plsql_function_call_parameter
-* fmt094_space_around_operator
-* fmt095_space_around_parameter_declaration
-* fmt096_space_padding_expression_parenthesis
-* fmt097_space_padding_subquery_parenthesis
-* fmt098_space_padding_function_call
-* fmt099_space_padding_datatype_parenthesis
+* fmt094_space_around_operator ===> WSPadding_OperatorArithmetic
+* fmt095_space_around_parameter_declaration ===> WSPadding_ParenthesesInFunction
+* fmt096_space_padding_expression_parenthesis ===> WSPadding_ParenthesesInExpression
+* fmt097_space_padding_subquery_parenthesis ===> WSPadding_ParenthesesOfSubQuery
+* fmt098_space_padding_function_call ===> WSPadding_ParenthesesInFunctionCall
+* fmt099_space_padding_datatype_parenthesis ===> WSPadding_ParenthesesOfTypename
 * fmt100_case_keyword
 * fmt101_case_datatype
 * fmt102_case_identifier
@@ -123,12 +128,14 @@
 * fmt118_vs_plsql_blank_line_before_variable_declaration
 * fmt119_vs_plsql_blank_line_after_variable_declaration
 * fmt120_vs_plsql_blank_line_after_procedure_parameter_declaration
-* fmt121_vs_generic
+* fmt121_vs_generic ===> EmptyLines
 * fmt122_vs_mssql_set
 * fmt123_vs_mssql_blank_line_after_go
-* fmt124_indent_generic
-* fmt125_indent_use_tab
-* fmt126_indent_tab_size
+* <=== InsertBlankLineInBatchSqls
+* <=== NoEmptyLinesBetweenMultiSetStmts
+* fmt124_indent_generic ===> IndentLen
+* fmt125_indent_use_tab ===> UseTab
+* fmt126_indent_tab_size ===> TabSize
 * fmt127_indent_procedure_body
 * fmt128_indent_procedure_body_begin_keyword_in_newline
 * fmt129_indent_procedure_body_begin_keyword
@@ -153,25 +160,25 @@
 * fmt148_indent_elsif_body_end_keyword_in_newline
 * fmt149_indent_elsif_body_end_keyword
 * fmt150_indent_elsif_body_begin_end_block
-* fmt151_parameter_list_style
-* fmt152_parameter_list_comma_option
+* fmt151_parameter_list_style ===> Parameters_Style
+* fmt152_parameter_list_comma_option ===> Parameters_Comma
 * fmt153_parameter_list_comma_space
-* fmt154_parameter_list_start_parenthesis_in_newline
-* fmt155_parameter_list_start_parenthesis_indent
-* fmt156_parameter_list_end_parenthesis_in_newline
-* fmt157_parameter_list_end_parenthesis_indent
-* fmt158_parameter_list_first_item_in_newline
+* fmt154_parameter_list_start_parenthesis_in_newline ===> BEStyle_Function_leftBEOnNewline
+* fmt155_parameter_list_start_parenthesis_indent ===> BEStyle_Function_leftBEIndentSize
+* fmt156_parameter_list_end_parenthesis_in_newline ===> BEStyle_Function_rightBEOnNewline
+* fmt157_parameter_list_end_parenthesis_indent ===> BEStyle_Function_rightBEIndentSize
+* fmt158_parameter_list_first_item_in_newline ===> BEStyle_Function_FirstParamInNewline
 * fmt159_parameter_list_first_item_indent
 * fmt160_parameter_list_align_data_type
 * fmt161_insert_value_list_comma_option
 * fmt162_insert_value_list_comma_space
 * fmt163_mssql_declare_variables_style 
-* fmt164_mssql_declare_variables_in_newline
+* fmt164_mssql_declare_variables_in_newline ===> LinebreakAfterDeclare
 * fmt165_mssql_declare_variables_indent
 * fmt166_mssql_declare_variables_comma_option
 * fmt167_mssql_declare_variables_comma_space
 * fmt168_mssql_execute_parameters_style 
-* fmt169_mssql_execute_parameters_in_newline
+* fmt169_mssql_execute_parameters_in_newline ===> LinebreakBeforeParamInExec
 * fmt170_mssql_execute_parameters_indent
 * fmt171_mssql_execute_parameters_comma_option
 * fmt172_mssql_execute_parameters_comma_space
@@ -180,3 +187,6 @@
 * fmt175_case_else_expr_in_newline
 * fmt176_createtable_field_align ===> **Createtable_Fieldlist_Style_option**
 * fmt177_mssql_execute_parameters_align_value
+* <=== expr_remove_redundant_brackets
+* <=== expr_parenthesis_innewline
+* <=== expr_concat_string_max_length
