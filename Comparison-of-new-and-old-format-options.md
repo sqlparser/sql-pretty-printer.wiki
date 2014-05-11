@@ -2,21 +2,23 @@
 * fmt002_select_list_in_newline ===> SelectItemInNewLine
 * fmt003_select_list_comma_option ===> Select_Columnlist_Comma
 * fmt004_select_list_comma_space 
-* fmt005_select_into_clause_in_newline
+* fmt005_select_into_clause_in_newline ===> IntoClauseInNewline
 * fmt006_select_into_clause_indent
-* fmt007_select_table_list_style 
+* fmt007_select_table_list_style ===> Select_fromclause_Style
 * fmt008_select_list_indent 
-* fmt009_select_table_in_newline 
+* fmt009_select_table_in_newline ===> FromClauseInNewLine
 * fmt010_select_table_indent 
-* fmt011_select_table_list_comma_option 
+* fmt011_select_table_list_comma_option ===> Select_fromclause_Comma
 * fmt012_select_table_list_comma_space 
-* fmt013_join_indent
+* fmt013_join_indent ===> AlignJoinWithFromKeyword
 * fmt014_join_table_in_newline
 * fmt015_join_table_indent
-* fmt016_join_on_in_newline
-* fmt017_where_condition_in_newline
-* fmt018_where_condition_indent
-* fmt019_where_condition_andor
+* fmt016_join_on_in_newline ===> Select_FromclauseJoinOnInNewline
+* <=== AlignAndOrWithOnInJoinClause 
+* fmt017_where_condition_in_newline ===> LinefeedsAndOr_option
+* fmt018_where_condition_indent ===> WhereClauseInNewline
+* fmt019_where_condition_andor ===> AndOrUnderWhere
+* <=== WhereClauseAlignExpr
 * fmt020_groupby_list_style 
 * fmt021_groupby_list_in_newline
 * fmt022_groupby_list_indent
@@ -88,6 +90,7 @@
 * fmt087_function_call_parameter_list_comma_space
 * fmt088_align_main_keyword
 * fmt089_align_as_keyword_in_select_list ===> AlignAliasInSelectList
+* <=== AlignAliasInFromClause
 * fmt090_join_on_indent
 * fmt091_align_similar_operators
 * fmt092_align_parameter_in_out
