@@ -15,9 +15,10 @@
 * fmt015_join_table_indent
 * fmt016_join_on_in_newline ===> **Select_FromclauseJoinOnInNewline**
 * <=== AlignAndOrWithOnInJoinClause 
-* fmt017_where_condition_in_newline ===> LinefeedsAndOr_option
-* fmt018_where_condition_indent ===> WhereClauseInNewline
-* fmt019_where_condition_andor ===> AndOrUnderWhere
+* fmt017_where_condition_in_newline ===> WhereClauseInNewline
+* fmt018_where_condition_indent
+* fmt019_where_condition_andor ===> LinefeedsAndOr_option
+* <=== AndOrUnderWhere
 * <=== WhereClauseAlignExpr
 * fmt020_groupby_list_style ===> Select_Groupby_Style
 * fmt021_groupby_list_in_newline ===> GroupByClauseInNewline
