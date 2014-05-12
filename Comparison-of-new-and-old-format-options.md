@@ -84,11 +84,8 @@
 * fmt079_createtable_subquery_as_indent
 * fmt080_case_indent ===> gFmtOpt.Indent_CaseFromSwitch
 * fmt081_case_then_in_newline ===> CaseWhenThenInSameLine
-* fmt082_cte_as_in_newline ===> CTE_NewlineBeforeAs
 * <=== Indent_Case_Then
-* <=== CaseWhenInSamelineAsCase 
-* <=== CaseThenExprInNewline 
-* <=== CaseElseExprInNewline 
+* fmt082_cte_as_in_newline ===> CTE_NewlineBeforeAs
 * fmt083_cte_as_indent
 * fmt084_condition_with_logical_structure
 * fmt085_function_call_parameter_list_style ===> FunctionCall_Parameters_Style
@@ -185,9 +182,9 @@
 * fmt170_mssql_execute_parameters_indent
 * fmt171_mssql_execute_parameters_comma_option
 * fmt172_mssql_execute_parameters_comma_space
-* fmt173_case_first_when_in_newline
-* fmt174_case_then_expr_in_newline
-* fmt175_case_else_expr_in_newline
+* fmt173_case_first_when_in_newline ===> CaseWhenInSamelineAsCase 
+* fmt174_case_then_expr_in_newline ===> CaseThenExprInNewline
+* fmt175_case_else_expr_in_newline ===> CaseElseExprInNewline
 * fmt176_createtable_field_align ===> **Createtable_Fieldlist_Style_option**
 * fmt177_mssql_execute_parameters_align_value
 * <=== expr_remove_redundant_brackets
