@@ -185,7 +185,7 @@
 * fmt173_case_first_when_in_newline ===> CaseWhenInSamelineAsCase 
 * fmt174_case_then_expr_in_newline ===> CaseThenExprInNewline
 * fmt175_case_else_expr_in_newline ===> CaseElseExprInNewline
-* fmt176_createtable_field_align ===> **Createtable_Fieldlist_Style_option**
+* fmt176_createtable_field_align ===> **Createtable_Fieldlist_Align_option**
 * fmt177_mssql_execute_parameters_align_value
 * <=== expr_remove_redundant_brackets
 * <=== expr_parenthesis_innewline
