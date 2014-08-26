@@ -24,12 +24,12 @@ URL: http://www.gudusoft.com/format.php
 
 METHOD: POST
 
+Content-Type: application/x-www-form-urlencoded and is the most widely used POST kind.
+
 Just POST a request with data in json format simple as this 
 
-```json
-{
-  "rqst_input_sql":"select f1 from t1 where f2>1"
-}
+```
+ rqst_input_sql=select+*+from+dual
 ```
 
 And you will get formatted sql in json format like this:
