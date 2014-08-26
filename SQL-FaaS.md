@@ -8,13 +8,11 @@ After click this label, you can format SQL in this panel:
 
 ![sql formatter widget sql formatter panel](http://www.gudusoft.com/img/sql_format_panel.png)
 
-Here is the online demo: http://www.gudusoft.com/
+Here is an <a href="http://www.gudusoft.com/">online demo</a>.
 
 If you prefer, you can even use a simple text link to launch sql formatter.
 
-This SQL formatter widget is based on our widely acclaimed tool: instant sql formatter which had been online 5 years and tidy more than 1 million SQLs worldwide.
- 
-http://www.dpriver.com/pp/sqlformat.htm
+This SQL formatter widget is based on our widely acclaimed tool: <a href="http://www.dpriver.com/pp/sqlformat.htm">Instant sql formatter</a> which had been online 5 years and tidy more than 1 million SQLs worldwide.
 
 <a href="mailto:support@dpriver.com?subject=Request an account for sql formatter widget">Contact us to request a free account to use this SQL formatter widget.</a>
 
