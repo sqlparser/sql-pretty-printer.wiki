@@ -48,6 +48,14 @@ And you will get formatted sql in json format like this:
 
 Check [API manual](SQL-FaaS-API-manual).
 
+##### Examples use this API
+
+###### cURL
+
+```
+curl --data "rqst_input_sql=select+*+from+dual" http://www.gudusoft.com/format.php
+```
+
 #### Private privacy
 
 #### Sites who use this service
