@@ -40,6 +40,8 @@ And you will get formatted sql in json format like this:
 }
 ```
 
+Check [API manual]().
+
 #### Private privacy
 
 #### Sites who use this service
