@@ -24,9 +24,9 @@ URL: http://www.gudusoft.com/format.php
 
 METHOD: POST
 
-Content-Type: application/x-www-form-urlencoded and is the most widely used POST kind.
+Content-Type: application/x-www-form-urlencoded.
 
-Just POST a request with data in json format simple as this 
+Simple request sent to server:
 
 ```
  rqst_input_sql=select+*+from+dual
