@@ -1,13 +1,16 @@
 #### SQL Formatter widget
 
-You can take a look at this page to check how it works:
-http://www.gudusoft.com/
+SQL formatter widget can be easily embedded to your site within 3 minutes by copy the short code I give you into your website's HTML. After that, a Format SQL label will be appeared at the left/right side:
 
-Click "Format SQL" label at right side and then format sql in the popup window.
+![sql formatter widget sql formatter label](http://www.gudusoft.com/img/sql_format_label.png)
+
+After click this label, you can format SQL in this panel:
+
+![sql formatter widget sql formatter panel](http://www.gudusoft.com/img/sql_format_panel.png)
+
+Here is the online demo: http://www.gudusoft.com/
 
 If you prefer, you can even use a simple text link to launch sql formatter.
-
-SQL formatter widget can be easily embedded to your site within 3 minutes by copy the short code I give you into your website's HTML.
 
 This SQL formatter widget is based on our widely acclaimed tool: instant sql formatter which had been online 5 years and tidy more than 1 million SQLs worldwide.
  
