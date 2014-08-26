@@ -40,7 +40,7 @@ And you will get formatted sql in json format like this:
 }
 ```
 
-Check [API manual]().
+Check [API manual](SQL-FaaS-API-manual).
 
 #### Private privacy
 
