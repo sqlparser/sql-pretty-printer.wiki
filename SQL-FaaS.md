@@ -36,7 +36,13 @@ And you will get formatted sql in json format like this:
 
 ```json
 {
-  "rspn_formatted_sql":"select f1 \nfrom t1 \nwhere f2>1",
+  "rspn_http_status" : 200,
+  "rspn_capacity" : 0,
+  "rspn_db_vendor" : "generic",
+  "rspn_output_fmt" : "",
+  "rspn_parse_sql_status" : 0,
+  "rspn_parse_sql_message" : "success",
+  "rspn_formatted_sql" : "SELECT *\nFROM   DUAL \n"
 }
 ```
 
