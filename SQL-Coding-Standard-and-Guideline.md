@@ -94,4 +94,4 @@ In the real-world, organizations adopting a standard for formatting **increase p
  * [SQL formatter for Visual Studio](http://www.dpriver.com/products/sqlpp/vs_index.php)
  * [SQL Preview](SQL-Preview)
 
-#### SQL FaaS (SQL Format as a Service)
+#### [SQL FaaS (SQL Format as a Service)](SQL-FaaS)
