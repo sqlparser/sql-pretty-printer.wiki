@@ -1,3 +1,5 @@
+There are 2 components in SQL Formatter as a Service(SQL FaaS).
+
 #### 1. SQL Formatter widget
 
 SQL formatter widget can be easily embedded to your site within 3 minutes by copy the short code I give you into your website's HTML. After that, a Format SQL label will be appeared at the left/right side:
