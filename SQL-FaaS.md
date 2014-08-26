@@ -1,4 +1,4 @@
-#### SQL Formatter widget
+#### 1. SQL Formatter widget
 
 SQL formatter widget can be easily embedded to your site within 3 minutes by copy the short code I give you into your website's HTML. After that, a Format SQL label will be appeared at the left/right side:
 
@@ -16,7 +16,7 @@ This SQL formatter widget is based on our widely acclaimed tool: <a href="http:/
 
 <a href="mailto:support@dpriver.com?subject=Request an account for sql formatter widget">Contact us to request a free account to use this SQL formatter widget.</a>
 
-#### API
+#### 2. API
 
 You can integrate this service into your application and web site by using sql formatter API.
 
@@ -48,14 +48,14 @@ And you will get formatted sql in json format like this:
 
 Check [API manual](SQL-FaaS-API-manual).
 
-##### Examples use this API
+##### 2.1 Examples use this API
 
-###### cURL
+###### 2.1.1 cURL
 
 ```
 curl --data "rqst_input_sql=select+*+from+dual" http://www.gudusoft.com/format.php
 ```
 
-#### Private privacy
+#### 3. Private privacy
 
-#### Sites who use this service
+#### 4. Sites who use this service
