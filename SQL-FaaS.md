@@ -60,6 +60,6 @@ curl --data "rqst_input_sql=select+*+from+dual" http://www.gudusoft.com/format.p
 
 When you format SQL using this service, your SQL will be sent to our server, and analzyed
 by our back-end program. If you would prefer to avoid transmitting your SQL across the network, 
-please <a href="http://www.dpriver.com">download</a> sql formatter desktop version or add-in for SSMS and VS.
+please <a href="http://www.dpriver.com?ref=sql_faas">download</a> sql formatter desktop version or add-in for SSMS and VS.
 
 #### 4. Sites who use this service
