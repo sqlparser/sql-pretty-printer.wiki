@@ -10,7 +10,7 @@ After click this label, you can format SQL in this panel:
 
 Here is an <a href="http://www.gudusoft.com/">online demo</a>.
 
-If you prefer, you can even use a simple text link to launch sql formatter.
+If you prefer, you can even use <a href="http://www.gudusoft.com/link.html">a simple text link</a> to launch sql formatter.
 
 This SQL formatter widget is based on our widely acclaimed tool: <a href="http://www.dpriver.com/pp/sqlformat.htm">Instant sql formatter</a> which had been online 5 years and tidy more than 1 million SQLs worldwide.
 
