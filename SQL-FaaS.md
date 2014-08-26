@@ -20,6 +20,10 @@ This SQL formatter widget is based on our widely acclaimed tool: <a href="http:/
 
 You can integrate this service into your application and web site by using sql formatter API.
 
+URL: http://www.gudusoft.com/format.php
+
+METHOD: POST
+
 Just POST a request with data in json format simple as this 
 
 ```json
