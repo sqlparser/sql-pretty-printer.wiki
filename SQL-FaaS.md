@@ -1,0 +1,2 @@
+# SQL Formatter widget
+# API
