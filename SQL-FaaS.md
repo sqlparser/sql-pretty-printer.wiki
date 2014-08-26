@@ -18,6 +18,24 @@ This SQL formatter widget is based on our widely acclaimed tool: <a href="http:/
 
 #### API
 
+You can integrate this service into your application and web site by using sql formatter API.
+
+Just POST a request with data in json format simple as this 
+
+```json
+{
+  "rqst_input_sql":"select f1 from t1 where f2>1"
+}
+```
+
+And you will get formatted sql in json format like this:
+
+```json
+{
+  "rspn_formatted_sql":"select f1 \nfrom t1 \nwhere f2>1",
+}
+```
+
 #### Private privacy
 
 #### Sites who use this service
