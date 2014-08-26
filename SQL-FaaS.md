@@ -16,5 +16,10 @@ This SQL formatter widget is based on our widely acclaimed tool: instant sql for
  
 http://www.dpriver.com/pp/sqlformat.htm
 
+<a href="email:support@dpriver.com">Contact us</a> to use this free SQL formatter widget.
 
 #### API
+
+#### Private privacy
+
+#### Sites who use this service
