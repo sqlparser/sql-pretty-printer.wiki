@@ -16,7 +16,7 @@ If you prefer, you can even use <a href="http://www.gudusoft.com/link.html">a si
 
 This SQL formatter widget is based on our widely acclaimed tool: <a href="http://www.dpriver.com/pp/sqlformat.htm">Instant sql formatter</a> which had been online 5 years and tidy more than 1 million SQLs worldwide.
 
-<a href="mailto:support@dpriver.com?subject=Request an account for sql formatter widget">Contact us to request a free account to use this SQL formatter widget.</a>
+<a href="mailto:support@dpriver.com?subject=Request an account for sql formatter widget">Contact us to request a free code to use this SQL formatter widget.</a>
 
 #### 2. API
 
