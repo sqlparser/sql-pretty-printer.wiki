@@ -56,7 +56,7 @@ Check [API manual](SQL-FaaS-API-manual).
 curl --data "rqst_input_sql=select+*+from+dual" http://www.gudusoft.com/format.php
 ```
 
-#### 3. Private privacy
+#### 3. Privacy Policy
 
 When you format SQL using this service, your SQL will be sent to our server, and analzyed
 by our back-end program. If you would prefer to avoid transmitting your SQL across the network, 
