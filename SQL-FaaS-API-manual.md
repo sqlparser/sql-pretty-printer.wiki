@@ -12,10 +12,18 @@ SQL FaaS API exposes the following endpoints:
       </tr>
       <tr>
           <td>rqst_input_sql</td>
-          <td>Required, String. SQL need to be formatted.</td>
+          <td>Required, String. SQL string need to be formatted.</td>
       </tr>
       <tr>
           <td>rqst_db_vendor</td>
           <td>Optional, String. SQL from this database, [available value](SQL-DB-Vendor) </td>
+      </tr>
+      <tr>
+          <td>rqst_output_fmt</td>
+          <td>Optional, String. output type of formatted SQL, [available value](SQL-Output-format) </td>
+      </tr>
+      <tr>
+          <td>rqst_formatOptions</td>
+          <td>Optional, String of json data. options used to control format style, [available value](http://www.gudusoft.com/format_option_sample.json), [Detailed explanation](SQL-Coding-Standard-and-Guideline) </td>
       </tr>
   </table>
