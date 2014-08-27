@@ -69,3 +69,5 @@ SQL FaaS API exposes the following endpoints:
           <td>Integer, 200 means everything works fine. 2xx means sql formatted correctly, but there maybe something wrong when processing this sql. 500 means internal server error.</td>
       </tr>
   </table>
+
+[SQL FaaS Home](SQL-FaaS)
