@@ -58,17 +58,17 @@ Check [API manual](SQL-FaaS-API-manual).
 curl --data "rqst_input_sql=select+*+from+dual" http://www.gudusoft.com/format.php
 ```
 
-##### 2.2.2 PHP
+###### 2.2.2 PHP
 
 ```PHP
 <?php
-		$ch = curl_init();
-		curl_setopt($ch, CURLOPT_URL, 'http://www.gudusoft.com/format.php');
-		curl_setopt($ch, CURLOPT_RETURNTRANSFER, 1);
-		curl_setopt($ch, CURLOPT_POST, 1);
-		curl_setopt($ch, CURLOPT_POSTFIELDS, 'rqst_input_sql=select+*+from+dual');
-		$response = curl_exec($ch);
-		echo $response;
+	$ch = curl_init();
+	curl_setopt($ch, CURLOPT_URL, 'http://www.gudusoft.com/format.php');
+	curl_setopt($ch, CURLOPT_RETURNTRANSFER, 1);
+	curl_setopt($ch, CURLOPT_POST, 1);
+	curl_setopt($ch, CURLOPT_POSTFIELDS, 'rqst_input_sql=select+*+from+dual');
+	$response = curl_exec($ch);
+	echo $response;
 ?>
 ```
 #### 3. Privacy Policy
