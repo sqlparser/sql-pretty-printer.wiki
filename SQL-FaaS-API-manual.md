@@ -5,3 +5,9 @@ SQL FaaS API exposes the following endpoints:
 * Method 
   + POST
 * Parameter
+  <table>
+      <tr>
+          <td>Name</td>
+          <td>Description</td>
+      </tr>
+  </table>
