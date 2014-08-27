@@ -10,4 +10,8 @@ SQL FaaS API exposes the following endpoints:
           <td>Name</td>
           <td>Description</td>
       </tr>
+      <tr>
+          <td>rqst_input_sql</td>
+          <td>SQL need to be formatted</td>
+      </tr>
   </table>
