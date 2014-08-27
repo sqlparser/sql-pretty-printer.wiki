@@ -26,4 +26,12 @@ SQL FaaS API exposes the following endpoints:
           <td>rqst_formatOptions</td>
           <td>Optional, String of json data. options used to control format style, [available value](http://www.gudusoft.com/format_option_sample.json), [Detailed explanation](SQL-Coding-Standard-and-Guideline) </td>
       </tr>
+      <tr>
+          <td>rqst_isf_client</td>
+          <td>Optional, String. Name of client who make this request.</td>
+      </tr>
+      <tr>
+          <td>rqst_user_id</td>
+          <td>Optional, String. User who make this request.</td>
+      </tr>
   </table>
