@@ -38,7 +38,7 @@ SQL FaaS API exposes the following endpoints:
       </tr>
   </table>
 
-* *Response parameters*
+* Response parameters
   <table>
       <tr>
           <td>Name</td>
@@ -62,7 +62,7 @@ SQL FaaS API exposes the following endpoints:
       </tr>
       <tr>
           <td>rspn_db_vendor</td>
-          <td>string, this sql is recognized as this database.</td>
+          <td>string, this sql is recognized from this database.</td>
       </tr>
       <tr>
           <td>rspn_http_status</td>
