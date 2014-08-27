@@ -38,7 +38,7 @@ SQL FaaS API exposes the following endpoints:
       </tr>
   </table>
 
-* Response parameters
+* *Response parameters*
   <table>
       <tr>
           <td>Name</td>
@@ -47,5 +47,25 @@ SQL FaaS API exposes the following endpoints:
       <tr>
           <td>rspn_formatted_sql</td>
           <td>String. Formatted SQL string.</td>
+      </tr>
+      <tr>
+          <td>rspn_output_fmt</td>
+          <td>string, output type of formatted SQL, [available value](SQL-Output-format) </td>
+      </tr>
+      <tr>
+          <td>rspn_parse_sql_status</td>
+          <td>integer. this value should be 0, otherwise, SQL doesn't formatted correctly.</td>
+      </tr>
+      <tr>
+          <td>rspn_parse_sql_message</td>
+          <td>if rspn_parse_sql_status is not 0, then this is the detailed message.</td>
+      </tr>
+      <tr>
+          <td>rspn_db_vendor</td>
+          <td>string, this sql is recognized as this database.</td>
+      </tr>
+      <tr>
+          <td>rspn_http_status</td>
+          <td>Integer, 200 means everything works fine. 2xx means sql formatted correctly, but there maybe something wrong when processing this sql. 500 means internal server error.</td>
       </tr>
   </table>
