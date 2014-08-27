@@ -2,9 +2,11 @@ SQL FaaS API exposes the following endpoints:
 
 * URL
   + http://www.gudusoft.com/format.php
+
 * Method 
   + POST
-* Parameter
+
+* Request parameters
   <table>
       <tr>
           <td>Name</td>
@@ -33,5 +35,17 @@ SQL FaaS API exposes the following endpoints:
       <tr>
           <td>rqst_user_id</td>
           <td>Optional, String. User who make this request.</td>
+      </tr>
+  </table>
+
+* Response parameters
+  <table>
+      <tr>
+          <td>Name</td>
+          <td>Description</td>
+      </tr>
+      <tr>
+          <td>rspn_formatted_sql</td>
+          <td>String. Formatted SQL string.</td>
       </tr>
   </table>
