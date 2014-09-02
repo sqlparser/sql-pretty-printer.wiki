@@ -71,6 +71,10 @@ curl --data-urlencode "rqst_input_sql=select 1+2 from dual" http://www.gudusoft.
 	echo $response;
 ?>
 ```
+
+###### 2.2.3 Java
+
+Here is a <a href="http://www.gudusoft.com/isf_client_java_demo.zip">Java demo</a> illustrate how to send POST to FaaS and get formatted SQL. 
 #### 3. Privacy Policy
 
 When you format SQL using this service, your SQL will be sent to our server, and analzyed
