@@ -74,7 +74,7 @@ curl --data-urlencode "rqst_input_sql=select 1+2 from dual" http://www.gudusoft.
 
 ###### 2.2.3 Java
 
-Here is a <a href="http://www.gudusoft.com/isf_client_java_demo.zip">Java demo</a> illustrate how to send POST to FaaS and get formatted SQL. 
+Here is a <a href="http://www.gudusoft.com/isf_client_java_demo.zip">Java demo</a> illustrates how to send POST to FaaS and get formatted SQL. 
 #### 3. Privacy Policy
 
 When you format SQL using this service, your SQL will be sent to our server, and analzyed
@@ -82,3 +82,9 @@ by our back-end program. If you would prefer to avoid transmitting your SQL acro
 please <a href="http://www.dpriver.com?ref=sql_faas">download</a> sql formatter desktop version or add-in for SSMS and VS.
 
 #### 4. Sites who use this service
+
+#### 5. History
+
+[2014-08-29, v1.0.2] + and % character in POST request can't be handled correctly.
+[2014-08-29, v1.0.1] Fixed a bug can't handle %0A character in GET request.
+[2014-08-26, v1.0.0] Version 1.0 release
