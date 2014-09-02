@@ -55,7 +55,7 @@ Check [API manual](SQL-FaaS-API-manual).
 ###### 2.1.1 cURL
 
 ```
-curl --data "rqst_input_sql=select+*+from+dual" http://www.gudusoft.com/format.php
+curl --data-urlencode "rqst_input_sql=select 1+2 from dual" http://www.gudusoft.com/format.php
 ```
 
 ###### 2.2.2 PHP
@@ -66,7 +66,7 @@ curl --data "rqst_input_sql=select+*+from+dual" http://www.gudusoft.com/format.p
 	curl_setopt($ch, CURLOPT_URL, 'http://www.gudusoft.com/format.php');
 	curl_setopt($ch, CURLOPT_RETURNTRANSFER, 1);
 	curl_setopt($ch, CURLOPT_POST, 1);
-	curl_setopt($ch, CURLOPT_POSTFIELDS, 'rqst_input_sql=select+*+from+dual');
+	curl_setopt($ch, CURLOPT_POSTFIELDS, urlencode('rqst_input_sql=select 1+2 from dual'));
 	$response = curl_exec($ch);
 	echo $response;
 ?>
