@@ -86,5 +86,7 @@ please <a href="http://www.dpriver.com?ref=sql_faas">download</a> sql formatter 
 #### 5. History
 
 [2014-08-29, v1.0.2] + and % character in POST request can't be handled correctly.
+
 [2014-08-29, v1.0.1] Fixed a bug can't handle %0A character in GET request.
+
 [2014-08-26, v1.0.0] Version 1.0 release
