@@ -21,7 +21,7 @@ SQL FaaS API exposes the following endpoints:
       </tr>
       <tr>
           <td>rqst_db_vendor</td>
-          <td>Optional, String. SQL from this database, [available value](SQL-DB-Vendor) </td>
+          <td>Optional, String. SQL from this database, [available value](https://github.com/sqlparser/sql-pretty-printer/wiki/SQL-DB-Vendor) </td>
       </tr>
       <tr>
           <td>rqst_output_fmt</td>
