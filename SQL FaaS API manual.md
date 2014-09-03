@@ -29,7 +29,7 @@ SQL FaaS API exposes the following endpoints:
       </tr>
       <tr>
           <td>rqst_formatOptions</td>
-          <td>Optional, String of json data. options used to control format style, <a href="http://www.gudusoft.com/format_option_sample.json">available value</a>, <a href="https://github.com/sqlparser/sql-pretty-printer/wiki/SQL-Coding-Standard-and-Guideline">Detailed explanation</a></td>
+          <td>Optional, String of json data. options used to control format style, <a href="http://www.gudusoft.com/format_option_sample.json">sample format options</a>, <a href="https://github.com/sqlparser/sql-pretty-printer/wiki/SQL-Coding-Standard-and-Guideline">Detailed explanation</a></td>
       </tr>
       <tr>
           <td>rqst_isf_client</td>
