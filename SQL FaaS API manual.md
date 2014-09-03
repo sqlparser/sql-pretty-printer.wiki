@@ -25,11 +25,11 @@ SQL FaaS API exposes the following endpoints:
       </tr>
       <tr>
           <td>rqst_output_fmt</td>
-          <td>Optional, String. output type of formatted SQL, [available value](SQL-Output-format) </td>
+          <td>Optional, String. output type of formatted SQL, <a href="https://github.com/sqlparser/sql-pretty-printer/wiki/SQL-Output-format">available value</a> </td>
       </tr>
       <tr>
           <td>rqst_formatOptions</td>
-          <td>Optional, String of json data. options used to control format style, [available value](http://www.gudusoft.com/format_option_sample.json), [Detailed explanation](SQL-Coding-Standard-and-Guideline) </td>
+          <td>Optional, String of json data. options used to control format style, <a href="http://www.gudusoft.com/format_option_sample.json">available value</a>, <a href="https://github.com/sqlparser/sql-pretty-printer/wiki/SQL-Coding-Standard-and-Guideline">Detailed explanation</a></td>
       </tr>
       <tr>
           <td>rqst_isf_client</td>
@@ -53,7 +53,7 @@ SQL FaaS API exposes the following endpoints:
       </tr>
       <tr>
           <td>rspn_output_fmt</td>
-          <td>string, output type of formatted SQL, [available value](SQL-Output-format) </td>
+          <td>string, output type of formatted SQL, <a href="https://github.com/sqlparser/sql-pretty-printer/wiki/SQL-Output-format">available value</a> </td>
       </tr>
       <tr>
           <td>rspn_parse_sql_status</td>
