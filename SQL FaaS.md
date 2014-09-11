@@ -18,7 +18,7 @@ This SQL formatter widget is based on our widely acclaimed tool: <a href="http:/
 
 <a href="mailto:support@dpriver.com?subject=Request an account for sql formatter widget">Contact us to request a free code to use this SQL formatter widget.</a>
 
-#### 2. <a name="api">API</a>
+#### 2. API
 
 You can integrate this service into your application and web site by using sql formatter API.
 
