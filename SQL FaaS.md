@@ -77,7 +77,7 @@ curl --data-urlencode "rqst_input_sql=select 1+2 from dual" http://www.gudusoft.
 Here is a <a href="https://github.com/sqlparser/isf_java_client">Java demo</a> illustrates how to send POST to FaaS and get formatted SQL. 
 
 
-###### 2.2.4 
+###### 2.2.4 C
 
 Here is a <a href="https://github.com/sqlparser/isf_c_client">C demo</a> illustrates how to send POST to FaaS and get formatted SQL. 
 
@@ -92,7 +92,7 @@ please <a href="http://www.dpriver.com?ref=sql_faas">download</a> sql formatter 
 
 #### 5. History
 
-[2014-08-29, v1.0.3] Update <a href="http://www.gudusoft.com/isf_client_java_demo.zip">java demo</a> to illustrate how to POST format options in json format.
+[2014-08-29, v1.0.3] Update <a href="https://github.com/sqlparser/isf_java_client">java demo</a> to illustrate how to POST format options in json format.
 
 [2014-08-29, v1.0.3] Fix a bug in ISFP to receive format options correctly.
 
