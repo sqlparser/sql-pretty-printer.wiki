@@ -18,7 +18,7 @@ This SQL formatter widget is based on our widely acclaimed tool: <a href="http:/
 
 <a href="mailto:support@dpriver.com?subject=Request an account for sql formatter widget">Contact us to request a free code to use this SQL formatter widget.</a>
 
-#### 2. API
+#### 2. APIs
 
 You can integrate this service into your application and web site by using sql formatter API.
 
@@ -74,7 +74,14 @@ curl --data-urlencode "rqst_input_sql=select 1+2 from dual" http://www.gudusoft.
 
 ###### 2.2.3 Java
 
-Here is a <a href="http://www.gudusoft.com/isf_client_java_demo.zip">Java demo</a> illustrates how to send POST to FaaS and get formatted SQL. 
+Here is a <a href="https://github.com/sqlparser/isf_java_client">Java demo</a> illustrates how to send POST to FaaS and get formatted SQL. 
+
+
+###### 2.2.4 
+
+Here is a <a href="https://github.com/sqlparser/isf_c_client">C demo</a> illustrates how to send POST to FaaS and get formatted SQL. 
+
+
 #### 3. Privacy Policy
 
 When you format SQL using this service, your SQL will be sent to our server, and analzyed
