@@ -69,7 +69,7 @@ SQL FaaS API exposes the following endpoints:
       </tr>
       <tr>
           <td>rspn_http_status</td>
-          <td>Integer, 200 means everything works fine. 2xx means sql formatted correctly, but there maybe something wrong when processing this sql. 500 means internal server error.</td>
+          <td>Integer, 200 means everything works fine. 2xx means sql formatted correctly, but there maybe something wrong when processing this sql. 401 means your request is unauthorized. 500 means internal server error.</td>
       </tr>
   </table>
 
