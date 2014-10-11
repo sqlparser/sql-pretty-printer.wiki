@@ -81,6 +81,9 @@ Here is a <a href="https://github.com/sqlparser/isf_java_client">Java demo</a> i
 
 Here is a <a href="https://github.com/sqlparser/isf_c_client">C demo</a> illustrates how to send POST to FaaS and get formatted SQL. 
 
+###### 2.2.5 [Plugin for Notepad++](https://github.com/sqlparser/isf_notepad)
+
+###### 2.2.6 [Plugin for eclipse](https://github.com/sqlparser/isf_eclipse)
 
 #### 3. Privacy Policy
 
