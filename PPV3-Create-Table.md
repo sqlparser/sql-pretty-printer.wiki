@@ -7,10 +7,10 @@ SQL layout with default format options:
 ![sql layout with default format options](https://github.com/sqlparser/sql-pretty-printer/blob/master/screenshots/ppv3/createtable/sql_default_options.png)
 
 
-##### Indent from create keyword
+#### Indent from create keyword
 This option works when "left parenthesis in newline" and "First field in newline" is checked.
 
-First field indent from left parenthesis by default, when set indention size(gFmtOpt.IndentLen) to 4
+The first field indent from left parenthesis by default, when set indention size(gFmtOpt.IndentLen) to 4
 
 ![align field with left parenthesis](https://github.com/sqlparser/sql-pretty-printer/blob/master/screenshots/ppv3/createtable/sql_fields_align_from_left_parenthesis.png)
 
