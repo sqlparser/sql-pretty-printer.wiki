@@ -5,3 +5,7 @@ Default setting:
 SQL layout with default format options:
 
 ![sql layout with default format options](https://github.com/sqlparser/sql-pretty-printer/blob/master/screenshots/ppv3/createtable/sql_default_options.png)
+
+
+##### Indent from create keyword
+This option works when "left parenthesis in newline" and "First field in newline" is checked.
