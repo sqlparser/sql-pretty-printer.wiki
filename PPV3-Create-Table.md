@@ -8,4 +8,4 @@ SQL layout with default format options:
 
 
 ##### Indent from create keyword
-This option works when "_left parenthesis in newline_" and "_First field in newline_" is checked.
+This option works when "**_left parenthesis in newline_**" and "**_First field in newline_**" is checked.
