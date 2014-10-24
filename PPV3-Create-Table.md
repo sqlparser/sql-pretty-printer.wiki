@@ -13,3 +13,7 @@ This option works when "left parenthesis in newline" and "First field in newline
 when set indention size(gFmtOpt.IndentLen) to 4
 
 ![align field with left parenthesis](https://github.com/sqlparser/sql-pretty-printer/blob/master/screenshots/ppv3/createtable/sql_fields_align_from_left_parenthesis.png)
+
+After check "Indent from create keyword"
+![align field with create keyword](https://github.com/sqlparser/sql-pretty-printer/blob/master/screenshots/ppv3/createtable/sql_fields_align_from_left_parenthesis.png)
+
