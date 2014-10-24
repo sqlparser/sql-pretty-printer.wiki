@@ -8,4 +8,7 @@ SQL layout with default format options:
 
 
 ##### Indent from create keyword
-This option works when "**left parenthesis in newline**" and "_First field in newline_" is checked.
+This option works when "left parenthesis in newline" and "First field in newline" is checked.
+
+This option is unchecked by default which means field indent according to left parenthesis with
+indent size = gFmtOpt.IndentLen
