@@ -66,7 +66,7 @@ curl --data-urlencode "rqst_input_sql=select 1+2 from dual" http://www.gudusoft.
 	curl_setopt($ch, CURLOPT_URL, 'http://www.gudusoft.com/format.php');
 	curl_setopt($ch, CURLOPT_RETURNTRANSFER, 1);
 	curl_setopt($ch, CURLOPT_POST, 1);
-	curl_setopt($ch, CURLOPT_POSTFIELDS, urlencode('rqst_input_sql=select 1+2 from dual'));
+	curl_setopt($ch, CURLOPT_POSTFIELDS, 'rqst_input_sql='.urlencode('select 1+2 from dual'));
 	$response = curl_exec($ch);
 	echo $response;
 ?>
