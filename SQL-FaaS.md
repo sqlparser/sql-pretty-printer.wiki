@@ -85,6 +85,12 @@ Here is a <a href="https://github.com/sqlparser/isf_c_client">C demo</a> illustr
 
 ###### 2.2.6 [Plugin for eclipse](https://github.com/sqlparser/isf_eclipse)
 
+###### 2.2.7 Powershell
+
+```powershell
+Invoke-RestMethod -Uri http://www.gudusoft.com/format.php -Method Post -Body @{ rqst_input_sql = 'select 1+2 from dual' }
+```
+
 #### 3. Privacy Policy
 
 When you format SQL using this service, your SQL will be sent to our server, and analzyed
