@@ -1,4 +1,6 @@
-Format options described here is used in current version of [sql pretty printer ](http://www.dpriver.com/).
+
+![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/53a7a5d8-f91a-42f7-b1c7-d7ea3de3fde5)
+
 
 Here is the previous version of this document: http://www.dpriver.com/ppv3/index.php
 
