@@ -84,24 +84,30 @@
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/10f1ee12-8cb0-4c9d-b5fc-86ca04d0e24d)
 
 - gfmtopt.BEStyle_createtable_leftBEOnNewline, type of boolean
+- gfmtopt.BEStyle_createtable_leftBEIndentSize, type of integer,default is 0
+
 - gfmtopt.BEStyle_createtable_rightBEOnNewline, type of boolean
-- 
+- gfmtopt.BEStyle_createtable_rightBEIndentSize, type of integer,default is 0
+
 - gfmtopt.Createtable_ListitemInNewLine, type of boolean
-- 
+- gFmtOpt.Createtable_fields_alignWithCreateKeyword, type of boolean
+
 - gfmtopt.Createtable_Fieldlist_Align_option, type of TAlignOption
-- 
 - gFmtOpt.Createtable_Fieldlist_Style, type of TAlignStyle
 - gFmtOpt.Createtable_Fieldlist_Comma_option, type of TLinefeedsCommaOption
-- 
-- gfmtopt.BEStyle_createtable_leftBEIndentSize, type of integer,default is 0
-- gfmtopt.BEStyle_createtable_rightBEIndentSize, type of integer,default is 0
-- gFmtOpt.Createtable_fields_alignWithCreateKeyword, type of boolean
 
 ### CTE
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/da3cfb69-36c4-4675-a24e-1f5a0680b910)
+- gfmtopt.CTE_NewlineBeforeAs, type of boolean
+- gfmtopt.CTEComma, type of TLinefeedsCommaOption
+- gfmtopt.CTE_StackColumnList, type of boolean
 
 ### Declare
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/4ef9ff95-d8ef-4d8b-aeba-89e5e71266db)
+
+- gfmtopt.LinebreakAfterDeclare, type of boolean
+- gfmtopt.declare_list_style, type of TAlignStyle
+- gfmtopt.declare_comma_option, type of TLinefeedsCommaOption
 
 ### Default option
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/bf4bc1c9-95a7-42dc-8bbb-beff6e90b179)
