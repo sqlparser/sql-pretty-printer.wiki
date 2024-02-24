@@ -66,12 +66,36 @@
 ### Case Expression
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/94286985-3fee-4c99-b298-b0aaa6f06d69)
 
+- gfmtopt.CaseWhenThenInSameLine, type of boolean
+  gfmtopt.Indent_CaseFromSwitch, type of integer,default is 2
+  gfmtopt.Indent_Case_Then, type of integer, default is 0
+  gfmtopt.CaseElseExprInNewline, type of boolean
+  gfmtopt.CaseThenExprInNewline, type of boolean
+  gfmtopt.CaseWhenInSamelineAsCase, type of boolean
 
 ### Comments
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/dd310d8f-915f-48c1-a2ce-6fd744f57ee4)
 
+- gfmtopt.WSGap_EndLineComment, type of integer,default is 2
+- gfmtopt.CMT_AlignContinuouslyEndOfLineComment, type of boolean
+- gfmtopt.remove_comment, type of boolean
+
 ### Create table
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/10f1ee12-8cb0-4c9d-b5fc-86ca04d0e24d)
+
+- gfmtopt.BEStyle_createtable_leftBEOnNewline, type of boolean
+- gfmtopt.BEStyle_createtable_rightBEOnNewline, type of boolean
+- 
+- gfmtopt.Createtable_ListitemInNewLine, type of boolean
+- 
+- gfmtopt.Createtable_Fieldlist_Align_option, type of TAlignOption
+- 
+- gFmtOpt.Createtable_Fieldlist_Style, type of TAlignStyle
+- gFmtOpt.Createtable_Fieldlist_Comma_option, type of TLinefeedsCommaOption
+- 
+- gfmtopt.BEStyle_createtable_leftBEIndentSize, type of integer,default is 0
+- gfmtopt.BEStyle_createtable_rightBEIndentSize, type of integer,default is 0
+- gFmtOpt.Createtable_fields_alignWithCreateKeyword, type of boolean
 
 ### CTE
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/da3cfb69-36c4-4675-a24e-1f5a0680b910)
