@@ -259,8 +259,15 @@ The following option is not public available yet:
 ## Output Type
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/f6140e49-5d57-40b0-a254-1c86bfb40c70)
 
+- gfmtopt.OutputFmt, type of TOutputFmt
+- gfmtopt.OutputVarname, type of String
+
 ## Preprocessor
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/c4b14851-48e8-41f0-9e7e-42fc06615c93)
+
+- gfmtopt.RemoveLinebreakBeforeParse, type of boolean
+- gfmtopt.trimquotedcharofeachLine, type of boolean
+- gfmtopt.QuotedCharOfEachLine, type of character (length = 1)
 
 
 ## Format options in prevous version
