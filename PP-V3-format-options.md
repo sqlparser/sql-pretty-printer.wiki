@@ -1,30 +1,30 @@
 ## Overview of current supported format options:
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/53a7a5d8-f91a-42f7-b1c7-d7ea3de3fde5)
 
-### Alignments
-### BlankLines
-### Capitalisation
-### Case Expression
-### Comments
-### Create table
-### CTE
-### Declare
-### Default option
-### Execute
-### Expression
-### Identation
-### Insert
-### Line number
-### Line width
-### Parameter
-### Refactor
-### Select 
-### Subquery
-### Syntax highlighting
-### Update
-### Whitespace
-### Output Type
-### Preprocessor
+Alignments
+BlankLines
+Capitalisation
+Case Expression
+Comments
+Create table
+CTE
+Declare
+Default option
+Execute
+Expression
+Identation
+Insert
+Line number
+Line width
+Parameter
+Refactor
+Select 
+Subquery
+Syntax highlighting
+Update
+Whitespace
+Output Type
+Preprocessor
 
 ### Alignments
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/51b752a6-56f1-4b1a-ae2f-9b6100ae8ff4)
