@@ -1,30 +1,30 @@
 ## Overview of current supported format options:
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/53a7a5d8-f91a-42f7-b1c7-d7ea3de3fde5)
 
-* [Alignments](https://github.com/sqlparser/sql-pretty-printer/wiki/PP-V3-format-options#alignments)
-* [BlankLines](https://github.com/sqlparser/sql-pretty-printer/wiki/PP-V3-format-options#blankLines)
+* [Alignments](#Alignments)
+* [BlankLines](#BlankLines)
 * [Capitalisation](#Capitalisation)
 * [Case Expression](#Case-Expression)
-Comments
-Create table
-CTE
-Declare
-Default option
-Execute
-Expression
-Identation
-Insert
-Line number
-Line width
-Parameter
-Refactor
-Select 
-Subquery
-Syntax highlighting
-Update
-Whitespace
-Output Type
-Preprocessor
+* [Comments](#Comments)
+* [Create table](#Create-table)
+* [CTE](#CTE)
+* [Declare](#Declare)
+* [Default option](#Default-option)
+* [Execute](#Execute)
+* [Expression](#Expression)
+* [Identation](#Identation)
+* [Insert](#Insert)
+* [Line number](#Line-number)
+* [Line width](#Line-width)
+* [Parameter](#Parameter)
+* [Refactor](#Refactor)
+* [Select](#Select)
+* [Subquery](#Subquery)
+* [Syntax highlighting](#Syntax-highlighting)
+* [Update](#Update)
+* [Whitespace](#Whitespace)
+* [Output Type](#Output-Type)
+* [Preprocessor](#Preprocessor)
 
 ### Alignments
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/51b752a6-56f1-4b1a-ae2f-9b6100ae8ff4)
