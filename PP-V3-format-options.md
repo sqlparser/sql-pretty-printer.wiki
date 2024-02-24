@@ -149,17 +149,51 @@
 ### Insert
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/11592668-9c15-4895-8327-4c87f3ae4141)
 
+- gFmtOpt.Insert_Columnlist_Style, type of TAlignStyle 
+- gFmtOpt.Insert_Valuelist_Style, type of TAlignStyle 
+- gFmtOpt.DefaultCommaOption, type of  TLinefeedsCommaOption 
+- gfmtopt.Insert_Parenthesis_in_separate_line, type of boolean
+- gfmtopt.Insert_Indent_Select, type of boolean
+- gfmtopt.Insert_Columns_Per_line, type of integer, default is 0
+
 ### Line number
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/0ee6fc40-83b4-448e-8e77-fd4507ef9c1b)
+
+- gfmtopt.linenumber_enabled, type of boolean
+- gfmtopt.linenumber_0_based, type of boolean
+- gfmtopt.linenumber_leftmargin, type of integer, default is 0
+- gfmtopt.linenumber_rightmargin, type of integer, default is 2
 
 ### Line width
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/fd717fac-bf23-480f-9f2f-f539142fb131)
 
+- gfmtopt.LineWidth, type of integer, default is 999
+- gfmtopt.CompactMode, type of TCompactMode  
+
 ### Parameter
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/3652280b-11a0-44df-9a91-0da7fb34c711)
 
+- gfmtopt.BEStyle_Function_leftBEOnNewline, type of boolean
+- gfmtopt.BEStyle_Function_leftBEIndentSize, type of integer, default is 2
+- gfmtopt.BEStyle_Function_rightBEOnNewline, type of boolean
+- gfmtopt.BEStyle_Function_rightBEIndentSize, type of integer, default is 2
+- gfmtopt.BEStyle_Function_FirstParamInNewline, type of boolean
+- gfmtopt.Parameters_Style, type of TAlignStyle
+- gfmtopt.Parameters_Comma, type of TLinefeedsCommaOption
+- gfmtopt.functioncall_Parameters_Style, type of TAlignStyle
+- gfmtopt.functioncall_Parameters_Comma, type of TLinefeedsCommaOption
+- gfmtopt.Parameters_align_datatype, type of boolean
+
 ### Refactor
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/7c968d50-11c4-4b27-a4d5-6ad23b4a1d42)
+
+- gFmtOpt.addMissingSemicolon, type of boolean
+
+The following option is not public available yet:
+- gfmtopt.MDF_KeepStmtTerminator, type of integer, 0: No change, 1: Add if possible, 2: Remove is possible
+- gfmtopt.MDF_WrapParenthesisIfCondition, type of boolean
+- gfmtopt.MDF_WrapBeginEndIf, type of boolean
+
 
 ### Select 
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/f510a95f-a260-4dae-8fe5-7c58c9ef76eb)
