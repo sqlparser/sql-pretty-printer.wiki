@@ -2,7 +2,7 @@
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/53a7a5d8-f91a-42f7-b1c7-d7ea3de3fde5)
 
 [Alignments](https://github.com/sqlparser/sql-pretty-printer/wiki/PP-V3-format-options#alignments)
-BlankLines(https://github.com/sqlparser/sql-pretty-printer/wiki/PP-V3-format-options#blankLines)
+[BlankLines](https://github.com/sqlparser/sql-pretty-printer/wiki/PP-V3-format-options#blankLines)
 Capitalisation
 Case Expression
 Comments
