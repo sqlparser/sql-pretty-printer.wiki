@@ -112,14 +112,39 @@
 ### Default option
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/bf4bc1c9-95a7-42dc-8bbb-beff6e90b179)
 
+- gfmtopt.DefaultAlignType, type of TAlignStyle
+- gfmtopt.DefaultCommaOption, type of TLinefeedsCommaOption
+
 ### Execute
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/db90cc5e-7cf6-4adb-94fc-6928242c9464)
+
+- gfmtopt.exec_first_paramater_in_newline, type of boolean
+- gfmtopt.exec_parameters_align_value, type of boolean
+- gfmtopt.exec_parameters_style, type of TAlignStyle
+- gfmtopt.exec_parameters_comma_option, type of TLinefeedsCommaOption
 
 ### Expression
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/cdec0551-dd28-43da-96fa-60c65ccf3b1f)
 
+- gfmtopt.expr_remove_redundant_brackets, type of boolean
+- gfmtopt.expr_parenthesis_innewline, type of boolean
+- gfmtopt.expr_concat_string_max_length, type of integer, default is 40
+
 ### Identation
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/9221456b-e944-4082-9ac9-06277f4f4a1b)
+
+- gfmtopt.IndentLen, type of integer, default is 2
+- gfmtopt.UseTab, type if boolean
+- gfmtopt.TabSize, type of integer, default is 2
+- gfmtopt.InputTabSize, type of integer, default is 2
+
+- gfmtopt.BEStyle_Function_BodyIndent, type of integer, default is 2
+- gfmtopt.BEStyle_Block_leftBEOnNewline, type if boolean
+- gfmtopt.BEStyle_Block_leftBEIndentSize, type of integer, default is 2
+- gfmtopt.BEStyle_Block_rightBEIndentSize , type of integer, default is 2
+- gfmtopt.BEStyle_BlockIndentSize, type of integer, default is 2
+- gfmtopt.BEStyle_IfElseSingleStmtIndentSize, type of integer, default is 2
+
 
 ### Insert
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/11592668-9c15-4895-8327-4c87f3ae4141)
