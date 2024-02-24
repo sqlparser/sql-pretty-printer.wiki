@@ -2,6 +2,31 @@
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/53a7a5d8-f91a-42f7-b1c7-d7ea3de3fde5)
 
 ### Alignments
+### BlankLines
+### Capitalisation
+### Case Expression
+### Comments
+### Create table
+### CTE
+### Declare
+### Default option
+### Execute
+### Expression
+### Identation
+### Insert
+### Line number
+### Line width
+### Parameter
+### Refactor
+### Select 
+### Subquery
+### Syntax highlighting
+### Update
+### Whitespace
+### Output Type
+### Preprocessor
+
+### Alignments
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/51b752a6-56f1-4b1a-ae2f-9b6100ae8ff4)
 
 ### BlankLines
@@ -13,7 +38,6 @@
 ### Case Expression
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/94286985-3fee-4c99-b298-b0aaa6f06d69)
 
-Here is the previous version of this document: http://www.dpriver.com/ppv3/index.php
 
 ### Comments
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/dd310d8f-915f-48c1-a2ce-6fd744f57ee4)
@@ -76,3 +100,6 @@ Here is the previous version of this document: http://www.dpriver.com/ppv3/index
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/c4b14851-48e8-41f0-9e7e-42fc06615c93)
 
 
+## Format options in prevous version
+
+Here is the previous version of this document: http://www.dpriver.com/ppv3/index.php
