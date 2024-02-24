@@ -7,6 +7,11 @@
 ### BlankLines
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/e0227ed7-eb5a-4a9b-9aae-b3d240735de1)
 
+### Capitalisation
+![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/cb8c5da0-0340-4a20-98b3-866e6b25b2d1)
+
+### Case Expression
+![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/94286985-3fee-4c99-b298-b0aaa6f06d69)
 
 Here is the previous version of this document: http://www.dpriver.com/ppv3/index.php
 
