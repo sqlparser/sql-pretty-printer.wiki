@@ -3,7 +3,7 @@
 
 [Alignments](https://github.com/sqlparser/sql-pretty-printer/wiki/PP-V3-format-options#alignments)
 [BlankLines](https://github.com/sqlparser/sql-pretty-printer/wiki/PP-V3-format-options#blankLines)
-Capitalisation
+[Capitalisation](#Capitalisation)
 Case Expression
 Comments
 Create table
