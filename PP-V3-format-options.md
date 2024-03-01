@@ -41,7 +41,7 @@
 - gfmtopt.OnlyInsertBlankAfterGo, type of boolean
 
 ### Capitalisation
-![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/cb8c5da0-0340-4a20-98b3-866e6b25b2d1)
+<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/cb8c5da0-0340-4a20-98b3-866e6b25b2d1) -->
 
 - gfmtopt.case_keywords, type of TCaseOption
 - gfmtopt.case_identifier, type of TCaseOption
@@ -64,7 +64,7 @@
 - gFmtOpt.wordSeparator, type of String
 
 ### [Case Expression](https://github.com/sqlparser/sql-pretty-printer/wiki/Case-expression)
-![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/94286985-3fee-4c99-b298-b0aaa6f06d69)
+<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/94286985-3fee-4c99-b298-b0aaa6f06d69) -->
 
 - gfmtopt.CaseWhenThenInSameLine, type of boolean
   gfmtopt.Indent_CaseFromSwitch, type of integer,default is 2
@@ -74,14 +74,14 @@
   gfmtopt.CaseWhenInSamelineAsCase, type of boolean
 
 ### Comments
-![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/dd310d8f-915f-48c1-a2ce-6fd744f57ee4)
+<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/dd310d8f-915f-48c1-a2ce-6fd744f57ee4) -->
 
 - gfmtopt.WSGap_EndLineComment, type of integer,default is 2
 - gfmtopt.CMT_AlignContinuouslyEndOfLineComment, type of boolean
 - gfmtopt.remove_comment, type of boolean
 
 ### [Create table](https://github.com/sqlparser/sql-pretty-printer/wiki/PPV3-Create-Table), [ref](https://github.com/sqlparser/sql-pretty-printer/wiki/Create-table-statement)
-![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/10f1ee12-8cb0-4c9d-b5fc-86ca04d0e24d)
+<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/10f1ee12-8cb0-4c9d-b5fc-86ca04d0e24d) -->
 
 - gfmtopt.BEStyle_createtable_leftBEOnNewline, type of boolean
 - gfmtopt.BEStyle_createtable_leftBEIndentSize, type of integer,default is 0
@@ -97,26 +97,26 @@
 - gFmtOpt.Createtable_Fieldlist_Comma_option, type of TLinefeedsCommaOption
 
 ### CTE
-![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/da3cfb69-36c4-4675-a24e-1f5a0680b910)
+<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/da3cfb69-36c4-4675-a24e-1f5a0680b910) -->
 - gfmtopt.CTE_NewlineBeforeAs, type of boolean
 - gfmtopt.CTEComma, type of TLinefeedsCommaOption
 - gfmtopt.CTE_StackColumnList, type of boolean
 
 ### Declare
-![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/4ef9ff95-d8ef-4d8b-aeba-89e5e71266db)
+<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/4ef9ff95-d8ef-4d8b-aeba-89e5e71266db) -->
 
 - gfmtopt.LinebreakAfterDeclare, type of boolean
 - gfmtopt.declare_list_style, type of TAlignStyle
 - gfmtopt.declare_comma_option, type of TLinefeedsCommaOption
 
 ### Default option
-![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/bf4bc1c9-95a7-42dc-8bbb-beff6e90b179)
+<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/bf4bc1c9-95a7-42dc-8bbb-beff6e90b179) -->
 
 - gfmtopt.DefaultAlignType, type of TAlignStyle
 - gfmtopt.DefaultCommaOption, type of TLinefeedsCommaOption
 
 ### Execute
-![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/db90cc5e-7cf6-4adb-94fc-6928242c9464)
+<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/db90cc5e-7cf6-4adb-94fc-6928242c9464) -->
 
 - gfmtopt.exec_first_paramater_in_newline, type of boolean
 - gfmtopt.exec_parameters_align_value, type of boolean
@@ -124,14 +124,14 @@
 - gfmtopt.exec_parameters_comma_option, type of TLinefeedsCommaOption
 
 ### Expression
-![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/cdec0551-dd28-43da-96fa-60c65ccf3b1f)
+<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/cdec0551-dd28-43da-96fa-60c65ccf3b1f) -->
 
 - gfmtopt.expr_remove_redundant_brackets, type of boolean
 - gfmtopt.expr_parenthesis_innewline, type of boolean
 - gfmtopt.expr_concat_string_max_length, type of integer, default is 40
 
 ### [Identation](https://github.com/sqlparser/sql-pretty-printer/wiki/Indentation-general-indentation-size)
-![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/9221456b-e944-4082-9ac9-06277f4f4a1b)
+<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/9221456b-e944-4082-9ac9-06277f4f4a1b) -->
 
 - gfmtopt.IndentLen, type of integer, default is 2
 - gfmtopt.UseTab, type if boolean
@@ -147,7 +147,7 @@
 
 
 ### [Insert](https://github.com/sqlparser/sql-pretty-printer/wiki/Insert-statement)
-![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/11592668-9c15-4895-8327-4c87f3ae4141)
+<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/11592668-9c15-4895-8327-4c87f3ae4141) -->
 
 - gFmtOpt.Insert_Columnlist_Style, type of TAlignStyle 
 - gFmtOpt.Insert_Valuelist_Style, type of TAlignStyle 
@@ -157,7 +157,7 @@
 - gfmtopt.Insert_Columns_Per_line, type of integer, default is 0
 
 ### Line number
-![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/0ee6fc40-83b4-448e-8e77-fd4507ef9c1b)
+<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/0ee6fc40-83b4-448e-8e77-fd4507ef9c1b) -->
 
 - gfmtopt.linenumber_enabled, type of boolean
 - gfmtopt.linenumber_0_based, type of boolean
@@ -165,13 +165,13 @@
 - gfmtopt.linenumber_rightmargin, type of integer, default is 2
 
 ### Line width
-![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/fd717fac-bf23-480f-9f2f-f539142fb131)
+<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/fd717fac-bf23-480f-9f2f-f539142fb131) -->
 
 - gfmtopt.LineWidth, type of integer, default is 999
 - gfmtopt.CompactMode, type of TCompactMode  
 
 ### Parameter
-![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/3652280b-11a0-44df-9a91-0da7fb34c711)
+<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/3652280b-11a0-44df-9a91-0da7fb34c711) -->
 
 - gfmtopt.BEStyle_Function_leftBEOnNewline, type of boolean
 - gfmtopt.BEStyle_Function_leftBEIndentSize, type of integer, default is 2
@@ -185,7 +185,7 @@
 - gfmtopt.Parameters_align_datatype, type of boolean
 
 ### Refactor
-![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/7c968d50-11c4-4b27-a4d5-6ad23b4a1d42)
+<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/7c968d50-11c4-4b27-a4d5-6ad23b4a1d42) -->
 
 - gFmtOpt.addMissingSemicolon, type of boolean
 
@@ -196,7 +196,7 @@ The following option is not public available yet:
 
 
 ### Select 
-![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/f510a95f-a260-4dae-8fe5-7c58c9ef76eb)
+<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/f510a95f-a260-4dae-8fe5-7c58c9ef76eb) -->
 
 - gfmtopt.Select_Columnlist_Style, type of TAlignStyle
 - gfmtopt.Select_Columnlist_Comma, type of TLinefeedsCommaOption
@@ -226,7 +226,7 @@ The following option is not public available yet:
 - gFmtOpt.keepCommentAfterColumn, type of boolean
 
 ### Subquery
-![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/c3e0fd8a-32c5-4380-9baf-95e60cd506ff)
+<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/c3e0fd8a-32c5-4380-9baf-95e60cd506ff) -->
 
 - gfmtopt.Subquery_Newline_After_IN, type of boolean
 - gfmtopt.Subquery_Newline_After_EXISTS, type of boolean
@@ -234,20 +234,20 @@ The following option is not public available yet:
 - gfmtopt.Subquery_Newline_Before_ComparisonOperator, type of boolean
 
 ### Syntax highlighting
-![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/704daf37-72b8-49b2-bf3f-5697e58e0442)
+<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/704daf37-72b8-49b2-bf3f-5697e58e0442) -->
 
 - gfmtopt.HighlightingFontname, type of String
 - gfmtopt.HighlightingFontSize, type of Integer, default is 10
 
 ### Update
-![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/b3e426bc-9bc6-4038-bda5-dbc3fbb254ab)
+<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/b3e426bc-9bc6-4038-bda5-dbc3fbb254ab) -->
 
 - gfmtopt.Update_Columnlist_Style, type of TAlignStyle
 - gfmtopt.update_set_clause_inNewLine, type of boolean
 - gfmtopt.update_from_clause_inNewLine, type of boolean
 
 ### Whitespace
-![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/84c9a7fb-36f7-4522-a763-fa4dc263b852)
+<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/84c9a7fb-36f7-4522-a763-fa4dc263b852) -->
 
 - gfmtopt.WSPadding_OperatorArithmetic, type of boolean
 - gfmtopt.WSPadding_ParenthesesInFunction, type of boolean
@@ -257,13 +257,13 @@ The following option is not public available yet:
 - gfmtopt.WSPadding_ParenthesesOfTypename, type of boolean
 
 ## Output Type
-![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/f6140e49-5d57-40b0-a254-1c86bfb40c70)
+<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/f6140e49-5d57-40b0-a254-1c86bfb40c70) -->
 
 - gfmtopt.OutputFmt, type of TOutputFmt
 - gfmtopt.OutputVarname, type of String
 
 ## Preprocessor
-![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/c4b14851-48e8-41f0-9e7e-42fc06615c93)
+<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/c4b14851-48e8-41f0-9e7e-42fc06615c93) -->
 
 - gfmtopt.RemoveLinebreakBeforeParse, type of boolean
 - gfmtopt.trimquotedcharofeachLine, type of boolean
