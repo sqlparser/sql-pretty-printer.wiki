@@ -40,7 +40,7 @@
 - gfmtopt.NoEmptyLinesBetweenMultiSetStmts, type of boolean
 - gfmtopt.OnlyInsertBlankAfterGo, type of boolean
 
-### Capitalisation
+### [Capitalisation](https://github.com/sqlparser/sql-pretty-printer/wiki/SQL-capitalization-alias)
 <!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/cb8c5da0-0340-4a20-98b3-866e6b25b2d1) -->
 
 - gfmtopt.case_keywords, type of TCaseOption
@@ -246,7 +246,7 @@ The following option is not public available yet:
 - gfmtopt.update_set_clause_inNewLine, type of boolean
 - gfmtopt.update_from_clause_inNewLine, type of boolean
 
-### Whitespace
+### [Whitespace](https://github.com/sqlparser/sql-pretty-printer/wiki/Space-around-operator-of-arithmetic-expression) 
 <!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/84c9a7fb-36f7-4522-a763-fa4dc263b852) -->
 
 - gfmtopt.WSPadding_OperatorArithmetic, type of boolean
