@@ -239,7 +239,7 @@ The following option is not public available yet:
 - gfmtopt.HighlightingFontname, type of String
 - gfmtopt.HighlightingFontSize, type of Integer, default is 10
 
-### Update
+### [Update](https://github.com/sqlparser/sql-pretty-printer/wiki/Update-statement)
 <!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/b3e426bc-9bc6-4038-bda5-dbc3fbb254ab) -->
 
 - gfmtopt.Update_Columnlist_Style, type of TAlignStyle
