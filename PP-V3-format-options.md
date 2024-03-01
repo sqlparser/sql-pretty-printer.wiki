@@ -63,7 +63,7 @@
 - gfmtopt.tableOrColumnCaseMappingFile, type of String
 - gFmtOpt.wordSeparator, type of String
 
-### Case Expression
+### [Case Expression](https://github.com/sqlparser/sql-pretty-printer/wiki/Case-expression)
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/94286985-3fee-4c99-b298-b0aaa6f06d69)
 
 - gfmtopt.CaseWhenThenInSameLine, type of boolean
@@ -80,7 +80,7 @@
 - gfmtopt.CMT_AlignContinuouslyEndOfLineComment, type of boolean
 - gfmtopt.remove_comment, type of boolean
 
-### Create table
+### [Create table](https://github.com/sqlparser/sql-pretty-printer/wiki/PPV3-Create-Table), [ref](https://github.com/sqlparser/sql-pretty-printer/wiki/Create-table-statement)
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/10f1ee12-8cb0-4c9d-b5fc-86ca04d0e24d)
 
 - gfmtopt.BEStyle_createtable_leftBEOnNewline, type of boolean
@@ -130,7 +130,7 @@
 - gfmtopt.expr_parenthesis_innewline, type of boolean
 - gfmtopt.expr_concat_string_max_length, type of integer, default is 40
 
-### Identation
+### [Identation](https://github.com/sqlparser/sql-pretty-printer/wiki/Indentation-general-indentation-size)
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/9221456b-e944-4082-9ac9-06277f4f4a1b)
 
 - gfmtopt.IndentLen, type of integer, default is 2
@@ -146,7 +146,7 @@
 - gfmtopt.BEStyle_IfElseSingleStmtIndentSize, type of integer, default is 2
 
 
-### Insert
+### [Insert](https://github.com/sqlparser/sql-pretty-printer/wiki/Insert-statement)
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/11592668-9c15-4895-8327-4c87f3ae4141)
 
 - gFmtOpt.Insert_Columnlist_Style, type of TAlignStyle 
