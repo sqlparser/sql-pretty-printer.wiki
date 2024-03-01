@@ -26,7 +26,7 @@
 * [Output Type](#Output-Type)
 * [Preprocessor](#Preprocessor)
 
-### Alignments
+### [Alignments](https://github.com/sqlparser/sql-pretty-printer/wiki/Alignments)
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/51b752a6-56f1-4b1a-ae2f-9b6100ae8ff4)
 
 - gfmtopt.Select_keywords_alignOption, type of TAlignOption
