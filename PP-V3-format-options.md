@@ -67,11 +67,11 @@
 <!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/94286985-3fee-4c99-b298-b0aaa6f06d69) -->
 
 - gfmtopt.CaseWhenThenInSameLine, type of boolean
-  gfmtopt.Indent_CaseFromSwitch, type of integer,default is 2
-  gfmtopt.Indent_Case_Then, type of integer, default is 0
-  gfmtopt.CaseElseExprInNewline, type of boolean
-  gfmtopt.CaseThenExprInNewline, type of boolean
-  gfmtopt.CaseWhenInSamelineAsCase, type of boolean
+- gfmtopt.Indent_CaseFromSwitch, type of integer,default is 2
+- gfmtopt.Indent_Case_Then, type of integer, default is 0
+- gfmtopt.CaseElseExprInNewline, type of boolean
+- gfmtopt.CaseThenExprInNewline, type of boolean
+- gfmtopt.CaseWhenInSamelineAsCase, type of boolean
 
 ### Comments
 <!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/dd310d8f-915f-48c1-a2ce-6fd744f57ee4) -->

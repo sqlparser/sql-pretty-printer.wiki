@@ -19,6 +19,13 @@ In the real-world, organizations adopting a standard for formatting **increase p
  * [Update statement](Update-statement)
  * [Create table statement](Create-table-statement)
  * [Case expression](Case-expression)
+	- gfmtopt.CaseWhenThenInSameLine, type of boolean
+	- gfmtopt.Indent_CaseFromSwitch, type of integer,default is 2
+	- gfmtopt.Indent_Case_Then, type of integer, default is 0
+	- gfmtopt.CaseElseExprInNewline, type of boolean
+	- gfmtopt.CaseThenExprInNewline, type of boolean
+	- gfmtopt.CaseWhenInSamelineAsCase, type of boolean
+
  * [Common table expression](Common-table-expression)
  * [SQL expression/condition](SQL-expression)
  * [SQL parameters](SQL-Parameters)
@@ -33,6 +40,40 @@ In the real-world, organizations adopting a standard for formatting **increase p
 - gfmtopt.Select_keywords_alignOption, type of TAlignOption
 - gfmtopt.TrueLeft, type of boolean
 
+#### Blank lines(vertical spacing)
+ * [Generic rules](Blank-lines(vertical-spacing)-in-multiple-SQLs)
+ * [PL/SQL vertical spacing best practices standards](PL-SQL-Vertical-Spacing-Best-Practices-Standards)
+ * [No blank lines between continuously SQL Server set statement](SQL-Server-set-statement)
+ * [Add a blank line after SQL Server GO statement](SQL-Server-Go-Statement)
+ 
+- gfmtopt.EmptyLines, type of TEmptyLinesOption
+- gfmtopt.InsertBlankLineInBatchSqls, type of boolean
+- gfmtopt.NoEmptyLinesBetweenMultiSetStmts, type of boolean
+- gfmtopt.OnlyInsertBlankAfterGo, type of boolean 
+
+#### [Capitalisation](https://github.com/sqlparser/sql-pretty-printer/wiki/SQL-capitalization-alias)
+<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/cb8c5da0-0340-4a20-98b3-866e6b25b2d1) -->
+
+- gfmtopt.case_keywords, type of TCaseOption
+- gfmtopt.case_identifier, type of TCaseOption
+- gfmtopt.case_quoted_identifier, type of TCaseOption
+- gfmtopt.case_funcname, type of TCaseOption
+- gfmtopt.case_builtinfunc, type of TCaseOption
+- gfmtopt.case_datatype, type of TCaseOption
+
+- gfmtopt.case_table_name, type of TCaseOption
+- gfmtopt.case_column_name, type of TCaseOption
+- gfmtopt.case_alias_name, type of TCaseOption
+- gfmtopt.case_column_alias, type of TCaseOption
+- gfmtopt.case_variable_name, type of TCaseOption
+- gfmtopt.case_prefix_identitfer, type of TCaseOption
+
+- gfmtopt.identifier_prefix_list, type of String
+
+- gfmtopt.DictionaryFile, type of String
+- gfmtopt.tableOrColumnCaseMappingFile, type of String
+- gFmtOpt.wordSeparator, type of String
+
 #### Whitespace
  * Padding
    * [PL/SQL operators and keywords](Padding-PLSQL-operators-and-keywords)
@@ -44,11 +85,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
    * [Space inside parenthesis of function call](Space-inside-parenthesis-of-function-call)
    * [Space inside parenthesis of type name specification of create table statement](Space-inside-parenthesis-of-type-name-specification-of-create-table-statement)
 
-#### Blank lines(vertical spacing)
- * [Generic rules](Blank-lines(vertical-spacing)-in-multiple-SQLs)
- * [PL/SQL vertical spacing best practices standards](PL-SQL-Vertical-Spacing-Best-Practices-Standards)
- * [No blank lines between continuously SQL Server set statement](SQL-Server-set-statement)
- * [Add a blank line after SQL Server GO statement](SQL-Server-Go-Statement)
+
 
 #### Indentation
  * [Generic rules](SQL-indentation-general)
