@@ -4,8 +4,17 @@ Formatting refers to the indentation, alignment, and use of white space to lay o
 
 In the real-world, organizations adopting a standard for formatting **increase programmer productivity** by reducing variations and trivial decisions among teams of programmers. By following formatting standards, DBA   and SQL developers do not need to individually decide on the relatively trivial matters of formatting. Instead, they can spend their time and energy on the harder problems of the code solution.
 
+## 格式化参数的说明
+- 1 [这个列表中的参数](List-of-format-options)目前并没有实现，仅供参考。参数的格式形如 `fmt001`
+- 2 以 `gfmtopt` 开头的格式化参数是目前在 delphi 版本的 [SQL Pretty Printer](https://dpriver.com/dlaction.php) 中实现的,会提供对应的 DLL 文件功能调用。
+- 3 GSP library Java 版本也实现了一个 SQL Formatter, 里面的格式化参数在 `GFmtOpt` 中，需要和 delphi 版本的 `gfmtopt` 参数对应起来。
+- 4 因为历史的原因，现在我们需要通过一个 SQL Formatter gateway 程序，把 delphi 版本的 SQL Pretty Printer (以DLL的形式提供) 和 GSP library Java 版本 SQL Formatter
+整合起来，根据情况，调用二者之间的其中一个，给用户提供 SQL formatter 服务。
+- 5 基于第4点的原因，我们先整理 DLL 和 Java 版本的 格式化参数，把功能相同的格式化参数整理出来放在本文档中。
+- 6 提供给最终用户使用的是 第1步中列出的这些参数，然后根据实际调用的是 DLL 还是 Java的程序，把参数翻译成对应的DLL 和 Java 需要的参数。 
+
 * [Alignments](#Alignments)
-* [BlankLines](#BlankLines)
+* [BlankLines](#blank-linesvertical-spacing)
 * [Capitalisation](#Capitalisation)
 * [Case Expression](#Case-Expression)
 * [Comments](#Comments)
