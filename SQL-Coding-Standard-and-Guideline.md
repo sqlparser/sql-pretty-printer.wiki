@@ -30,6 +30,9 @@ In the real-world, organizations adopting a standard for formatting **increase p
  * [Oracle PL/SQL operators](Align-oracle-PLSQL-operators)
  * [Field in create table](Alignment-create-table-field) 
 
+- gfmtopt.Select_keywords_alignOption, type of TAlignOption
+- gfmtopt.TrueLeft, type of boolean
+
 #### Whitespace
  * Padding
    * [PL/SQL operators and keywords](Padding-PLSQL-operators-and-keywords)
