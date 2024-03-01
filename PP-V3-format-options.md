@@ -32,7 +32,7 @@
 - gfmtopt.Select_keywords_alignOption, type of TAlignOption
 - gfmtopt.TrueLeft, type of boolean
 
-### BlankLines
+### [BlankLines](https://github.com/sqlparser/sql-pretty-printer/wiki/Blank-lines(vertical-spacing)-in-multiple-SQLs)
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/e0227ed7-eb5a-4a9b-9aae-b3d240735de1)
 
 - gfmtopt.EmptyLines, type of TEmptyLinesOption
