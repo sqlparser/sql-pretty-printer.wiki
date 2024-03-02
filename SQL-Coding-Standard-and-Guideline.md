@@ -105,21 +105,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
 	
 
 ### [Create table](https://github.com/sqlparser/sql-pretty-printer/wiki/Create-table-statement)
-<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/10f1ee12-8cb0-4c9d-b5fc-86ca04d0e24d) -->
 
-- gfmtopt.BEStyle_createtable_leftBEOnNewline, type of boolean
-- gfmtopt.BEStyle_createtable_leftBEIndentSize, type of integer,default is 0
-
-- gfmtopt.BEStyle_createtable_rightBEOnNewline, type of boolean
-- gfmtopt.BEStyle_createtable_rightBEIndentSize, type of integer,default is 0
-
-- gfmtopt.Createtable_ListitemInNewLine, type of boolean
-- gFmtOpt.Createtable_fields_alignWithCreateKeyword, type of boolean
-
-* [Field in create table](Alignment-create-table-field) 
-
-- gFmtOpt.Createtable_Fieldlist_Style, type of TAlignStyle
-- gFmtOpt.Createtable_Fieldlist_Comma_option, type of TLinefeedsCommaOption
 
 ### [CTE](Common-table-expression)
 <!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/da3cfb69-36c4-4675-a24e-1f5a0680b910) -->
