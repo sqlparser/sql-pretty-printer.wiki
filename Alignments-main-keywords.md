@@ -1,4 +1,10 @@
 * Main keywords in select/insert/delete/update statement
+
+### Delphi
+- gfmtopt.Select_keywords_alignOption, type of [TAlignOption](SQL-align-option)
+
+### Java
+- TODO
  
   * Left align:  
     > *Option:*  **fmt088_align_main_keyword** = **left**, type: **TFmtAlign**.
