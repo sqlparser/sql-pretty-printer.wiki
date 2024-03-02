@@ -43,11 +43,9 @@ In the real-world, organizations adopting a standard for formatting **increase p
 * [Preprocessor](#Preprocessor)
 
 
-### Alignments
+### Alignments(Alignments)
  * [Main keywords](Alignments-main-keywords)
  * [Oracle PL/SQL operators](Align-oracle-PLSQL-operators)
-
-
 
 - gfmtopt.TrueLeft, type of boolean
 
