@@ -12,7 +12,8 @@ In the real-world, organizations adopting a standard for formatting **increase p
 整合起来，根据情况，调用二者之间的其中一个，给用户提供 SQL formatter 服务。
 - 5. 基于第4点的原因，我们先整理 DLL 和 Java 版本的 格式化参数，把功能相同的格式化参数整理出来放在本文档中。
 - 6. 提供给最终用户使用的是 第1步中列出的这些参数，然后根据实际调用的是 DLL 还是 Java的程序，把参数翻译成对应的DLL 和 Java 需要的参数。 
-- 7. 以`gfmtopt` 参数为基础进行梳理，列出对应的 `GFmtOpt`参数和`fmtnnn`, 后两者如果没有找到，可以先空着。
+- 7. 以 `gfmtopt` 参数为基础进行梳理，列出对应的 `GFmtOpt` 参数和 `fmtnnn`, 后两者如果没有找到，可以先空着。
+- 8. 参数类型的梳理，参考[Align option](SQL-align-option)
 
 * [Alignments](#Alignments)
 * [BlankLines](#blank-linesvertical-spacing)
