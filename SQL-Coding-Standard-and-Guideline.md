@@ -118,6 +118,8 @@ In the real-world, organizations adopting a standard for formatting **increase p
 
 * [Field in create table](Alignment-create-table-field) 
 
+- gFmtOpt.Createtable_Fieldlist_Style, type of TAlignStyle
+- gFmtOpt.Createtable_Fieldlist_Comma_option, type of TLinefeedsCommaOption
 
 ### [CTE](Common-table-expression)
 <!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/da3cfb69-36c4-4675-a24e-1f5a0680b910) -->
