@@ -102,10 +102,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
 
 
 ### [CTE](Common-table-expression)
-<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/da3cfb69-36c4-4675-a24e-1f5a0680b910) -->
-- gfmtopt.CTE_NewlineBeforeAs, type of boolean
-- gfmtopt.CTEComma, type of TLinefeedsCommaOption
-- gfmtopt.CTE_StackColumnList, type of boolean
+
 
 ### Declare
 <!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/4ef9ff95-d8ef-4d8b-aeba-89e5e71266db) -->
