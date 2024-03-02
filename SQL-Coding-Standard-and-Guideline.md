@@ -20,27 +20,27 @@ In the real-world, organizations adopting a standard for formatting **increase p
 * [Alignments](#Alignments)
 * [BlankLines](#blank-linesvertical-spacing)
 * [Capitalisation](#Capitalisation)
-* [Case Expression](#Case-Expression)
-* [Comments](#Comments)
-* [Create table](#Create-table)
-* [CTE](#CTE)
-* [Declare](#Declare)
-* [Default option](#Default-option)
-* [Execute](#Execute)
+* [Case Expression](Case-expression)
+* [Comments](Comments)
+* [Create table](Create-table-statement)
+* [CTE](Common-table-expression)
+* [Declare](Declare)
+* [Default option](Default-option)
+* [Execute](Execute)
 * [Expression](SQL-expression)
 * [Identation](#Identation)
 * [Insert](Insert-statement)
-* [Line number](#Line-number)
-* [Line width](#Line-width)
-* [Parameter](#Parameter)
-* [Refactor](#Refactor)
+* [Line number](Line-number)
+* [Line width](Line-width)
+* [Parameter](SQL-Parameters)
+* [Refactor](Refactor)
 * [Select](#Select)
-* [Subquery](#Subquery)
-* [Syntax highlighting](#Syntax-highlighting)
+* [Subquery](Subquery)
+* [Syntax highlighting](Syntax-highlighting)
 * [Update](Update-statement)
 * [Whitespace](#Whitespace)
-* [Output Type](#Output-Type)
-* [Preprocessor](#Preprocessor)
+* [Output Type](Output-Type)
+* [Preprocessor](Preprocessor)
 
 
 ### [Alignments](Alignments)
@@ -62,23 +62,6 @@ In the real-world, organizations adopting a standard for formatting **increase p
  * [Identifier](SQL-capitalization-identifier) 
 
 
-
-### [Case expression](Case-expression)
-	
-### [Comments](Comments)
-
-	
-
-### [Create table](Create-table-statement)
-
-### [CTE](Common-table-expression)
-
-
-### [Declare](Declare)
-### [Default option](Default-option)
-### [Execute](Execute)
-### [Expression](SQL-expression)
-
  
 ### [Identation](Indentation-general-indentation-size)
  * [Generic rules](SQL-indentation-general)
@@ -86,16 +69,6 @@ In the real-world, organizations adopting a standard for formatting **increase p
  * [If statement](Indentation-if-statement)
  * [PL/SQL exception](Indentation-PLSQL-exception)
 
-
-### [Insert](Insert-statement)
-### [Line number](Line-number)
-
-### [Line width](Line-width)
-  
-### [Parameter](SQL-Parameters)
-
-
-### [Refactor](Refactor)
 
 ### [Select](Select) 
    - [Select List](Select-list)
@@ -110,15 +83,6 @@ In the real-world, organizations adopting a standard for formatting **increase p
    - [Select as subquery](Select-as-subquery)
    
 
-
-### [Subquery](Subquery)
-
-
-### [Syntax highlighting](Syntax-highlighting)
-
-### [Update](Update-statement)
-
-
 ### [Whitespace](Whitespace) 
  * Padding
    * [PL/SQL operators and keywords](Padding-PLSQL-operators-and-keywords)
@@ -130,27 +94,15 @@ In the real-world, organizations adopting a standard for formatting **increase p
    * [Space inside parenthesis of function call](Space-inside-parenthesis-of-function-call)
    * [Space inside parenthesis of type name specification of create table statement](Space-inside-parenthesis-of-type-name-specification-of-create-table-statement)
 
-
-
-### [XML-related queries](SQL-XML-related-query)
- 
-## [Output Type](Output-Type)
-
-
-## [Preprocessor](Preprocessor)
-
-
-### [Layout reservation](SQL-layout-reservation)
-
-### [SQL refactor](SQL-refactor)
-
-### [HTML and RTF output](SQL-HTML-and-RTF-output)
-
 ### SQL Server
  * [Go statement](SQL-Server-Go-Statement)
  * [Set statement](SQL-Server-set-statement)
  * [Declare statement](SQL-Server-declare-statement)
  * [Execute statement](SQL-Server-execute-statement)
+
+### [Layout reservation](SQL-layout-reservation)
+
+### [XML-related queries](SQL-XML-related-query)
 
 ### Types of format option
  * [Align option](SQL-align-option)
@@ -167,20 +119,26 @@ In the real-world, organizations adopting a standard for formatting **increase p
  * [Logical condition operator AND OR option](SQL-logical-condition-operator-AND-OR-option)
  * [Output format](SQL-Output-format)
  * [Vertical spacing](SQL-format-vertical-spacing)
+ 
 
-### [List of format options](List-of-format-options)
+## [SQL refactor](SQL-refactor)
 
-### [Comparison of new and old format options](Comparison-of-new-and-old-format-options)
+## [HTML and RTF output](SQL-HTML-and-RTF-output)
 
-### [PP V3 format options](PP-V3-format-options)
 
-### [How SQL is organized](SQL-organisation)
+## [List of format options](List-of-format-options)
 
-### Links
+## [Comparison of new and old format options](Comparison-of-new-and-old-format-options)
+
+## [PP V3 format options](PP-V3-format-options)
+
+## [How SQL is organized](SQL-organisation)
+
+## Links
  * [Free online SQL formatter](http://www.dpriver.com/pp/sqlformat.htm)
  * [SQL formatter desktop version](http://www.dpriver.com/products/sqlpp/desktop_index.php)
  * [SQL formatter for SQL Server Management Studio](http://www.dpriver.com/products/sqlpp/ssms_index.php)
  * [SQL formatter for Visual Studio](http://www.dpriver.com/products/sqlpp/vs_index.php)
  * [SQL Preview](SQL-Preview)
 
-### [SQL FaaS (SQL Format as a Service)](SQL-FaaS)
+## [SQL FaaS (SQL Format as a Service)](SQL-FaaS)
