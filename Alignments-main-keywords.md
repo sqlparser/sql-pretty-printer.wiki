@@ -1,4 +1,4 @@
-* Main keywords in select/insert/delete/update statement
+ Main keywords in select/insert/delete/update statement
 
 ### Delphi option
 - gfmtopt.Select_keywords_alignOption, type of [TAlignOption](SQL-align-option)
