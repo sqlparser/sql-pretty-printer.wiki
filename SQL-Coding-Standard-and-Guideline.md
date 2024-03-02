@@ -46,7 +46,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
 ### Alignments
  * [Main keywords](Alignments-main-keywords)
  * [Oracle PL/SQL operators](Align-oracle-PLSQL-operators)
- * [Field in create table](Alignment-create-table-field) 
+
 
 
 - gfmtopt.TrueLeft, type of boolean
@@ -116,9 +116,8 @@ In the real-world, organizations adopting a standard for formatting **increase p
 - gfmtopt.Createtable_ListitemInNewLine, type of boolean
 - gFmtOpt.Createtable_fields_alignWithCreateKeyword, type of boolean
 
-- gfmtopt.Createtable_Fieldlist_Align_option, type of TAlignOption
-- gFmtOpt.Createtable_Fieldlist_Style, type of TAlignStyle
-- gFmtOpt.Createtable_Fieldlist_Comma_option, type of TLinefeedsCommaOption
+* [Field in create table](Alignment-create-table-field) 
+
 
 ### [CTE](Common-table-expression)
 <!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/da3cfb69-36c4-4675-a24e-1f5a0680b910) -->
