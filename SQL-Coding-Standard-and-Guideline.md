@@ -350,8 +350,8 @@ The following option is not public available yet:
  * [Output format](SQL-Output-format)
  * [EmptyLines option type](EmptyLines-option-type)
  * [Compact option type](Compact-option-type)
- * [Align Style Stacked type]()
- * [Assignment Option type]()
+ * [Align Style Stacked option type](Align-Style-Stacked-option-type)
+ * [Assignment Option type](Assignment-Option-type)
 
 ### [List of format options](List-of-format-options)
 
