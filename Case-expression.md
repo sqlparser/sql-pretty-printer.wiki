@@ -1,3 +1,16 @@
+### Delphi
+- gfmtopt.CaseWhenThenInSameLine, type of boolean
+- gfmtopt.Indent_CaseFromSwitch, type of integer,default is 2
+- gfmtopt.Indent_Case_Then, type of integer, default is 0
+- gfmtopt.CaseElseExprInNewline, type of boolean
+- gfmtopt.CaseThenExprInNewline, type of boolean
+- gfmtopt.CaseWhenInSamelineAsCase, type of boolean
+
+### Java 
+- TODO
+
+### Uniform 
+
 * WHEN/THEN keyword in the same line, inner block indent from 0 to n
     > *Option:*  **fmt080_case_indent** = **n**, type: **int**.
 
