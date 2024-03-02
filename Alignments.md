@@ -1,3 +1,5 @@
+![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/a6c5cf82-6347-4c3b-a744-266c2e7673e2)
+
 * Main keywords in select/insert/delete/update statement
  
   * Left align:  
