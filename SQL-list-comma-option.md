@@ -1,6 +1,18 @@
 Comma option is used to set style of comma in list items, so it's valid only when used with [list option](SQL-list-style).
 
-##### Type definition
+### 1. Type in Delphi
+```delphi
+TLinefeedsCommaOption = (lfAfterComma,lfBeforeComma,lfbeforeCommaWithSpace,lfNolinebreakComma);
+```
+
+### 2. Type in Java
+```java
+public enum TLinefeedsCommaOption {
+	LfAfterComma, LfbeforeCommaWithSpace, LfBeforeComma;
+}
+```
+
+### 3. Uniform Type definition
 * Type name: TFmtCommaOption
 * Available values:
   * value: 0, text: after_item
@@ -9,7 +21,7 @@ Comma option is used to set style of comma in list items, so it's valid only whe
   * value: 3, text: before_item_outside_list
   * value: 4, text: before_item_outside_list_with_n_space
 
-##### Samples
+### Samples
 * After item
 
   ```SQL

@@ -1,4 +1,18 @@
-##### Type definition
+### 1. Type in Delphi
+```delphi
+TCaseOption = (coUppercase,coLowercase,coInitCap,coNoChange,coInitCapEachWord);
+```
+
+### 2. Type in Java
+```java
+public enum TCaseOption {
+	CoUppercase, CoLowercase, CoNoChange, CoInitCap
+}
+```
+
+
+
+### 3. Unifrom Type definition
 * Type name: TFmtCase
 * Available values:
   * value: 0, text: uppper

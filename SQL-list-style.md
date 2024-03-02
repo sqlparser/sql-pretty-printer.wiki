@@ -1,6 +1,18 @@
 Define the style that how to format a list of items such as select list, order by list, parameters and etc.
 
-##### Type definition
+### 1. Type in Delphi
+```delphi
+TAlignStyle = (asStacked,asWrapped);
+```
+
+### 2. Type in Java
+```java
+public enum TAlignStyle {
+	AsStacked, AsWrapped;
+}
+```
+
+### 3. Uniform Type definition
  * Type name: TFmtListStyle
  * Available values:
   * value: 0, text: fit_into_one_line
@@ -8,7 +20,7 @@ Define the style that how to format a list of items such as select list, order b
   * value: 2, text: fit_into_one_line_if_possible
 
 
-##### Samples
+### Samples
 * Fit into one line 
 
   All list items in the same line when length of total characters less than line with(80 characters), or start from the second line at the same column.  

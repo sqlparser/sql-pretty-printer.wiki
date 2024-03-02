@@ -1,6 +1,16 @@
 AND/OR option is used to set format option of AND/OR operator in condition.
 
-##### Type definition
+### 1. Type in Delphi
+```delphi
+TLinefeedsAndOrOption = (lfbeforeAndOr,lfAfterAndOr,lfNolinebreak);
+```
+
+### 2. Type in Java
+```java
+NOT DEFINED YET
+```
+
+### 3. Uniform Type definition
 * Type name: TFmtANDOR
 * Available values:
   * value: 0, text: at_the_end_of_line
@@ -9,7 +19,7 @@ AND/OR option is used to set format option of AND/OR operator in condition.
   * value: 3, text: at_the_begin_of_line_left_align_with_main_keyword
   * value: 4, text: at_the_begin_of_line_right_align_with_main_keyword
 
-##### Samples
+### Samples
 * AND/OR at the end of line
 
   ```SQL

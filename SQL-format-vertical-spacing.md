@@ -1,6 +1,16 @@
 Vertical spacing helps distance elements in the code from one another, reducing the visual clutter above and below statements.
 
-##### Type definition
+### 1. Type in Delphi
+```delphi
+NOT DEFINED YET
+```
+
+### 2. Type in Java
+```java
+NOT DEFINED YET
+```
+
+### 3. Uniform Type definition
 * Type name: TFmtVerticalSpacing
 * Available values:
   * value: 0, text: keep_unchanged
