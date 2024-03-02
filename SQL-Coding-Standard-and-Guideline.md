@@ -348,6 +348,7 @@ The following option is not public available yet:
  * [Vertical spacing](SQL-format-vertical-spacing)
  * [Database vendor](SQL-DB-Vendor)
  * [Output format](SQL-Output-format)
+ * [EmptyLines option type](EmptyLines-option-type)
 
 ### [List of format options](List-of-format-options)
 
