@@ -37,7 +37,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
 * [Select](#Select)
 * [Subquery](#Subquery)
 * [Syntax highlighting](#Syntax-highlighting)
-* [Update](#Update)
+* [Update]((Update-statement))
 * [Whitespace](#Whitespace)
 * [Output Type](#Output-Type)
 * [Preprocessor](#Preprocessor)
@@ -246,12 +246,8 @@ The following option is not public available yet:
 - gfmtopt.HighlightingFontSize, type of Integer, default is 10
 
  
-### [Update](https://github.com/sqlparser/sql-pretty-printer/wiki/Update-statement)
-<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/b3e426bc-9bc6-4038-bda5-dbc3fbb254ab) -->
+### [Update](Update-statement)
 
-- gfmtopt.Update_Columnlist_Style, type of TAlignStyle
-- gfmtopt.update_set_clause_inNewLine, type of boolean
-- gfmtopt.update_from_clause_inNewLine, type of boolean
 
 ### [Whitespace](https://github.com/sqlparser/sql-pretty-printer/wiki/Space-around-operator-of-arithmetic-expression) 
 <!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/84c9a7fb-36f7-4522-a763-fa4dc263b852) -->
