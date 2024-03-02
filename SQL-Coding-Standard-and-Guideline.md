@@ -37,7 +37,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
 * [Select](#Select)
 * [Subquery](#Subquery)
 * [Syntax highlighting](#Syntax-highlighting)
-* [Update]((Update-statement))
+* [Update](Update-statement)
 * [Whitespace](#Whitespace)
 * [Output Type](#Output-Type)
 * [Preprocessor](#Preprocessor)
