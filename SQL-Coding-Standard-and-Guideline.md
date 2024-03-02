@@ -80,27 +80,12 @@ In the real-world, organizations adopting a standard for formatting **increase p
 
 
 ### [Declare](Declare)
-
-
-### Default option
-<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/bf4bc1c9-95a7-42dc-8bbb-beff6e90b179) -->
-
-- gfmtopt.DefaultAlignType, type of TAlignStyle
-- gfmtopt.DefaultCommaOption, type of TLinefeedsCommaOption
-
-### Execute
-<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/db90cc5e-7cf6-4adb-94fc-6928242c9464) -->
-
-- gfmtopt.exec_first_paramater_in_newline, type of boolean
-- gfmtopt.exec_parameters_align_value, type of boolean
-- gfmtopt.exec_parameters_style, type of TAlignStyle
-- gfmtopt.exec_parameters_comma_option, type of TLinefeedsCommaOption
-
-
+### [Default option](Default-option)
+### [Execute](Execute)
 ### [Expression](SQL-expression)
 
  
-### [Identation](https://github.com/sqlparser/sql-pretty-printer/wiki/Indentation-general-indentation-size)
+### [Identation](https://github.com/sqlparser/Indentation-general-indentation-size)
 <!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/9221456b-e944-4082-9ac9-06277f4f4a1b) -->
  * [Generic rules](SQL-indentation-general)
  * [SQL block with or without BEGIN/END keyword](SQL-block-indentation)
