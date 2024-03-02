@@ -57,7 +57,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
  * [No blank lines between continuously SQL Server set statement](SQL-Server-set-statement)
  * [Add a blank line after SQL Server GO statement](SQL-Server-Go-Statement)
  
-- gfmtopt.EmptyLines, type of TEmptyLinesOption
+
 - gfmtopt.InsertBlankLineInBatchSqls, type of boolean
 - gfmtopt.NoEmptyLinesBetweenMultiSetStmts, type of boolean
 - gfmtopt.OnlyInsertBlankAfterGo, type of boolean 

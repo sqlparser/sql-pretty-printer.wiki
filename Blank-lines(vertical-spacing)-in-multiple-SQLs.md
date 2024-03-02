@@ -31,6 +31,15 @@ END;
 GO 
 ```
 
+### Delphi
+   - gfmtopt.EmptyLines, type of [TEmptyLinesOption](EmptyLines-option-type)
+
+
+### Java 
+   - public TEmptyLinesOption emptyLines
+
+### Uniform
+
 * Merge blank lines into one blank line
   > *Option:*  **fmt121_vs_generic** = **merge_into_one**, type: **TFmtVerticalSpacing**.
 
