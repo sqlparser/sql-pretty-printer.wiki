@@ -1,5 +1,12 @@
 Align AS keyword in select list.
 
+### Delphi
+- gfmtopt.AlignAliasInSelectList, type of boolean
+
+### Java 
+TODO
+
+### Uniform
 * Select list
   * Column alias
     > *Option:*  **fmt089_align_as_keyword_in_select_list** = **true**, type: **TFmtBoolean**.

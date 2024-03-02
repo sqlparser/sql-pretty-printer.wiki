@@ -242,7 +242,6 @@ The following option is not public available yet:
 - gfmtopt.Select_Columnlist_Style, type of TAlignStyle
 - gfmtopt.Select_Columnlist_Comma, type of TLinefeedsCommaOption
 - gfmtopt.SelectItemInNewLine, type of boolean
-- gfmtopt.AlignAliasInSelectList, type of boolean
 - gfmtopt.Select_fromclause_Style, type of TAlignStyle
 - gfmtopt.Select_fromclause_Comma, type of TLinefeedsCommaOption
 - gfmtopt.FromClauseInNewLine, type of boolean
