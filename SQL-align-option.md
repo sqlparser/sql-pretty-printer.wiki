@@ -12,7 +12,7 @@ public enum TAlignOption {
 }
 ```
 
-### Type definition
+### Uniform Type definition
 * Type name: TFmtAlign
 * Available values:
   * value: 0, text: left
