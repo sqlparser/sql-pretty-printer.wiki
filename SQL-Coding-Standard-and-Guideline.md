@@ -27,7 +27,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
 * [Declare](#Declare)
 * [Default option](#Default-option)
 * [Execute](#Execute)
-* [Expression](#Expression)
+* [Expression](SQL-expression)
 * [Identation](#Identation)
 * [Insert](#Insert)
 * [Line number](#Line-number)
@@ -127,11 +127,6 @@ In the real-world, organizations adopting a standard for formatting **increase p
 
 
 ### [Expression](SQL-expression)
-<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/cdec0551-dd28-43da-96fa-60c65ccf3b1f) -->
-
-- gfmtopt.expr_remove_redundant_brackets, type of boolean
-- gfmtopt.expr_parenthesis_innewline, type of boolean
-- gfmtopt.expr_concat_string_max_length, type of integer, default is 40
 
  
 ### [Identation](https://github.com/sqlparser/sql-pretty-printer/wiki/Indentation-general-indentation-size)
