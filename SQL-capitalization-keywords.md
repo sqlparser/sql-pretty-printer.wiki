@@ -1,12 +1,12 @@
 Set keywords to preferred [case option](SQL-capitalization-options).
   > *Option:*  **fmt100_case_keyword** = **upper**, type: **TFmtCase**.
 
-    ```SQL
-    SELECT department_id, 
-           Min( salary )  
-    FROM   employees  
-    GROUP  BY department_id  
-    ```
+  ```SQL
+  SELECT department_id, 
+	     Min( salary )  
+  FROM   employees  
+  GROUP  BY department_id  
+  ```
 
    * [Datatype](SQL-capitalization-datatype)
 
