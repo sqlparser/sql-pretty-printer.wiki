@@ -14,6 +14,8 @@ In the real-world, organizations adopting a standard for formatting **increase p
 - 6. 提供给最终用户使用的是 第1步中列出的这些参数，然后根据实际调用的是 DLL 还是 Java的程序，把参数翻译成对应的DLL 和 Java 需要的参数。 
 - 7. 以 `gfmtopt` 参数为基础进行梳理，列出对应的 `GFmtOpt` 参数和 `fmtnnn`, 后两者如果没有找到，可以先空着。
 - 8. ~~参数类型的梳理，参考[Align option](SQL-align-option)~~, 这部分已完成，[见这里](#types-of-format-option)
+- 9. 把本页中的每个以 `gfmtopt` 开头的格式化参数找到对应的页面（如果没有，新建一下页面），[参考这个](Alignments-main-keywords), 该详情页面中需要包含 delphi, Java 和 Uniform三种参数，
+暂时没有的，可以写上 TODO。
 
 * [Alignments](#Alignments)
 * [BlankLines](#blank-linesvertical-spacing)
