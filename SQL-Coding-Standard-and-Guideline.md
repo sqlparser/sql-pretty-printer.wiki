@@ -47,7 +47,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
  * [Main keywords](Alignments-main-keywords)
  * [Oracle PL/SQL operators](Align-oracle-PLSQL-operators)
 
-- gfmtopt.TrueLeft, type of boolean
+
 
 ### Blank lines(vertical spacing)
  * [Generic rules](Blank-lines(vertical-spacing)-in-multiple-SQLs)
