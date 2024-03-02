@@ -341,6 +341,7 @@ The following option is not public available yet:
  * [Capitalization options](SQL-capitalization-options)
  * [List style](SQL-list-style)
    * [Comma option](SQL-list-comma-option)
+   * [Stacked option type](Align-Style-Stacked-option-type)
  * [Align option](SQL-align-option)
  * [Boolean option](SQL-format-boolean-option)
  * [Int option](SQL-format-int-option)
@@ -350,7 +351,6 @@ The following option is not public available yet:
  * [Output format](SQL-Output-format)
  * [EmptyLines option type](EmptyLines-option-type)
  * [Compact option type](Compact-option-type)
- * [Align Style Stacked option type](Align-Style-Stacked-option-type)
  * [Assignment Option type](Assignment-Option-type)
 
 ### [List of format options](List-of-format-options)
