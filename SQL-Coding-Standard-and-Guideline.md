@@ -73,8 +73,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
 - gfmtopt.remove_comment, type of boolean
 	
 
-### [Create table](https://github.com/sqlparser/sql-pretty-printer/wiki/Create-table-statement)
-
+### [Create table](Create-table-statement)
 
 ### [CTE](Common-table-expression)
 
@@ -85,71 +84,24 @@ In the real-world, organizations adopting a standard for formatting **increase p
 ### [Expression](SQL-expression)
 
  
-### [Identation](https://github.com/sqlparser/Indentation-general-indentation-size)
-<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/9221456b-e944-4082-9ac9-06277f4f4a1b) -->
+### [Identation](Indentation-general-indentation-size)
  * [Generic rules](SQL-indentation-general)
  * [SQL block with or without BEGIN/END keyword](SQL-block-indentation)
  * [If statement](Indentation-if-statement)
  * [PL/SQL exception](Indentation-PLSQL-exception)
- 
-- gfmtopt.IndentLen, type of integer, default is 2
-- gfmtopt.UseTab, type if boolean
-- gfmtopt.TabSize, type of integer, default is 2
-- gfmtopt.InputTabSize, type of integer, default is 2
-
-- gfmtopt.BEStyle_Function_BodyIndent, type of integer, default is 2
-- gfmtopt.BEStyle_Block_leftBEOnNewline, type if boolean
-- gfmtopt.BEStyle_Block_leftBEIndentSize, type of integer, default is 2
-- gfmtopt.BEStyle_Block_rightBEIndentSize , type of integer, default is 2
-- gfmtopt.BEStyle_BlockIndentSize, type of integer, default is 2
-- gfmtopt.BEStyle_IfElseSingleStmtIndentSize, type of integer, default is 2
 
 
 ### [Insert](Insert-statement)
+### [Line number](Line-number)
 
-
-### Line number
-<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/0ee6fc40-83b4-448e-8e77-fd4507ef9c1b) -->
-
-- gfmtopt.linenumber_enabled, type of boolean
-- gfmtopt.linenumber_0_based, type of boolean
-- gfmtopt.linenumber_leftmargin, type of integer, default is 0
-- gfmtopt.linenumber_rightmargin, type of integer, default is 2
-
-### Line width
-<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/fd717fac-bf23-480f-9f2f-f539142fb131) -->
-
-- gfmtopt.LineWidth, type of integer, default is 999
-- gfmtopt.CompactMode, type of TCompactMode  
-
- 
+### [Line width](Line-width)
+  
 ### [Parameter](SQL-Parameters)
-<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/3652280b-11a0-44df-9a91-0da7fb34c711) -->
-
-- gfmtopt.BEStyle_Function_leftBEOnNewline, type of boolean
-- gfmtopt.BEStyle_Function_leftBEIndentSize, type of integer, default is 2
-- gfmtopt.BEStyle_Function_rightBEOnNewline, type of boolean
-- gfmtopt.BEStyle_Function_rightBEIndentSize, type of integer, default is 2
-- gfmtopt.BEStyle_Function_FirstParamInNewline, type of boolean
-- gfmtopt.Parameters_Style, type of TAlignStyle
-- gfmtopt.Parameters_Comma, type of TLinefeedsCommaOption
-- gfmtopt.functioncall_Parameters_Style, type of TAlignStyle
-- gfmtopt.functioncall_Parameters_Comma, type of TLinefeedsCommaOption
-- gfmtopt.Parameters_align_datatype, type of boolean
-
-### Refactor
-<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/7c968d50-11c4-4b27-a4d5-6ad23b4a1d42) -->
-
-- gFmtOpt.addMissingSemicolon, type of boolean
-
-The following option is not public available yet:
-- gfmtopt.MDF_KeepStmtTerminator, type of integer, 0: No change, 1: Add if possible, 2: Remove is possible
-- gfmtopt.MDF_WrapParenthesisIfCondition, type of boolean
-- gfmtopt.MDF_WrapBeginEndIf, type of boolean
 
 
-### Select 
-<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/f510a95f-a260-4dae-8fe5-7c58c9ef76eb) -->
+### [Refactor](Refactor)
+
+### [Select](Select) 
    - [Select List](Select-list)
       * [Align column alias](Alignments-select-list-column-alias)
    - [Into clause](Select-into-clause)
@@ -161,53 +113,17 @@ The following option is not public available yet:
    - [Order by clause](Order-by-clause)
    - [Select as subquery](Select-as-subquery)
    
-- gfmtopt.Select_Columnlist_Style, type of TAlignStyle
-- gfmtopt.Select_Columnlist_Comma, type of TLinefeedsCommaOption
-- gfmtopt.SelectItemInNewLine, type of boolean
-- gfmtopt.Select_fromclause_Style, type of TAlignStyle
-- gfmtopt.Select_fromclause_Comma, type of TLinefeedsCommaOption
-- gfmtopt.FromClauseInNewLine, type of boolean
-- gfmtopt.Select_FromclauseJoinOnInNewline, type of boolean
-- gfmtopt.AlignJoinWithFromKeyword, type of boolean
-- gfmtopt.AndOrUnderWhere, type of boolean
-- gfmtopt.TreatDistinctAsVirtualColumn, type of boolean
-- gfmtopt.IntoClauseInNewline, type of boolean
-- gfmtopt.WhereClauseInNewline, type of boolean
-- gfmtopt.HavingClauseInNewline, type of boolean
-- gfmtopt.GroupByClauseInNewline, type of boolean
-- gfmtopt.OrderByClauseInNewline, type of boolean
-- gfmtopt.Select_Groupby_Style, type of TAlignStyle
-- gfmtopt.Select_Orderby_Style, type of TAlignStyle
-- gFmtOpt.LinefeedsAndOr_option, type of TLinefeedsAndOrOption
-- gfmtopt.AlignAndOrWithOnInJoinClause, type of boolean
-- gfmtopt.AlignAliasInFromClause, type of boolean
-- gfmtopt.WhereClauseAlignExpr, type of boolean
-- gfmtopt.Select_FromclauseJoinConditionInNewline, type of boolean
-- gFmtOpt.commaInsideList, type of boolean
-- gFmtOpt.AlignJoinCondition, type of boolean
-- gFmtOpt.keepCommentAfterColumn, type of boolean
 
-### Subquery
-<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/c3e0fd8a-32c5-4380-9baf-95e60cd506ff) -->
 
-- gfmtopt.Subquery_Newline_After_IN, type of boolean
-- gfmtopt.Subquery_Newline_After_EXISTS, type of boolean
-- gfmtopt.Subquery_Newline_After_ComparisonOperator, type of boolean
-- gfmtopt.Subquery_Newline_Before_ComparisonOperator, type of boolean
+### [Subquery](Subquery)
 
-### Syntax highlighting
-<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/704daf37-72b8-49b2-bf3f-5697e58e0442) -->
 
-- gfmtopt.HighlightingFontname, type of String
-- gfmtopt.HighlightingFontSize, type of Integer, default is 10
+### [Syntax highlighting](Syntax-highlighting)
 
- 
 ### [Update](Update-statement)
 
 
-### [Whitespace](https://github.com/sqlparser/sql-pretty-printer/wiki/Space-around-operator-of-arithmetic-expression) 
-<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/84c9a7fb-36f7-4522-a763-fa4dc263b852) -->
-
+### [Whitespace](Whitespace) 
  * Padding
    * [PL/SQL operators and keywords](Padding-PLSQL-operators-and-keywords)
    * [Space around operator of arithmetic expression](Space-around-operator-of-arithmetic-expression)
@@ -219,27 +135,14 @@ The following option is not public available yet:
    * [Space inside parenthesis of type name specification of create table statement](Space-inside-parenthesis-of-type-name-specification-of-create-table-statement)
 
 
-- gfmtopt.WSPadding_OperatorArithmetic, type of boolean
-- gfmtopt.WSPadding_ParenthesesInFunction, type of boolean
-- gfmtopt.WSPadding_ParenthesesInExpression, type of boolean
-- gfmtopt.WSPadding_ParenthesesOfSubQuery, type of boolean
-- gfmtopt.WSPadding_ParenthesesInFunctionCall, type of boolean
-- gfmtopt.WSPadding_ParenthesesOfTypename, type of boolean
 
 ### [XML-related queries](SQL-XML-related-query)
  
-## Output Type
-<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/f6140e49-5d57-40b0-a254-1c86bfb40c70) -->
+## [Output Type](Output-Type)
 
-- gfmtopt.OutputFmt, type of TOutputFmt
-- gfmtopt.OutputVarname, type of String
 
-## Preprocessor
-<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/c4b14851-48e8-41f0-9e7e-42fc06615c93) -->
+## [Preprocessor](Preprocessor)
 
-- gfmtopt.RemoveLinebreakBeforeParse, type of boolean
-- gfmtopt.trimquotedcharofeachLine, type of boolean
-- gfmtopt.QuotedCharOfEachLine, type of character (length = 1)
 	
 
 

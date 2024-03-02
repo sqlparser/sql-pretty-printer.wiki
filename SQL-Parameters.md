@@ -1,3 +1,17 @@
+![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/3652280b-11a0-44df-9a91-0da7fb34c711)
+
+- gfmtopt.BEStyle_Function_leftBEOnNewline, type of boolean
+- gfmtopt.BEStyle_Function_leftBEIndentSize, type of integer, default is 2
+- gfmtopt.BEStyle_Function_rightBEOnNewline, type of boolean
+- gfmtopt.BEStyle_Function_rightBEIndentSize, type of integer, default is 2
+- gfmtopt.BEStyle_Function_FirstParamInNewline, type of boolean
+- gfmtopt.Parameters_Style, type of TAlignStyle
+- gfmtopt.Parameters_Comma, type of TLinefeedsCommaOption
+- gfmtopt.functioncall_Parameters_Style, type of TAlignStyle
+- gfmtopt.functioncall_Parameters_Comma, type of TLinefeedsCommaOption
+- gfmtopt.Parameters_align_datatype, type of boolean
+
+
 #### 1. Parameter declaration
 ##### 1.1 Parameter style
 * Fit into one line
