@@ -1,18 +1,18 @@
 Option used to align main keywords or list items.
 
-### Type in Delphi
+### 1. Type in Delphi
 ```delphi
 TAlignOption = (aloLeft,aloRight,aloNone);
 ```
 
-### Type in Java
+### 2. Type in Java
 ```java
 public enum TAlignOption {
 	AloLeft, AloRight
 }
 ```
 
-### Uniform Type definition
+### 3. Uniform Type definition
 * Type name: TFmtAlign
 * Available values:
   * value: 0, text: left
