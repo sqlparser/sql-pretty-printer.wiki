@@ -29,7 +29,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
 * [Execute](#Execute)
 * [Expression](SQL-expression)
 * [Identation](#Identation)
-* [Insert](#Insert)
+* [Insert](Insert-statement)
 * [Line number](#Line-number)
 * [Line width](#Line-width)
 * [Parameter](#Parameter)
@@ -149,15 +149,8 @@ In the real-world, organizations adopting a standard for formatting **increase p
 - gfmtopt.BEStyle_IfElseSingleStmtIndentSize, type of integer, default is 2
 
 
-### [Insert](https://github.com/sqlparser/sql-pretty-printer/wiki/Insert-statement)
-<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/11592668-9c15-4895-8327-4c87f3ae4141) -->
+### [Insert](Insert-statement)
 
-- gFmtOpt.Insert_Columnlist_Style, type of TAlignStyle 
-- gFmtOpt.Insert_Valuelist_Style, type of TAlignStyle 
-- gFmtOpt.DefaultCommaOption, type of  TLinefeedsCommaOption 
-- gfmtopt.Insert_Parenthesis_in_separate_line, type of boolean
-- gfmtopt.Insert_Indent_Select, type of boolean
-- gfmtopt.Insert_Columns_Per_line, type of integer, default is 0
 
 ### Line number
 <!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/0ee6fc40-83b4-448e-8e77-fd4507ef9c1b) -->

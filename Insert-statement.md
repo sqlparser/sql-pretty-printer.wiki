@@ -1,3 +1,21 @@
+![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/11592668-9c15-4895-8327-4c87f3ae4141)
+
+### Delphi
+- gFmtOpt.Insert_Columnlist_Style, type of TAlignStyle 
+- gFmtOpt.Insert_Valuelist_Style, type of TAlignStyle 
+- gFmtOpt.DefaultCommaOption, type of  TLinefeedsCommaOption 
+- gfmtopt.Insert_Parenthesis_in_separate_line, type of boolean
+- gfmtopt.Insert_Indent_Select, type of boolean
+- gfmtopt.Insert_Columns_Per_line, type of integer, default is 0
+
+
+### Java 
+- TODO
+
+### Uniform   
+
+
+
 * Fit into one line if possible
   > *Option:*  **fmt039_insert_fit_into_one_line** = **true**, type: **TFmtBoolean**.
 
