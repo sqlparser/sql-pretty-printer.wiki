@@ -229,7 +229,7 @@ The following option is not public available yet:
 ### Select 
 <!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/f510a95f-a260-4dae-8fe5-7c58c9ef76eb) -->
    - [Select List](Select-list)
-    * [Align column alias](Alignments-select-list-column-alias)
+      * [Align column alias](Alignments-select-list-column-alias)
    - [Into clause](Select-into-clause)
    - [From clause](From-clause)
    - [From clause(join)](From-clause-(join))
