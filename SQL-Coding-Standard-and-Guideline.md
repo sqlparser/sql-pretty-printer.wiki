@@ -49,16 +49,14 @@ In the real-world, organizations adopting a standard for formatting **increase p
 
 
 
-### Blank lines(vertical spacing)
+### [Blank lines(vertical spacing)](Blank-lines)
  * [Generic rules](Blank-lines(vertical-spacing)-in-multiple-SQLs)
  * [PL/SQL vertical spacing best practices standards](PL-SQL-Vertical-Spacing-Best-Practices-Standards)
  * [No blank lines between continuously SQL Server set statement](SQL-Server-set-statement)
  * [Add a blank line after SQL Server GO statement](SQL-Server-Go-Statement)
  
 
-- gfmtopt.InsertBlankLineInBatchSqls, type of boolean
-- gfmtopt.NoEmptyLinesBetweenMultiSetStmts, type of boolean
-- gfmtopt.OnlyInsertBlankAfterGo, type of boolean 
+
 
 ### [Capitalisation](https://github.com/sqlparser/sql-pretty-printer/wiki/SQL-capitalization-alias)
  * [Keywords](SQL-capitalization-keywords)
