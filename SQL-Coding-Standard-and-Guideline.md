@@ -65,12 +65,8 @@ In the real-world, organizations adopting a standard for formatting **increase p
 
 ### [Case expression](Case-expression)
 	
-### Comments
-<!-- ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/dd310d8f-915f-48c1-a2ce-6fd744f57ee4) -->
+### [Comments](Comments)
 
-- gfmtopt.WSGap_EndLineComment, type of integer,default is 2
-- gfmtopt.CMT_AlignContinuouslyEndOfLineComment, type of boolean
-- gfmtopt.remove_comment, type of boolean
 	
 
 ### [Create table](Create-table-statement)
@@ -142,9 +138,6 @@ In the real-world, organizations adopting a standard for formatting **increase p
 
 
 ## [Preprocessor](Preprocessor)
-
-	
-
 
 
 ### [Layout reservation](SQL-layout-reservation)
