@@ -60,6 +60,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
 ### [Capitalisation](SQL-capitalization)
  * [Keywords](SQL-capitalization-keywords)
  * [Identifier](SQL-capitalization-identifier) 
+ * [Quoted Identifier](Quoted-Identifier) 
 
 
  
