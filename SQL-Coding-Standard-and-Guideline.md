@@ -68,7 +68,6 @@ In the real-world, organizations adopting a standard for formatting **increase p
  * [Alias](SQL-capitalization-alias) 
  * [Column Alias](SQL-capitalization-column-alias) 
  * [Variable](SQL-capitalization-variable) 
- * [Variable](SQL-capitalization-variable) 
 
 
  
