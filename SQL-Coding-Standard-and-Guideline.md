@@ -60,7 +60,15 @@ In the real-world, organizations adopting a standard for formatting **increase p
 ### [Capitalisation](SQL-capitalization)
  * [Keywords](SQL-capitalization-keywords)
  * [Identifier](SQL-capitalization-identifier) 
- * [Quoted Identifier](Quoted-Identifier) 
+ * [Funcname](SQL-capitalization-function) 
+ * [Builtinfunc](SQL-capitalization-builtinfunc) 
+ * [Datatype](SQL-capitalization-datatype) 
+ * [Table Name](SQL-capitalization-table) 
+ * [Column Name](SQL-capitalization-column) 
+ * [Alias](SQL-capitalization-alias) 
+ * [Column Alias](SQL-capitalization-column-alias) 
+ * [Variable](SQL-capitalization-variable) 
+ * [Variable](SQL-capitalization-variable) 
 
 
  
