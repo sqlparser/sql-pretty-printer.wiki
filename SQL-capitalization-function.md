@@ -1,4 +1,13 @@
-Function name has a dedicated case option.
+### Delphi
+   - gfmtopt.case_funcname, type of [TCaseOption](SQL-capitalization-options)
+
+
+### Java 
+   - public TCaseOption caseFuncname, type of [TCaseOption](SQL-capitalization-options)
+
+### Uniform
+
+* Function name has a dedicated case option.
 > *Option:*  **fmt107_case_function_name** = **init_cap**, type: **TFmtCase**.
 
   ```SQL
