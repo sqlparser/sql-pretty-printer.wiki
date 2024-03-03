@@ -1,3 +1,12 @@
+### Delphi
+   - gfmtopt.IndentLen, type of Integer
+
+
+### Java 
+   - public Integer indentLen, type of Integer
+
+### Uniform
+
 * General indentation size
 
   > *Option:*  **fmt124_indent_generic** = **n**, type: **TFmtInt**.

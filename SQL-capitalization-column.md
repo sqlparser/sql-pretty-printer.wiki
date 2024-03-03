@@ -1,4 +1,13 @@
-Column name has a dedicated case option.
+### Delphi
+   - gfmtopt.case_column_name, type of [TCaseOption](SQL-capitalization-options)
+
+
+### Java 
+   - TODO
+
+### Uniform
+
+* Column name has a dedicated case option.
 > *Option:*  **fmt106_case_column_name** = **upper**, type: **TFmtCase**.
 
   ```SQL

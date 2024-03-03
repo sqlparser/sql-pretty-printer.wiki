@@ -1,15 +1,17 @@
-* If SQL block of create function/procedure is a single statement
-  > *Option:*  **fmt127_indent_procedure_body** = **n**, type: **TFmtInt**.
+### Delphi
+   - gfmtopt.BEStyle_Block_leftBEOnNewline, type of Boolean
+   - gfmtopt.BEStyle_Block_leftBEIndentSize, type of Integer, default is 2
+   - gfmtopt.BEStyle_Block_rightBEIndentSize , type of Integer, default is 2
+   - gfmtopt.BEStyle_BlockIndentSize, type of integer, default is 2
 
-  ```SQL
-  CREATE PROCEDURE humanresources.Uspgetallemployees  
-  AS  
-     SELECT lastname, 
-            firstname, 
-            jobtitle, 
-            department  
-     FROM   humanresources.vemployeedepartment;  
-  ```
+
+### Java 
+   - public Boolean beStyleBlockLeftBEOnNewline, type of Boolean
+   - public Integer beStyleBlockLeftBEIndentSize, type of Integer, default is 2
+   - public Integer beStyleBlockRightBEIndentSize, type of Boolean
+   - public Integer beStyleBlockIndentSize, type of Integer, default is 2
+
+### Uniform
 
 * SQL block with BEGIN/END keyword
   > *Option:*  **fmt128_indent_procedure_body_begin_keyword_in_newline** = **true**, type: **TFmtBoolean**.

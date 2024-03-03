@@ -36,7 +36,7 @@ GO
 
 
 ### Java 
-   - public TEmptyLinesOption emptyLines
+   - public TEmptyLinesOption emptyLines, type of [TEmptyLinesOption](EmptyLines-option-type)
 
 ### Uniform
 

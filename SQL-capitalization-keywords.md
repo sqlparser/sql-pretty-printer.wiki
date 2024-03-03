@@ -1,4 +1,13 @@
-Set keywords to preferred [case option](SQL-capitalization-options).
+### Delphi
+   - gfmtopt.case_keywords, type of [TCaseOption](SQL-capitalization-options)
+
+
+### Java 
+   - public TCaseOption caseKeywords, type of [TCaseOption](SQL-capitalization-options)
+
+### Uniform
+
+* upper option
   > *Option:*  **fmt100_case_keyword** = **upper**, type: **TFmtCase**.
 
   ```SQL
@@ -8,7 +17,14 @@ Set keywords to preferred [case option](SQL-capitalization-options).
   GROUP  BY department_id  
   ```
 
-   * [Datatype](SQL-capitalization-datatype)
+* datatype upper option
+  > *Option:*  **fmt101_case_datatype** = **upper**, type: **TFmtCase**.
+
+  ```SQL
+  CREATE TABLE dept(deptno NUMBER(2), 
+                    dname  VARCHAR2(14), 
+                    loc    VARCHAR2(13))  
+  ```
 
 ##### Customized keywords
 

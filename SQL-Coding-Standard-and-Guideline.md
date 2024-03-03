@@ -59,12 +59,26 @@ In the real-world, organizations adopting a standard for formatting **increase p
 
 ### [Capitalisation](SQL-capitalization)
  * [Keywords](SQL-capitalization-keywords)
- * [Identifier](SQL-capitalization-identifier) 
+ - [Identifier](SQL-capitalization-identifier) 
+    * [Identifier](SQL-capitalization-case-identifier) 
+    * [Quoted Identifier](SQL-capitalization-Quoted-Identifier) 
+    * [Prefixed Identifier](SQL-capitalization-Prefixed-identifier) 
+ * [Funcname](SQL-capitalization-function) 
+ * [Builtinfunc](SQL-capitalization-builtinfunc) 
+ * [Datatype](SQL-capitalization-datatype) 
+ * [Table Name](SQL-capitalization-table) 
+ * [Column Name](SQL-capitalization-column) 
+ * [Alias](SQL-capitalization-alias) 
+ * [Column Alias](SQL-capitalization-column-alias) 
+ * [Variable](SQL-capitalization-variable) 
 
 
  
 ### [Identation](Indentation-general-indentation-size)
  * [Generic rules](SQL-indentation-general)
+ * [Use Tab](SQL-indentation-use-tab)
+ * [Tab Size](SQL-indentation-tab-size)
+ * [SQL fuction BEGIN/END keyword](SQL-indentation-begin-and-end--function-indent)
  * [SQL block with or without BEGIN/END keyword](SQL-block-indentation)
  * [If statement](Indentation-if-statement)
  * [PL/SQL exception](Indentation-PLSQL-exception)
