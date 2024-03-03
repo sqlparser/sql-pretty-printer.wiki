@@ -1,9 +1,9 @@
 ### Delphi
-   - gfmtopt.IndentLen, type of Integer
+   - gfmtopt.UseTab, type of Boolean
 
 
 ### Java 
-   - public Integer indentLen, type of Integer
+   - public Boolean UseTab, type of Boolean
 
 ### Uniform
 
