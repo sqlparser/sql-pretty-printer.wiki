@@ -87,6 +87,8 @@ In the real-world, organizations adopting a standard for formatting **increase p
 
 ### [Select](Select) 
    - [Select List](Select-list)
+      * [select column list style](select-column-list-style)
+      * [select column list comma](select-column-list-comma)
       * [Align column alias](Alignments-select-list-column-alias)
    - [Into clause](Select-into-clause)
    - [From clause](From-clause)
