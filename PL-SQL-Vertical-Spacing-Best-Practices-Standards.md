@@ -1,4 +1,4 @@
-Vertical spacing helps distance elements in the code from one another, reducing the visual clutter above and below statements. To create appropriate vertical spacing for your code, place a blank line in the locations described in the following list:
+Vertical spacing helps distance elements in the code from one another, reducing the visual clutter above and below statements. To create appropriate vertical spacing for your code, place a blank line in the locations described in the following list.
 
 ### Delphi
    - gfmtopt.InsertBlankLineInBatchSqls, type of boolean
