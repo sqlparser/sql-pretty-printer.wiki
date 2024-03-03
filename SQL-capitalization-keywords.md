@@ -7,7 +7,7 @@
 
 ### Uniform
 
-* Set keywords to preferred [case option](SQL-capitalization-options).
+* upper option
   > *Option:*  **fmt100_case_keyword** = **upper**, type: **TFmtCase**.
 
   ```SQL
@@ -17,7 +17,7 @@
   GROUP  BY department_id  
   ```
 
-   * [Datatype](SQL-capitalization-datatype)
+  * datatype upper option
   > *Option:*  **fmt101_case_datatype** = **upper**, type: **TFmtCase**.
 
   ```SQL
