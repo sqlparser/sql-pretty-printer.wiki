@@ -4,7 +4,7 @@ Align AS keyword in select list.
 - gfmtopt.AlignAliasInSelectList, type of boolean
 
 ### Java 
-- TODO
+- public boolean alignAliasInSelectList, type of boolean
 
 ### Uniform
 * Select list
