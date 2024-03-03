@@ -7,7 +7,7 @@
 
 ### Uniform
 
-Original SQL:
+* Original SQL:
 
 ```SQL
 IF (x < 7) THEN
@@ -21,7 +21,7 @@ ELSE
 END IF;
 ```
 
-Formatted SQL:
+* Formatted SQL:
 > *Option:*  **fmt133_indent_if_body** = **4**, type: **TFmtInt**.
 
 > *Option:*  **fmt145_indent_elsif_body** = **3**, type: **TFmtInt**.
