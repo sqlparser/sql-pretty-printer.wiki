@@ -11,7 +11,7 @@
    > *Option:*  **fmt107_case_function_name** = **lower**, type: **TFmtCase**.
     ```SQL
     SELECT department_id, 
-           min( salary )  
+           udf1( arg1,arg2)  
     FROM   employees  
     GROUP  BY department_id  
     ```
@@ -20,7 +20,7 @@
     > *Option:*  **fmt103_case_quoted_identifier** = **upper**, type: **TFmtCase**.
     ```SQL
     SELECT department_id, 
-           MIN( salary )  
+           UDF1( arg1,arg2) 
     FROM   employees  
     GROUP  BY department_id  
       ```
