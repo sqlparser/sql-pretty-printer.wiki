@@ -17,7 +17,7 @@
   GROUP  BY department_id  
   ```
 
-  * datatype upper option
+* datatype upper option
   > *Option:*  **fmt101_case_datatype** = **upper**, type: **TFmtCase**.
 
   ```SQL
