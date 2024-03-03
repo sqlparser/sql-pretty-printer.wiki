@@ -108,6 +108,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
  * [Align option](SQL-align-option)
  * [Assignment Option type](Assignment-Option-type)
  * [Boolean option](SQL-format-boolean-option)
+ * [Compact Mode](Compact-mode)
  * [Capitalization options](SQL-capitalization-options)
  * [Compact option type](Compact-option-type)
  * [Database vendor](SQL-DB-Vendor)
