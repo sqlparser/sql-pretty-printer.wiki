@@ -123,6 +123,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
 
 ### Types of format option
  * [Align option](SQL-align-option)
+ * [Align style](Align-style)
  * [Assignment Option type](Assignment-Option-type)
  * [Boolean option](SQL-format-boolean-option)
  * [Compact Mode](Compact-mode)

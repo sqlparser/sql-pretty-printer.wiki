@@ -1,4 +1,26 @@
-##### Type definition
+### Delphi
+```
+  TOutputFmt = (
+      ofSql,
+      ofCsharp,ofCsharpsbd,
+      ofvb,ofvbsbd,
+      ofjava,ofjavasbf,
+      ofvc,
+      ofpascal,
+      ofphp,
+      ofproc,ofprocobol,
+      ofhtml,ofhtml2,
+      ofhtmlkeeplayout,ofhtmlkeeplayout2,
+      ofhtmlkeeplayoutmodifycase,ofhtmlkeeplayout2modifycase,
+      oftxtmodifycase,
+      ofxml,
+      ofdbobject,
+      ofrtf,ofrtfkeeplayout,ofrtfkeeplayoutmodifycase,
+      ofFromCSharp,ofFromVB,ofFromVC,ofFromJava,ofFromPhp,ofFromPascal,
+      ofUnknown);
+```
+
+### Type definition
 * Type name: TOutputFmt
 * Available values:
   * value: 0, text: sql

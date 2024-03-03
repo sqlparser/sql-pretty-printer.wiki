@@ -1,4 +1,10 @@
-##### Type definition
+### Delphi
+```
+  TDbVendor = (DbVMssql,DbVOracle,DbVMysql,DbVAccess,DbVGeneric,DbVDB2,DbVSybase,DbVInformix,
+               DbVPostgresql,DbVfirebird,DbVMdx,dbvTeradata,DbvNetezza,DbvGreenPlum,DbVHive);
+```
+
+### Type definition
 * Type name: TDbVendor
 * Available values:
   * value: 0, text: mssql
