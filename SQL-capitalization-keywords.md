@@ -1,9 +1,9 @@
 ### Delphi
-   - gfmtopt.case_keywords, type of TCaseOption
+   - gfmtopt.case_keywords, type of [TCaseOption](SQL-capitalization-options)
 
 
 ### Java 
-   - public TCaseOption caseKeywords, type of TCaseOption
+   - public TCaseOption caseKeywords, type of [TCaseOption](SQL-capitalization-options)
 
 ### Uniform
 
