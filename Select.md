@@ -4,7 +4,7 @@
 - gfmtopt.Select_Columnlist_Comma, type of TLinefeedsCommaOption
 - gfmtopt.AlignAliasInSelectList, type of boolean
 - gfmtopt.TreatDistinctAsVirtualColumn, type of boolean
-- gfmtopt.Select_keywords_alignOption,type of TAlignOption
+- gfmtopt.Select_keywords_alignOption,type of TAlignOption // this option is set in alignment section
 
 - gfmtopt.Select_fromclause_Style, type of TAlignStyle
 - gfmtopt.Select_fromclause_Comma, type of TLinefeedsCommaOption

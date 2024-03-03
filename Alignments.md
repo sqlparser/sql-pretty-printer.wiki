@@ -2,8 +2,8 @@
 
 
 ### Delphi option
-- gfmtopt.Select_keywords_alignOption, type of [TAlignOption](SQL-align-option)
-- gfmtopt.TrueLeft, type of boolean
+- gfmtopt.Select_keywords_alignOption, type of [TAlignOption](SQL-align-option), default is left
+- gfmtopt.TrueLeft, type of boolean, default is false
 
 ### Java option
 - TODO
