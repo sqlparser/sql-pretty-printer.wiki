@@ -18,7 +18,7 @@
     ```
 
 * funcname upper
-     > *Option:*  **fmt103_case_quoted_identifier** = **upper**, type: **TFmtCase**.
+> *Option:*  **fmt103_case_quoted_identifier** = **upper**, type: **TFmtCase**.
 
       ```SQL
     SELECT department_id, 
