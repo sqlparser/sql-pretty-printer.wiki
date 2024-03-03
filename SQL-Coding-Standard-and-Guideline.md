@@ -59,9 +59,10 @@ In the real-world, organizations adopting a standard for formatting **increase p
 
 ### [Capitalisation](SQL-capitalization)
  * [Keywords](SQL-capitalization-keywords)
- * [Identifier](SQL-capitalization-identifier) 
- * [Quoted Identifier](SQL-capitalization-Quoted-Identifier) 
- * [Prefixed Identifier](SQL-capitalization-Prefixed-identifier) 
+ - [Identifier](SQL-capitalization-identifier) 
+    * [Identifier](SQL-capitalization-case-identifier) 
+    * [Quoted Identifier](SQL-capitalization-Quoted-Identifier) 
+    * [Prefixed Identifier](SQL-capitalization-Prefixed-identifier) 
  * [Funcname](SQL-capitalization-function) 
  * [Builtinfunc](SQL-capitalization-builtinfunc) 
  * [Datatype](SQL-capitalization-datatype) 
