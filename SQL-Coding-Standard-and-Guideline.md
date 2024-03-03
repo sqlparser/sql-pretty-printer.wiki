@@ -75,9 +75,10 @@ In the real-world, organizations adopting a standard for formatting **increase p
 
  
 ### [Identation](Indentation-general-indentation-size)
- * [Generic rules](SQL-indentation-general)
- * [Use Tab](SQL-indentation-use-tab)
- * [Tab Size](SQL-indentation-tab-size)
+ - [Generic rules](SQL-indentation-general)
+    * [indent](SQL-IndentLen)
+    * [Use Tab](SQL-indentation-use-tab)
+    * [Tab Size](SQL-indentation-tab-size)
  * [SQL fuction BEGIN/END keyword](SQL-indentation-begin-and-end--function-indent)
  * [SQL block with or without BEGIN/END keyword](SQL-block-indentation)
  * [If statement](Indentation-if-statement)
