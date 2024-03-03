@@ -1,6 +1,6 @@
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/cb8c5da0-0340-4a20-98b3-866e6b25b2d1)
 
-- gfmtopt.case_keywords, type of TCaseOption, default is upper
+- gfmtopt.case_keywords, type of [TCaseOption](SQL-capitalization-options), default is upper
 - gfmtopt.case_datatype, type of TCaseOption, default is upper
 - gfmtopt.case_funcname, type of TCaseOption, default is initCap
 - gfmtopt.case_builtinfunc, type of TCaseOption, default is initCap
