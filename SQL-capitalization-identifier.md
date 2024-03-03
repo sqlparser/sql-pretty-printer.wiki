@@ -8,7 +8,8 @@
 ### Uniform
 
    > *Option:*  **fmt102_case_identifier** = **lower**, type: **TFmtCase**.
-    ```SQL
+    
+   ```SQL
     SELECT department_id, 
            Min( salary )  
     FROM   employees  
