@@ -2,20 +2,19 @@
 
 
 ### Delphi
-- gfmtopt.BEStyle_createtable_leftBEOnNewline, type of boolean
-- gfmtopt.BEStyle_createtable_leftBEIndentSize, type of integer,default is 0
+- gfmtopt.BEStyle_createtable_leftBEOnNewline, type of boolean, default is true
+- gfmtopt.BEStyle_createtable_leftBEIndentSize, type of integer,default is 2
+- gfmtopt.BEStyle_createtable_rightBEOnNewline, type of boolean, default is true
+- gfmtopt.BEStyle_createtable_rightBEIndentSize, type of integer,default is 2
 
-- gfmtopt.BEStyle_createtable_rightBEOnNewline, type of boolean
-- gfmtopt.BEStyle_createtable_rightBEIndentSize, type of integer,default is 0
-
-- gfmtopt.Createtable_ListitemInNewLine, type of boolean
-- gFmtOpt.Createtable_fields_alignWithCreateKeyword, type of boolean
+- gfmtopt.Createtable_ListitemInNewLine, type of boolean, default is true
+- gFmtOpt.Createtable_fields_alignWithCreateKeyword, type of boolean, default is false
 
 * [Field in create table](Alignment-create-table-field) 
-   - gfmtopt.Createtable_Fieldlist_Align_option, type of TAlignOption
+   - gfmtopt.Createtable_Fieldlist_Align_option, type of TAlignOption, default is left
    
-- gFmtOpt.Createtable_Fieldlist_Style, type of TAlignStyle
-- gFmtOpt.Createtable_Fieldlist_Comma_option, type of TLinefeedsCommaOption
+- gFmtOpt.Createtable_Fieldlist_Style, type of TAlignStyle, , default is stacked
+- gFmtOpt.Createtable_Fieldlist_Comma_option, type of TLinefeedsCommaOption, , default is aftercomma
 
 ### Java 
 - TODO

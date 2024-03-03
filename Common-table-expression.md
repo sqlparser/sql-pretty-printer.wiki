@@ -1,9 +1,9 @@
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/da3cfb69-36c4-4675-a24e-1f5a0680b910)
 
 ### Delphi
-- gfmtopt.CTE_NewlineBeforeAs, type of boolean
-- gfmtopt.CTEComma, type of TLinefeedsCommaOption
-- gfmtopt.CTE_StackColumnList, type of boolean
+- gfmtopt.CTE_NewlineBeforeAs, type of boolean, default is true
+- gfmtopt.CTEComma, type of TLinefeedsCommaOption, default is after comma
+- gfmtopt.CTE_StackColumnList, type of boolean, default is false
 
 
 ### Java 
