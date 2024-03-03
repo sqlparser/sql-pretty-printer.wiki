@@ -1,6 +1,15 @@
-* Arrange series of statements containing similar operators into columns whenever it will not cause excessive white space and you have sufficient room to do so.
+Arrange series of statements containing similar operators into columns whenever it will not cause excessive white space and you have sufficient room to do so.
 
-  Original SQL
+### Delphi
+   - gfmtopt.TrueLeft, type of boolean
+
+
+### Java 
+   - TODO
+
+### Uniform
+
+  * Original SQL
     > *Option:*  **fmt091_align_similar_operators** = **false**, type: **TFmtBoolean**.
 
   ```SQL
@@ -9,7 +18,7 @@
   vSSN := 999999999;
   ```
 
-  Formatted SQL:
+  * Formatted SQL:
     > *Option:*  **fmt091_align_similar_operators** = **true**, type: **TFmtBoolean**.
 
   ```SQL
