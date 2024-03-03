@@ -2,5 +2,5 @@
 
 - gfmtopt.remove_comment, type of boolean
 
-- gfmtopt.WSGap_EndLineComment, type of integer,default is 2 // thjs options is not used currently
-- gfmtopt.CMT_AlignContinuouslyEndOfLineComment, type of boolean // thjs options is not used currently
+- gfmtopt.WSGap_EndLineComment, type of integer,default is 2 <!-- this options is not used currently -->
+- gfmtopt.CMT_AlignContinuouslyEndOfLineComment, type of boolean <!-- this options is not used currently -->

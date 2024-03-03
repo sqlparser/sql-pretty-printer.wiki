@@ -1,12 +1,12 @@
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/8e42a208-1a39-4dc6-b3a9-731c916b51c1)
 
 ### Delphi
-- gfmtopt.CaseWhenThenInSameLine, type of boolean
+- gfmtopt.CaseWhenThenInSameLine, type of boolean, default is true
 - gfmtopt.Indent_CaseFromSwitch, type of integer,default is 2
 - gfmtopt.Indent_Case_Then, type of integer, default is 0
-- gfmtopt.CaseWhenInSamelineAsCase, type of boolean
-- gfmtopt.CaseThenExprInNewline, type of boolean
-- gfmtopt.CaseElseExprInNewline, type of boolean
+- gfmtopt.CaseWhenInSamelineAsCase, type of boolean, default is false
+- gfmtopt.CaseThenExprInNewline, type of boolean, default is false
+- gfmtopt.CaseElseExprInNewline, type of boolean, default is false
 
 
 ### Java 
