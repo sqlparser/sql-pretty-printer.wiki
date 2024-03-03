@@ -1,0 +1,4 @@
+### Delphi
+```
+TAlignStyle = (asStacked,asWrapped);
+```
