@@ -3,10 +3,10 @@ Set identifier to preferred [case option](SQL-capitalization-options).
 > *Option:*  **fmt102_case_identifier** = **lower**, type: **TFmtCase**.
     
     ```SQL
-    SELECT department_id, 
-           Min( salary )  
-    FROM   employees  
-    GROUP  BY department_id  
+     SELECT department_id, 
+            Min( salary )  
+     FROM   employees  
+     GROUP  BY department_id  
     ```
    * Quoted identifier
      > *Option:*  **fmt103_case_quoted_identifier** = **lower**, type: **TFmtCase**.
