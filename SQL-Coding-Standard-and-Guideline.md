@@ -20,27 +20,27 @@ In the real-world, organizations adopting a standard for formatting **increase p
 * [Alignments](#Alignments)
 * [BlankLines](#blank-linesvertical-spacing)
 * [Capitalisation](#Capitalisation)
-* [Case Expression](Case-expression)
-* [Comments](Comments)
-* [Create table](Create-table-statement)
-* [CTE](Common-table-expression)
-* [Declare](Declare)
-* [Default option](Default-option)
-* [Execute](Execute)
-* [Expression](SQL-expression)
+* [Case Expression<sup>*</sup>](Case-expression)
+* [Comments<sup>*</sup>](Comments)
+* [Create table<sup>*</sup>](Create-table-statement)
+* [CTE<sup>*</sup>](Common-table-expression)
+* [Declare<sup>*</sup>](Declare)
+* [Default option<sup>*</sup>](Default-option)
+* [Execute<sup>*</sup>](Execute)
+* [Expression<sup>*</sup>](SQL-expression)
 * [Identation](#Identation)
-* [Insert](Insert-statement)
-* [Line number](Line-number)
-* [Line width](Line-width)
-* [Parameter](SQL-Parameters)
-* [Refactor](Refactor)
-* [Select](#Select)
-* [Subquery](Subquery)
-* [Syntax highlighting](Syntax-highlighting)
-* [Update](Update-statement)
+* [Insert<sup>*</sup>](Insert-statement)
+* [Line number<sup>*</sup>](Line-number)
+* [Line width<sup>*</sup>](Line-width)
+* [Parameter<sup>*</sup>](SQL-Parameters)
+* [Refactor<sup>*</sup>](Refactor)
+* [Select<sup>*</sup>](#Select)
+* [Subquery<sup>*</sup>](Subquery)
+* [Syntax highlighting<sup>*</sup>](Syntax-highlighting)
+* [Update<sup>*</sup>](Update-statement)
 * [Whitespace](#Whitespace)
-* [Output Type](Output-Type)
-* [Preprocessor](Preprocessor)
+* [Output Type<sup>*</sup>](Output-Type)
+* [Preprocessor<sup>*</sup>](Preprocessor)
 
 
 ### [Alignments<sup>*</sup>](Alignments)
@@ -49,7 +49,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
 
 
 
-### [Blank lines(vertical spacing)](Blank-lines)
+### [Blank lines(vertical spacing)<sup>*</sup>](Blank-lines)
  * [Generic rules](Blank-lines(vertical-spacing)-in-multiple-SQLs)
  * [PL/SQL vertical spacing best practices standards](PL-SQL-Vertical-Spacing-Best-Practices-Standards)
  * [No blank lines between continuously SQL Server set statement](SQL-Server-set-statement)
@@ -57,7 +57,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
 
 
 
-### [Capitalisation](SQL-capitalization)
+### [Capitalisation<sup>*</sup>](SQL-capitalization)
  * [Keywords](SQL-capitalization-keywords)
  - [Identifier](SQL-capitalization-identifier) 
     * [Identifier](SQL-capitalization-case-identifier) 
@@ -74,7 +74,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
 
 
  
-### [Identation](Indentation-general-indentation-size)
+### [Identation<sup>*</sup>](Indentation-general-indentation-size)
  - [Generic rules](SQL-indentation-general)
     * [indent](SQL-IndentLen)
     * [Use Tab](SQL-indentation-use-tab)
@@ -85,7 +85,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
  * [PL/SQL exception](Indentation-PLSQL-exception)
 
 
-### [Select](Select) 
+### [Select<sup>*</sup>](Select) 
    - [Select List](Select-list)
       * [select column list style](select-column-list-style)
       * [select column list comma](select-column-list-comma)
@@ -100,7 +100,7 @@ In the real-world, organizations adopting a standard for formatting **increase p
    - [Select as subquery](Select-as-subquery)
    
 
-### [Whitespace](Whitespace) 
+### [Whitespace<sup>*</sup>](Whitespace) 
  * Padding
    * [PL/SQL operators and keywords](Padding-PLSQL-operators-and-keywords)
    * [Space around operator of arithmetic expression](Space-around-operator-of-arithmetic-expression)
