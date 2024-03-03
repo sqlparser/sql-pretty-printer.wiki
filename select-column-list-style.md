@@ -23,9 +23,9 @@ Align AS keyword in select list.
   ```
 
 * First select list item in the same line as SELECT keyword
-> *Option:*  **fmt001_select_list_style** = **stacked**, type: **TFmtListStyle**.
+   > *Option:*  **fmt001_select_list_style** = **stacked**, type: **TFmtListStyle**.
     
-> *Option:*  **fmt003_select_list_comma_option** = **after_item**, type: **TFmtCommaOption**.
+   > *Option:*  **fmt003_select_list_comma_option** = **after_item**, type: **TFmtCommaOption**.
 
     ```SQL
     SELECT Name, 
