@@ -1,9 +1,9 @@
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/b3e426bc-9bc6-4038-bda5-dbc3fbb254ab)
 
 ### Delphi
-- gfmtopt.Update_Columnlist_Style, type of TAlignStyle
-- gfmtopt.update_set_clause_inNewLine, type of boolean
-- gfmtopt.update_from_clause_inNewLine, type of boolean
+- gfmtopt.Update_Columnlist_Style, type of TAlignStyle, default is stacked.
+- gfmtopt.update_set_clause_inNewLine, type of boolean, default is false.
+- gfmtopt.update_from_clause_inNewLine, type of boolean, default is false.
 
 
 ### Java 

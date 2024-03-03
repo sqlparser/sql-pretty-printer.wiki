@@ -2,3 +2,5 @@
 
 - gfmtopt.HighlightingFontname, type of String
 - gfmtopt.HighlightingFontSize, type of Integer, default is 10
+
+NOTE: options in this page are not available for setting yet.

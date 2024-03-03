@@ -2,12 +2,12 @@
 
 ### Delphi
 - gfmtopt.IndentLen, type of integer, default is 2
-- gfmtopt.UseTab, type if boolean
+- gfmtopt.UseTab, type if boolean, default is false
 - gfmtopt.TabSize, type of integer, default is 2
 - gfmtopt.InputTabSize, type of integer, default is 2
 
 - gfmtopt.BEStyle_Function_BodyIndent, type of integer, default is 2
-- gfmtopt.BEStyle_Block_leftBEOnNewline, type if boolean
+- gfmtopt.BEStyle_Block_leftBEOnNewline, type if boolean, default is true
 - gfmtopt.BEStyle_Block_leftBEIndentSize, type of integer, default is 2
 - gfmtopt.BEStyle_Block_rightBEIndentSize , type of integer, default is 2
 - gfmtopt.BEStyle_BlockIndentSize, type of integer, default is 2
