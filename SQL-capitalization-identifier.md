@@ -1,8 +1,7 @@
 Set identifier to preferred [case option](SQL-capitalization-options).
 
-  * identifier
+ * identifier
    > *Option:*  **fmt102_case_identifier** = **lower**, type: **TFmtCase**.
-
     ```SQL
     SELECT department_id, 
            Min( salary )  
