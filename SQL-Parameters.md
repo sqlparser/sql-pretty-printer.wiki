@@ -4,12 +4,15 @@
 - gfmtopt.BEStyle_Function_leftBEIndentSize, type of integer, default is 2
 - gfmtopt.BEStyle_Function_rightBEOnNewline, type of boolean
 - gfmtopt.BEStyle_Function_rightBEIndentSize, type of integer, default is 2
-- gfmtopt.BEStyle_Function_FirstParamInNewline, type of boolean
 - gfmtopt.Parameters_Style, type of TAlignStyle
 - gfmtopt.Parameters_Comma, type of TLinefeedsCommaOption
+
+- gfmtopt.BEStyle_Function_FirstParamInNewline, type of boolean
+- gfmtopt.Parameters_align_datatype, type of boolean
+
 - gfmtopt.functioncall_Parameters_Style, type of TAlignStyle
 - gfmtopt.functioncall_Parameters_Comma, type of TLinefeedsCommaOption
-- gfmtopt.Parameters_align_datatype, type of boolean
+
 
 
 #### 1. Parameter declaration

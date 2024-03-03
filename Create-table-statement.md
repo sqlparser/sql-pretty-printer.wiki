@@ -12,7 +12,8 @@
 - gFmtOpt.Createtable_fields_alignWithCreateKeyword, type of boolean
 
 * [Field in create table](Alignment-create-table-field) 
-
+   - gfmtopt.Createtable_Fieldlist_Align_option, type of TAlignOption
+   
 - gFmtOpt.Createtable_Fieldlist_Style, type of TAlignStyle
 - gFmtOpt.Createtable_Fieldlist_Comma_option, type of TLinefeedsCommaOption
 

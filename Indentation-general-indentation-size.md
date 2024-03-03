@@ -1,5 +1,6 @@
 ![image](https://github.com/sqlparser/sql-pretty-printer/assets/1305435/9221456b-e944-4082-9ac9-06277f4f4a1b)
 
+### Delphi
 - gfmtopt.IndentLen, type of integer, default is 2
 - gfmtopt.UseTab, type if boolean
 - gfmtopt.TabSize, type of integer, default is 2
@@ -12,7 +13,10 @@
 - gfmtopt.BEStyle_BlockIndentSize, type of integer, default is 2
 - gfmtopt.BEStyle_IfElseSingleStmtIndentSize, type of integer, default is 2
 
+### Java 
+- TODO
 
+### Uniform  
 
 * General indentation size([sqlid:10105284](https://gist.github.com/sqlparser/10105284))
   * fmt124_indent_generic(default:2)
