@@ -4,7 +4,7 @@
 - gfmtopt.Select_keywords_alignOption, type of [TAlignOption](SQL-align-option)
 
 ### Java option
-- TODO
+- gfmtopt.selectKeywordsAlignOption, type of [TAlignOption](SQL-align-option)
  
 ### Unifrom option 
 
