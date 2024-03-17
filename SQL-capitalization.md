@@ -16,18 +16,18 @@
 
 - gfmtopt.identifier_prefix_list, type of String
 
-- gfmtopt.oracle_customized_keywords // oracleparser.customized_keywords := gfmtopt.oracle_customized_keywords;
-- gfmtopt.oracle_customized_nonkeywords
-- gfmtopt.mssql_customized_keywords
-- gfmtopt.mssql_customized_nonkeywords
-- gfmtopt.mysql_customized_keywords
-- gfmtopt.mysql_customized_nonkeywords
-- gfmtopt.db2_customized_keywords
-- gfmtopt.db2_customized_nonkeywords
-- gfmtopt.access_customized_keywords
-- gfmtopt.access_customized_nonkeywords
+- gfmtopt.oracle_customized_keywords(Dephi) // oracleparser.customized_keywords := gfmtopt.oracle_customized_keywords;
+- gfmtopt.oracle_customized_nonkeywords(Dephi)
+- gfmtopt.mssql_customized_keywords(Dephi)
+- gfmtopt.mssql_customized_nonkeywords(Dephi)
+- gfmtopt.mysql_customized_keywords(Dephi)
+- gfmtopt.mysql_customized_nonkeywords(Dephi)
+- gfmtopt.db2_customized_keywords(Dephi)
+- gfmtopt.db2_customized_nonkeywords(Dephi)
+- gfmtopt.access_customized_keywords(Dephi)
+- gfmtopt.access_customized_nonkeywords(Dephi)
 
-- gFmtOpt.wordSeparator, type of String
+- gFmtOpt.wordSeparator(Dephi), type of String
 
-- gfmtopt.DictionaryFile, type of String
-- gfmtopt.tableOrColumnCaseMappingFile, type of String
+- gfmtopt.DictionaryFile(Dephi), type of String
+- gfmtopt.tableOrColumnCaseMappingFile(Dephi), type of String
