@@ -6,7 +6,7 @@
 - gfmtopt.TrueLeft, type of boolean, default is false
 
 ### Java option
-- TODO
+- gfmtopt.selectKeywordsAlignOption, type of [TAlignOption](SQL-align-option), default is left
  
 ### Unifrom option 
 
